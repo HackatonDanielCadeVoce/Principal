@@ -1,0 +1,25 @@
+municipality_id,municipality,query_latitude,query_longitude,point_method
+4300034,Aceguá,-31.68907,-54.13862,centroide_municipal
+4301073,Arroio do Padre,-31.44382,-52.38842,centroide_municipal
+4301305,Arroio Grande,-32.18828,-52.91889,centroide_municipal
+4301602,Bagé,-31.23468,-54.01493,centroide_municipal
+4304358,Candiota,-31.55183,-53.74578,centroide_municipal
+4304507,Canguçu,-31.21672,-52.66875,centroide_municipal
+4304663,Capão do Leão,-31.83339,-52.53909,centroide_municipal
+4305124,Cerrito,-31.72991,-52.79457,centroide_municipal
+4305439,Chuí,-33.65302,-53.41249,centroide_municipal
+4306601,Dom Pedrito,-31.05736,-54.66715,centroide_municipal
+4307104,Herval,-32.02085,-53.40061,centroide_municipal
+4309654,Hulha Negra,-31.44806,-53.88936,centroide_municipal
+4311007,Jaguarão,-32.40987,-53.3367,centroide_municipal
+4312450,Morro Redondo,-31.63692,-52.63725,centroide_municipal
+4314175,Pedras Altas,-31.8379,-53.69015,centroide_municipal
+4314209,Pedro Osório,-31.95914,-52.87498,centroide_municipal
+4314407,Pelotas,-31.77,-52.34,ponto_urbano
+4314506,Pinheiro Machado,-31.40081,-53.41361,centroide_municipal
+4314605,Piratini,-31.44023,-53.10265,centroide_municipal
+4315602,Rio Grande,-32.21697,-52.40279,centroide_municipal
+4317301,Santa Vitória do Palmar,-33.16321,-53.0057,centroide_municipal
+4318507,São José do Norte,-31.76395,-51.66465,centroide_municipal
+4318804,São Lourenço do Sul,-31.23345,-52.12163,centroide_municipal
+4322327,Turuçu,-31.4728,-52.15904,centroide_municipal

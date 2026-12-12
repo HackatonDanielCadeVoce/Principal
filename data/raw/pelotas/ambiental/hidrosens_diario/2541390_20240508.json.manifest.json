@@ -1,0 +1,7 @@
+{
+  "file": "data/raw/pelotas/ambiental/hidrosens_diario/2541390_20240508.json",
+  "url": "https://api.thingspeak.com/channels/2541390/feeds.json?start=2024-05-08+00%3A00%3A00&end=2024-05-09+00%3A00%3A00&results=8000",
+  "retrieved_at": "2026-12-12T14:35:41.304958+00:00",
+  "sha256": "80fb9c69175a59e7419c6a6a3a86834ba0ed3b0546cc7a0b5a368f66ec6f96e8",
+  "bytes": 5251
+}

@@ -1,0 +1,85 @@
+sensitivity,target,model,scope,n,mae_people,median_ae_people,mean_bias_people
+zeros_declarados,DH_DESABRIGADOS,mediana_por_tipo,RS_exceto_Pelotas,1408,84.09410511363636,0.0,-83.50319602272727
+zeros_declarados,DH_DESABRIGADOS,mediana_por_tipo,Pelotas,4,234.75,99.5,-234.75
+zeros_declarados,DH_DESABRIGADOS,mediana_por_tipo,Pelotas_maio_2024,1,740.0,740.0,-740.0
+zeros_declarados,DH_DESABRIGADOS,taxa_mediana_por_tipo,RS_exceto_Pelotas,1408,84.34607178489601,0.0,-82.63871646670307
+zeros_declarados,DH_DESABRIGADOS,taxa_mediana_por_tipo,Pelotas,4,234.75,99.5,-234.75
+zeros_declarados,DH_DESABRIGADOS,taxa_mediana_por_tipo,Pelotas_maio_2024,1,740.0,740.0,-740.0
+zeros_declarados,DH_DESABRIGADOS,taxa_media_por_tipo,RS_exceto_Pelotas,1408,98.96371604376678,3.3877789447120574,-55.69831170232262
+zeros_declarados,DH_DESABRIGADOS,taxa_media_por_tipo,Pelotas,4,212.75,124.45006687203548,-88.29993312796455
+zeros_declarados,DH_DESABRIGADOS,taxa_media_por_tipo,Pelotas_maio_2024,1,593.5499331279646,593.5499331279646,-593.5499331279646
+zeros_declarados,DH_DESABRIGADOS,rf_tipo_mes,RS_exceto_Pelotas,1408,87.98385953034162,7.100716247243988,-74.20573510450146
+zeros_declarados,DH_DESABRIGADOS,rf_tipo_mes,Pelotas,4,231.2166777684819,94.27037918845392,-227.78890297819325
+zeros_declarados,DH_DESABRIGADOS,rf_tipo_mes,Pelotas_maio_2024,1,729.4704031164424,729.4704031164424,-729.4704031164424
+zeros_declarados,DH_DESABRIGADOS,rf_regiao,RS_exceto_Pelotas,1408,85.82556289696475,2.6798639255210803,-77.71741561422512
+zeros_declarados,DH_DESABRIGADOS,rf_regiao,Pelotas,4,233.74545363294666,98.06963150320547,-232.8733338198256
+zeros_declarados,DH_DESABRIGADOS,rf_regiao,Pelotas_maio_2024,1,737.0983118991336,737.0983118991336,-737.0983118991336
+zeros_declarados,DH_DESABRIGADOS,rf_regiao_territorio,RS_exceto_Pelotas,1408,86.87152003147106,5.073008122620039,-74.2132019046789
+zeros_declarados,DH_DESABRIGADOS,rf_regiao_territorio,Pelotas,4,232.38305206881702,94.94399741826646,-230.1451828956783
+zeros_declarados,DH_DESABRIGADOS,rf_regiao_territorio,Pelotas_maio_2024,1,735.1684750924577,735.1684750924577,-735.1684750924577
+zeros_declarados,DH_DESABRIGADOS,rf_taxa_regiao_territorio,RS_exceto_Pelotas,1408,91.81161179338905,2.4697178973225915,-63.202337356261346
+zeros_declarados,DH_DESABRIGADOS,rf_taxa_regiao_territorio,Pelotas,4,231.97314576188523,93.94629152377044,-229.64949263512005
+zeros_declarados,DH_DESABRIGADOS,rf_taxa_regiao_territorio,Pelotas_maio_2024,1,735.3526937464696,735.3526937464696,-735.3526937464696
+zeros_declarados,DH_OUTROS AFETADOS,mediana_por_tipo,RS_exceto_Pelotas,1408,9315.394176136364,2272.5,-9231.081676136364
+zeros_declarados,DH_OUTROS AFETADOS,mediana_por_tipo,Pelotas,4,189818.25,215750.5,-189787.75
+zeros_declarados,DH_OUTROS AFETADOS,mediana_por_tipo,Pelotas_maio_2024,1,103939.0,103939.0,-103939.0
+zeros_declarados,DH_OUTROS AFETADOS,taxa_mediana_por_tipo,RS_exceto_Pelotas,1408,9341.337582073045,2395.6825008820124,-9148.943356749855
+zeros_declarados,DH_OUTROS AFETADOS,taxa_mediana_por_tipo,Pelotas,4,189435.1178746031,214984.23574920621,-189021.48574920621
+zeros_declarados,DH_OUTROS AFETADOS,taxa_mediana_por_tipo,Pelotas_maio_2024,1,103172.73574920619,103172.73574920619,-103172.73574920619
+zeros_declarados,DH_OUTROS AFETADOS,taxa_media_por_tipo,RS_exceto_Pelotas,1408,9855.31084271784,2683.8608237247236,-6144.640640436479
+zeros_declarados,DH_OUTROS AFETADOS,taxa_media_por_tipo,Pelotas,4,174329.5619051756,184773.1238103512,-158810.3738103512
+zeros_declarados,DH_OUTROS AFETADOS,taxa_media_por_tipo,Pelotas_maio_2024,1,72961.62381035119,72961.62381035119,-72961.62381035119
+zeros_declarados,DH_OUTROS AFETADOS,rf_tipo_mes,RS_exceto_Pelotas,1408,8706.643519331757,2363.1226158332165,-6728.332751330425
+zeros_declarados,DH_OUTROS AFETADOS,rf_tipo_mes,Pelotas,4,188505.99038447166,213200.48076894335,-187261.2429464794
+zeros_declarados,DH_OUTROS AFETADOS,rf_tipo_mes,Pelotas_maio_2024,1,101337.40117878543,101337.40117878543,-101337.40117878543
+zeros_declarados,DH_OUTROS AFETADOS,rf_regiao,RS_exceto_Pelotas,1408,8799.311832263267,1961.875002889835,-7109.357562228199
+zeros_declarados,DH_OUTROS AFETADOS,rf_regiao,Pelotas,4,188081.13762838108,212344.70021032396,-186368.38691858522
+zeros_declarados,DH_OUTROS AFETADOS,rf_regiao,Pelotas_maio_2024,1,100491.90184023968,100491.90184023968,-100491.90184023968
+zeros_declarados,DH_OUTROS AFETADOS,rf_regiao_territorio,RS_exceto_Pelotas,1408,9043.536092043198,2212.855869461847,-7631.30072627605
+zeros_declarados,DH_OUTROS AFETADOS,rf_regiao_territorio,Pelotas,4,188914.35481950757,213942.70963901517,-187988.19863241346
+zeros_declarados,DH_OUTROS AFETADOS,rf_regiao_territorio,Pelotas_maio_2024,1,102114.73165221863,102114.73165221863,-102114.73165221863
+zeros_declarados,DH_OUTROS AFETADOS,rf_taxa_regiao_territorio,RS_exceto_Pelotas,1408,9252.344506662437,2200.917658970713,-7094.72467623479
+zeros_declarados,DH_OUTROS AFETADOS,rf_taxa_regiao_territorio,Pelotas,4,186231.2779843908,208414.23178284316,-183219.40137595692
+zeros_declarados,DH_OUTROS AFETADOS,rf_taxa_regiao_territorio,Pelotas_maio_2024,1,95229.21678255404,95229.21678255404,-95229.21678255404
+excluir_todos_humanos_zero,DH_DESABRIGADOS,mediana_por_tipo,RS_exceto_Pelotas,1293,91.36426914153132,0.0,-89.90719257540603
+excluir_todos_humanos_zero,DH_DESABRIGADOS,mediana_por_tipo,Pelotas,4,234.75,99.5,-234.75
+excluir_todos_humanos_zero,DH_DESABRIGADOS,mediana_por_tipo,Pelotas_maio_2024,1,740.0,740.0,-740.0
+excluir_todos_humanos_zero,DH_DESABRIGADOS,taxa_mediana_por_tipo,RS_exceto_Pelotas,1293,92.18538795202741,0.0,-88.4612610948426
+excluir_todos_humanos_zero,DH_DESABRIGADOS,taxa_mediana_por_tipo,Pelotas,4,234.75,99.5,-234.75
+excluir_todos_humanos_zero,DH_DESABRIGADOS,taxa_mediana_por_tipo,Pelotas_maio_2024,1,740.0,740.0,-740.0
+excluir_todos_humanos_zero,DH_DESABRIGADOS,taxa_media_por_tipo,RS_exceto_Pelotas,1293,110.16240528291804,4.783056081478355,-55.24153538011747
+excluir_todos_humanos_zero,DH_DESABRIGADOS,taxa_media_por_tipo,Pelotas,4,243.0905037875898,193.68100757517954,-19.06899242482045
+excluir_todos_humanos_zero,DH_DESABRIGADOS,taxa_media_por_tipo,Pelotas_maio_2024,1,524.3189924248204,524.3189924248204,-524.3189924248204
+excluir_todos_humanos_zero,DH_DESABRIGADOS,rf_tipo_mes,RS_exceto_Pelotas,1293,96.66805179252803,10.191773747157953,-77.09857907115392
+excluir_todos_humanos_zero,DH_DESABRIGADOS,rf_tipo_mes,Pelotas,4,228.5802114818567,89.62693568102819,-223.48432460827772
+excluir_todos_humanos_zero,DH_DESABRIGADOS,rf_tipo_mes,Pelotas_maio_2024,1,724.8752008182125,724.8752008182125,-724.8752008182125
+excluir_todos_humanos_zero,DH_DESABRIGADOS,rf_regiao,RS_exceto_Pelotas,1293,94.80969056847066,8.02912558695793,-80.10817460407083
+excluir_todos_humanos_zero,DH_DESABRIGADOS,rf_regiao,Pelotas,4,233.03887186694396,97.66477567323355,-232.10121949342158
+excluir_todos_humanos_zero,DH_DESABRIGADOS,rf_regiao,Pelotas_maio_2024,1,734.950631374264,734.950631374264,-734.950631374264
+excluir_todos_humanos_zero,DH_DESABRIGADOS,rf_regiao_territorio,RS_exceto_Pelotas,1293,93.23784228234284,5.505827853137101,-80.45704184712308
+excluir_todos_humanos_zero,DH_DESABRIGADOS,rf_regiao_territorio,Pelotas,4,221.7972138329534,77.49465482026145,-209.17808352551185
+excluir_todos_humanos_zero,DH_DESABRIGADOS,rf_regiao_territorio,Pelotas_maio_2024,1,713.448496665651,713.448496665651,-713.448496665651
+excluir_todos_humanos_zero,DH_DESABRIGADOS,rf_taxa_regiao_territorio,RS_exceto_Pelotas,1293,103.5716628654351,2.4825577136311714,-63.99454661667818
+excluir_todos_humanos_zero,DH_DESABRIGADOS,rf_taxa_regiao_territorio,Pelotas,4,212.58120369449094,77.3895376469683,-190.91516881486635
+excluir_todos_humanos_zero,DH_DESABRIGADOS,rf_taxa_regiao_territorio,Pelotas_maio_2024,1,695.0987339493398,695.0987339493398,-695.0987339493398
+excluir_todos_humanos_zero,DH_OUTROS AFETADOS,mediana_por_tipo,RS_exceto_Pelotas,1293,9805.942768754834,1931.0,-9471.586233565351
+excluir_todos_humanos_zero,DH_OUTROS AFETADOS,mediana_por_tipo,Pelotas,4,189518.75,215151.5,-189188.75
+excluir_todos_humanos_zero,DH_OUTROS AFETADOS,mediana_por_tipo,Pelotas_maio_2024,1,103340.0,103340.0,-103340.0
+excluir_todos_humanos_zero,DH_OUTROS AFETADOS,taxa_mediana_por_tipo,RS_exceto_Pelotas,1293,9878.315453235919,2612.1559879275173,-8805.729222233107
+excluir_todos_humanos_zero,DH_OUTROS AFETADOS,taxa_mediana_por_tipo,Pelotas,4,182363.28654087332,200840.57308174664,-174877.82308174664
+excluir_todos_humanos_zero,DH_OUTROS AFETADOS,taxa_mediana_por_tipo,Pelotas_maio_2024,1,89029.07308174667,89029.07308174667,-89029.07308174667
+excluir_todos_humanos_zero,DH_OUTROS AFETADOS,taxa_media_por_tipo,RS_exceto_Pelotas,1293,10266.185439905867,2851.1946519274966,-6057.798094055803
+excluir_todos_humanos_zero,DH_OUTROS AFETADOS,taxa_media_por_tipo,Pelotas,4,166993.21844216768,170100.43688433536,-144137.68688433536
+excluir_todos_humanos_zero,DH_OUTROS AFETADOS,taxa_media_por_tipo,Pelotas_maio_2024,1,58288.93688433539,58288.93688433539,-58288.93688433539
+excluir_todos_humanos_zero,DH_OUTROS AFETADOS,rf_tipo_mes,RS_exceto_Pelotas,1293,9512.027633855878,2892.7704504747066,-5928.036489875973
+excluir_todos_humanos_zero,DH_OUTROS AFETADOS,rf_tipo_mes,Pelotas,4,187465.17813806492,211118.85627612987,-185338.9431463976
+excluir_todos_humanos_zero,DH_OUTROS AFETADOS,rf_tipo_mes,Pelotas_maio_2024,1,99275.83931871063,99275.83931871063,-99275.83931871063
+excluir_todos_humanos_zero,DH_OUTROS AFETADOS,rf_regiao,RS_exceto_Pelotas,1293,9484.942554538802,2822.0157307594704,-6255.630199694581
+excluir_todos_humanos_zero,DH_OUTROS AFETADOS,rf_regiao,Pelotas,4,187357.87589843763,210904.25179687524,-185053.36823424994
+excluir_todos_humanos_zero,DH_OUTROS AFETADOS,rf_regiao,Pelotas_maio_2024,1,99036.60812196445,99036.60812196445,-99036.60812196445
+excluir_todos_humanos_zero,DH_OUTROS AFETADOS,rf_regiao_territorio,RS_exceto_Pelotas,1293,9629.45642641964,2454.446978998881,-7877.898427844677
+excluir_todos_humanos_zero,DH_OUTROS AFETADOS,rf_regiao_territorio,Pelotas,4,187238.06739630122,210592.40938733928,-184629.65938733928
+excluir_todos_humanos_zero,DH_OUTROS AFETADOS,rf_regiao_territorio,Pelotas_maio_2024,1,98778.63479260243,98778.63479260243,-98778.63479260243
+excluir_todos_humanos_zero,DH_OUTROS AFETADOS,rf_taxa_regiao_territorio,RS_exceto_Pelotas,1293,9937.952177812416,2355.724942623625,-6799.779474309817
+excluir_todos_humanos_zero,DH_OUTROS AFETADOS,rf_taxa_regiao_territorio,Pelotas,4,177681.82706576207,191477.65413152412,-165943.7465926789
+excluir_todos_humanos_zero,DH_OUTROS AFETADOS,rf_taxa_regiao_territorio,Pelotas_maio_2024,1,78808.46920921456,78808.46920921456,-78808.46920921456

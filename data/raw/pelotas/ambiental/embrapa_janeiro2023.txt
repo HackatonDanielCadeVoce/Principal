@@ -1,0 +1,406 @@
+      ESTAÇÃO
+  AGROCLIMATOLÓGICA
+     DE PELOTAS
+
+
+        CONVÊNIO
+     EMBRAPA/UFPEL/INMET
+
+
+
+
+      BOLETIM
+
+AGROCLIMATOLÓGICO
+
+
+
+
+    JANEIRO, 2023
+        ESTAÇÃO AGROCLIMATOLÓGICA DE                                 PELOTAS
+
+                      Operada através de Convênio
+
+                E M B R A P A/C P A C T/R E C U R S O S N A T U R A I S
+                       U F P E L/F A E M/F I T O T E C N I A
+                            I N M E T/8° D I S M E
+
+
+
+            Coordenador : Prof. Dr. Edgar Ricardo Schöffel - UFPel
+               Coord. Subst. : Dr. Silvio Steinmetz - Embrapa
+
+
+                         Periodicidade do Boletim: Mensal
+                            Edição: Embrapa/UFPel
+
+
+                    ENDEREÇOS:
+Via Embrapa                           Via UFPel
+E. E. Terras Baixas/CPACT             FAEM/Fitotecnia
+Cx. Postal 403                        Cx. Postal 354
+96001-970-Pelotas-RS                  96001-970- Pelotas-RS
+Tel. (053) 999886402
+e-mail: vilson.garcia@embrapa.br
+http://www.agromet.cpact.embrapa.br
+
+
+
+Notas:
+      1. Coordenadas Geográficas da Estação:
+Latitude: 31° 52’ 00” S
+Longitude: 52° 21’ 24” W. GRW
+Altitude: 13,24 m
+      2. Normais relativas ao período 1971/2000
+      3. A Estação dispõe de dados desde 01/05/1888
+      4. Observadores: Vilson Nunes Garcia
+                         Ivanilso Rosa de Oliveira
+                         Ianuska Ramos Oliveira
+
+    5. Elaboração do Boletim: Denise Duarte dos Santos
+                               Vilson Nunes Garcia
+                         LEGENDA
+
+
+
+
+        TA      = TEMPERATURA MÉDIA DIÁRIA ( °C )
+        TM     =    TEMPERATURA MÁXIMA ( °C )
+        Tm      =    TEMPERATURA MÍNIMA ( °C )
+        A       =    AMPLITUDE ( °C )
+        TmR =       TEMPERATURA MÍNIMA DE RELVA ( °C )
+        UR     =     UMIDADE RELATIVA ( % )
+        N       =    NEBULOSIDADE ( ESCALA DE 0 A 10 )
+        PR     =     PRECIPITAÇÃO PLUVIOMÉTRICA ( mm ) (*)
+        PrAc = PRECIPITAÇÃO PLUVIOMÉTRICA ACUMULADA ( mm ) (**)
+        EV     =     EVAPORAÇÃO, Tanque Tipo Classe "A" ( mm )
+        EVP =       EVAPORAÇÃO, Evaporímetro de Piche (mm)
+        I      =     INSOLAÇÃO ( horas e décimos )
+        PB =        PRESSÃO BAROMÉTRICA (mb)
+        VM =        VELOCIDADE MÉDIA DO VENTO à 7 m de altura( m.s-1)
+        VX =        VELOCIDADE MÁXIMA DO VENTO à 7 m de altura (m.s-1)
+        DV =        DIREÇÃO Predominante DO VENTO
+        DVX=        DIREÇÃO DO VENTO NA VELOCIDADE MÁXIMA
+        VM² =       VELOCIDADE MÉDIA DO VENTO a 2 m de altura (m.s-1)
+        RS =        RADIAÇÃO SOLAR ( cal.cm-2.dia-1)
+* Precipitação pluviométrica registrada nas leituras das 9h,15h e 21h
+** Precipitação pluviométrica registrada nas leituras das 15h,21h e 9h, colocada no dia da última leitura
+                                    Estação Agroclimatológica de Pelotas
+
+
+                                     Convênio Embrapa / UFPel / INMET
+
+
+Local: Campus da UFPel                             Mês: Janeiro                     Ano: 2023
+                                    Elementos                              MÊS      NORMAL
+Temperatura média ( °C )
+                                                                            24,5      23,2
+Temperatura média das mínimas ( °C )
+                                                                            19,8      19,1
+Temperatura mínima absoluta ( °C )
+                                                                            17,1      10,0
+Temperatura média das máximas ( °C )
+                                                                            31,1      28,2
+Temperatura máxima absoluta ( °C )
+                                                                            34,7      39,0
+Precipitação pluviométrica ( mm ) (vide legenda)
+                                                                            84,8      119,1
+Precipitação acumulada (vide legenda)
+                                                                            71,0      115,9
+Precipitação máxima em 24 horas ( mm )
+                                                                            32,7      82,0
+Número de dias de precipitação
+                                                                            9,0       11,7
+Umidade Relativa ( % )
+                                                                            78,6      77,4
+Evaporação tanque classe "A" ( mm )
+                                                                           245,0      205,3
+Insolação total ( horas e décimos)
+                                                                           275,9      251,2
+Radiação solar ( cal.cm-2.dia-1 )
+                                                                           508,3      498,2
+Nebulosidade ( 0 -10 )
+                                                                            4,2        5,9
+Pressão Barométrica ( mb )
+                                                                           1011,9    1011,4
+Velocidade média do vento a 7 m ( m.s-1 )
+                                                                            3,2        3,9
+Direção predominante do vento
+                                                                            NE         NE
+Velocidade máxima do vento ( m.s-1 )
+                                                                            20,5      23,0
+Direção do vento na velocidade máxima
+                                                                            SE        SW
+Número de dias de geada
+                                                                            0,0        0,0
+Número de dias de granizo
+                                                                            1,0        0,0
+Número de dias de orvalho
+                                                                            15,0      11,1
+Número de dias de nevoeiro
+                                                                            9,0        2,0
+Datas de ocorrência de geadas: 0
+Datas de ocorrência de granizo: 12
+Datas de ocorrência de orvalho: 1-2-3-4-5-6-7-10-16-19-20-21-22-23-30
+Datas de ocorrência de nevoeiro: 9-11-12-15-16-17-19-20-21
+                                                                                         vng/iro
+                              Estação Agroclimatológica de Pelotas
+
+
+                                 Convênio Embrapa/UFPel/INMET
+
+
+Local: Campus da UFPel                               Mês: Janeiro              Ano: 2023
+
+     Dias         PB       UR        PR*    PrAc**     EV      EVP     RS       I      N
+       1         1010,7   82,2       0,0     0,0      11,0     7,8    569     10,1    3,7
+       2         1004,4   75,5       0,7     0,0       9,2     4,5    576     10,3    2,3
+       3         1017,6   65,5       0,0     0,7      11,3     5,5    638     12,0    1,3
+       4         1009,8   73,0       0,0     0,0       7,5     6,1    589     10,7    2,3
+       5         1013,4   73,8       0,0     0,0      10,6     5,5    661     12,5    3,0
+       6         1018,3   63,5       0,0     0,0       9,4     5,6    612     11,2    2,3
+       7         1021,3   72,0       0,0     0,0       8,9     7,9    623     11,5    5,0
+       8         1019,2   84,3       4,0     3,0       9,5     5,8    585     10,5    4,3
+       9         1013,5   73,0       0,0     1,0       8,1     4,7    647     12,2    2,7
+      10         1010,7   78,3       0,0     0,0       9,5     6,0    573     10,2    3,7
+      11         1018,2   77,8       0,0     0,0      11,6     4,4    564     10,0    4,0
+      12         1014,7   73,8      10,0     0,0       6,0     5,7    416      6,0    5,7
+      13         1006,8   93,5      32,7    20,2       1,5     3,8    203      0,2    9,3
+      14         1008,8   76,0       0,2     22,7      9,2     1,0    487      7,9    5,3
+      15         1013,7   80,8       0,0     0,0       8,9     4,2    663     12,7    2,0
+      16         1013,0   82,8       0,0     0,0       8,5     4,3    629     11,8    1,3
+      17         1014,6   79,8       0,0     0,0       9,2     4,1    576     10,4    3,0
+      18         1017,3   78,0       0,0     0,0       8,9     4,8    286      2,5    8,0
+      19         1015,5   83,0       0,0     0,0       4,6     4,9    271      2,1    8,3
+      20         1010,9   84,3       0,0     0,0       6,7     3,9    446      6,9    7,3
+      21         1008,1   81,0       0,0     0,0       4,6     3,8    306      3,4    6,3
+      22         1007,4   83,5       0,0     0,0       9,4     3,4    642     12,3    1,7
+      23         1007,5   74,0       0,0     0,0      10,7     5,2    292     10,9    2,0
+      24         1007,6   76,0       0,0     0,0       8,1     5,4    598     11,1    1,7
+      25         1009,1   73,8       0,0     0,0       9,3     3,8    614     11,6    2,3
+      26         1008,8   85,3       0,0     0,0       3,2     5,4    201      0,3    7,7
+      27         1008,1   69,0       0,0     0,0       8,8     2,2    615     11,7    2,3
+      28         1012,6   93,5      22,2     0,0       2,5     5,0    361      4,7    6,7
+      29         1012,6   84,8       1,0     23,2      7,3     1,8    578     10,7    7,0
+      30         1006,9   81,2       0,2     0,2       8,0     2,9    550     10,0    4,0
+      31         1006,8   83,8      13,4     0,0       3,0     3,8    386      7,5    2,3
+
+
+   MÉDIA         1011,9   78,6                                        508,3           4,2
+  MÁXIMA         1021,3   93,5      32,7     23,2                     663,0
+  MÍNIMA         1004,4   63,5                                        201,0
+   TOTAL                            84,4     71,0    245,0    143,2           275,9
+* vide legenda            ** vide legenda                                             vng/iro
+                          Estação Agroclimatológica de Pelotas
+
+
+                              Convênio Embrapa/UFPel/INMET
+
+
+Local: Campus da UFPel                           Mês: Janeiro             Ano: 2023
+     Dias        TmR     TM       Tm       A       TA      VM    DPV   VX       DVX
+      1          11,8    31,7     18,7    13,0    25,3     4,5   NE    13,8     NE
+      2          21,3    33,7     23,1    10,6    27,0     4,6   SW    13,1     SW
+      3          16,4    30,3     17,6    12,7    23,0     3,1   SW    5,5      SW
+      4          11,8    33,9     17,1    16,8    24,1     2,6   SW    8,0      SW
+      5          12,3    30,9     17,6    13,3    24,1     3,4   SE    12,2     SE
+      6          12,8    29,1     18,2    10,9    24,2     4,8   NE    12,4      E
+      7          13,8    29,5     19,7    9,8     24,3     4,1   NE    12,5     NE
+      8          16,3    29,2     19,9    9,3     23,0     4,1   NE    10,1     NE
+      9          14,3    29,6     18,1    11,5    23,1     4,7   NE    13,0     NE
+      10         13,3    30,1     18,6    11,5    24,0     2,6   NE    10,1     NE
+      11         13,7    34,3     18,6    15,7    25,9     2,8   NE    4,3      NE
+      12         17,1    33,5     22,1    11,4    26,5     2,8   SW    10,9     SW
+      13         14,9    24,3     21,1    3,2     22,0     2,0    S    4,0       S
+      14         13,5    28,8     19,7    8,8     23,1     3,1   SW    9,2      SW
+      15         16,8    33,5     18,4    15,1    23,7     2,7    E    6,2       E
+      16         11,8    31,1     17,5    13,6    23,2     3,7    E    8,8       E
+      17         15,3    30,9     19,1    11,8    25,0     3,6    E    12,0      E
+      18         18,8    28,5     21,3    7,2     24,5     4,0    E    8,0       E
+      19         18,3    27,4     21,6    5,8     24,1     3,5    E    8,2       E
+      20         15,8    29,3     20,3    9,0     24,2     4,1   NE    12,0     NE
+      21         19,3    31,2     22,1    9,1     24,7     2,1   NE    3,3      SW
+      22         16,3    34,6     20,7    13,9    26,1     1,4   SW    4,0       S
+      23         13,1    33,7     19,2    14,6    24,6     2,6   SE    6,8       E
+      24         14,5    31,5     18,4    13,1    24,4     2,4    E    9,3      SE
+      25         13,9    32,8     19,3    13,5    25,4     3,1    E    9,0       E
+      26         18,3    28,3     22,7    5,6     24,5     3,5   NE    15,6     NE
+      27         15,6    34,7     19,2    15,5    27,1     3,6   NE    4,8      SE
+      28         19,3    33,9     22,5    11,4    25,2     1,3   SW    20,5     SE
+      29         19,1    29,5     20,8    8,7     24,5     3,2   SW    12,2      S
+      30         17,2    31,5     20,0    11,5    24,9     1,9   SW    4,6       E
+      31         17,1    32,5     20,3    12,2    25,3     2,3    E    12,9     NW
+
+
+    MÉDIA        15,6    31,1     19,8    11,3    24,5     3,2
+   MÁXIMA                34,7             16,8             4,8   NE    20,5     SE
+   MÍNIMA        11,8             17,1    3,2              1,3
+                                                                                 vng/iro
+                         Estação Agroclimatológica de Pelotas
+
+
+                           Convênio Embrapa/UFPel/INMET
+
+
+Local: Campus da UFPel                    Mês: Janeiro               Ano: 2023
+                         Temperatura Média do Solo Gramado
+                                   Profundidade, m
+   Dias       0,02       0,05    0,10     0,15       0,20   0,30   0,40    0,50
+     1        29,2       30,0    28,1     27,0       25,9   25,9   26,1    25,3
+     2        29,3       28,6    27,4     27,0       26,2   26,3   25,6    25,9
+     3        31,7       29,2    27,3     26,3       25,5   25,6   25,9    25,6
+     4        32,7       29,6    27,4     26,6       25,6   25,5   26,0    25,6
+     5        32,4       29,7    27,8     26,8       25,8   25,9   26,3    25,9
+     6        31,0       29,5    27,4     26,5       25,8   26,1   26,4    25,9
+     7        30,3       29,0    27,3     26,5       25,8   26,0   26,3    25,7
+     8        27,9       27,9    27,2     26,5       26,2   26,3   26,6    25,8
+     9        29,8       28,6    27,0     26,0       25,4   25,7   26,1    25,9
+    10        29,7       29,1    27,4     26,6       25,7   25,9   26,2    25,4
+    11        32,8       30,4    28,4     27,2       26,1   26,1   26,4    26,0
+    12        31,4       29,7    28,0     27,2       26,4   26,4   27,0    26,3
+    13        25,7       25,9    26,0     25,8       25,8   26,1   26,2    25,9
+    14        25,6       25,7    25,5     25,3       25,3   25,7   25,5    25,4
+    15        28,1       27,7    26,0     25,5       25,0   25,5   25,6    25,6
+    16        33,4       28,8    27,4     26,7       25,9   26,2   26,1    26,0
+    17        33,1       29,1    27,9     27,3       26,3   26,6   26,8    26,2
+    18        27,6       27,4    27,0     26,8       26,1   26,6   26,9    26,3
+    19        27,2       27,0    26,6     26,2       25,6   26,1   26,4    26,0
+    20        27,8       27,0    26,3     26,0       25,4   25,9   26,2    25,8
+    21        28,6       27,7    27,2     26,9       26,7   26,5   26,8    26,5
+    22        29,0       28,5    28,0     27,8       27,1   27,1   27,2    26,4
+    23        31,1       29,7    28,5     18,1       27,2   27,3   27,5    26,5
+    24        31,2       29,5    28,5     28,3       27,4   27,5   27,7    26,7
+    25        31,7       30,1    28,9     28,5       27,6   27,7   27,8    26,8
+    26        26,9       27,4    27,3     27,3       26,9   27,3   27,5    26,8
+    27        32,0       30,2    28,8     28,1       27,2   27,2   27,4    26,5
+    28        26,0       26,2    27,0     27,7       27,1   27,3   27,6    26,8
+    29        28,3       27,8    26,9     26,5       25,9   26,3   26,7    26,4
+    30        28,6       28,4    27,9     27,6       26,8   26,9   27,1    26,4
+    31        29,2       28,4    27,8     27,7       26,7   27,3   27,5    26,7
+
+
+  MÉDIA       29,7       28,5    27,4     26,6       26,2   26,4   26,4    26,6
+                                                                             vng/iro
+                                Estação Agroclimatológica de Pelotas
+
+
+                                 Convênio Embrapa/UFPel/INMET
+
+
+Local: Campus da UFPel                               Mês: Janeiro              Ano: 2023
+                                Temperatura Média do Solo Desnudo
+                                           Profundidade, m
+    Dias      0,02       0,05       0,10      0,15     0,20    0,30    0,40   0,50   1,00
+     1        35,3       30,3       32,4      31,1     29,8    29,1    28,6   29,4   26,1
+     2        32,4       31,3       30,7      30,1     29,4    29,3    28,5   29,1   26,4
+     3        33,9       32,0       31,1      30,0     28,5    28,4    28,1   28,2   26,4
+     4        34,5       32,9       31,1      30,2     29,0    28,8    28,6   28,8   26,4
+     5        33,8       32,3       31,6      30,4     29,1    28,8    28,6   28,9   26,4
+     6        32,7       31,5       30,7      29,7     29,0    28,9    28,9   28,9   26,5
+     7        31,8       30,8       30,3      26,5     28,7    28,5    28,3   28,9   26,5
+     8        28,4       27,8       27,6      27,8     27,8    28,3    28,4   28,4   26,5
+     9        32,1       30,8       29,8      28,8     27,8    27,8    27,5   27,6   26,4
+    10        32,4       31,7       30,8      29,9     28,7    28,4    31,4   28,5   26,4
+    11        34,3       33,2       31,5      30,7     30,0    28,8    28,8   28,9   26,6
+    12        33,1       32,1       29,7      30,6     29,5    29,3    29,0   29,4   25,0
+    13        26,3       26,7       26,9      26,9     27,1    27,3    27,8   27,7   27,9
+    14        26,3       26,1       26,2      26,1     26,0    26,3    26,6   25,4   26,0
+    15        28,9       26,7       25,7      25,3     25,4    25,8    26,0   26,0   25,6
+    16        33,5       31,2       29,4      28,4     27,2    26,8    27,0   26,8   25,6
+    17        33,6       32,0       30,8      29,8     28,4    28,1    27,8   27,7   26,0
+    18        29,6       29,5       29,2      28,8     28,2    28,2    28,0   28,1   26,3
+    19        28,5       28,0       27,8      27,4     27,3    27,4    27,5   27,5   26,4
+    20        29,2       28,5       28,0      27,4     27,0    27,1    27,1   27,3   26,1
+    21        30,8       29,9       29,4      28,9     28,3    27,7    27,7   27,7   26,1
+    22        33,3       32,5       31,8      31,0     30,7    30,0    29,0   29,6   26,2
+    23        34,4       33,2       32,5      32,0     31,1    30,3    29,3   30,4   26,8
+    24        33,4       32,5       32,2      31,7     31,0    30,5    29,7   30,6   27,1
+    25        33,5       32,9       32,6      32,0     31,3    30,7    29,9   30,8   27,4
+    26        28,1       28,7       29,2      29,2     29,4    29,6    29,4   29,7   27,5
+    27        33,6       32,5       32,0      31,3     30,3    29,5    28,9   29,7   27,2
+    28        27,4       28,8       30,0      30,2     30,1    29,8    29,4   29,9   27,4
+    29        29,4       28,5       28,0      27,5     27,1    27,3    27,6   27,4   27,1
+    30        31,3       30,5       30,2      29,5     28,7    28,3    27,7   28,4   26,7
+    31        31,5       30,6       30,3      29,9     29,3    29,1    28,5   29,2   26,9
+
+
+  MÉDIA       31,5       30,5       30,0      29,3     28,7    28,5    28,4   28,5   26,5
+                                                                                      vng/iro
+          Estação Agroclimatológica de Pelotas
+
+
+            Convênio Embrapa/UFPel/INMET
+
+
+Local: Campus da UFPel          Mês: Janeiro     Ano:2023
+     Temperatura Média do Solo com Cobertura Morta
+                     Profundidade, m
+   Dias       0,02       0,05    0,10     0,20     0,30
+     1        33,3       29,2    28,0     27,1     26,9
+     2        30,9       28,6    27,7     27,4     27,4
+     3        33,0       28,6    27,2     27,0     26,8
+     4        32,9       29,0    27,9     26,9     27,1
+     5        32,8       29,0    27,8     26,9     27,2
+     6        32,1       28,4    27,5     27,6     27,3
+     7        32,3       28,2    27,3     27,0     27,1
+     8        28,7       28,9    27,7     27,0     27,3
+     9        32,0       28,2    26,9     26,6     26,8
+    10        29,3       28,6    27,5     27,2     27,0
+    11        33,0       29,9    28,3     27,5     27,6
+    12        32,3       29,2    28,3     27,7     27,8
+    13        25,9       26,3    26,1     26,6     26,7
+    14        26,0       26,0    25,6     26,0     25,7
+    15        30,9       29,5    25,4     25,5     25,9
+    16        32,9       28,6    27,1     26,5     26,5
+    17        32,8       28,8    27,6     27,1     27,0
+    18        29,0       27,4    26,9     26,9     26,9
+    19        27,5       26,9    26,6     26,4     26,6
+    20        28,4       27,2    26,5     26,2     26,5
+    21        30,5       28,1    27,3     26,8     26,9
+    22        30,4       28,7    28,0     28,1     27,6
+    23        33,5       26,9    28,7     28,2     28,1
+    24        32,7       29,6    28,9     28,5     28,4
+    25        32,2       30,0    29,2     28,8     28,7
+    26        27,3       27,8    27,7     28,2     28,3
+    27        33,0       30,1    29,1     28,4     28,2
+    28        28,2       28,0    28,3     28,5     28,5
+    29        29,8       28,3    27,5     27,2     27,4
+    30        29,7       29,0    28,3     27,8     27,7
+    31        32,3       29,0    28,2     28,1     28,0
+
+
+  MÉDIA       30,8       28,5    27,6     27,3     27,3
+                                                     vng/iro
+                                                   Estação Agroclimatológica de Pelotas
+                                                    Convênio Embrapa/UFPel/INMET
+                                                      Chuvas de Janeiro (1893-2023)
+                                                            Desvio da Média
+
+                                                                                                                      2023 (84,4)
+ 250,0
+                Média (1893-2023) = 107,92
+ 200,0
+
+
+ 150,0
+
+
+ 100,0
+mm
+     50,0
+
+
+      0,0
+
+
+ -50,0
+
+
+-100,0
+            93 96 99 2 5 8 11 14 17 20 23 26 29 32 35 38 41 44 47 50 53 56 59 62 65 68 71 74 77 80 83 86 89 92 95 98 01 04 07 10 13 16 19 22
+
+
+                                                                           Anos
+
+                                                                                                                                          dds
+

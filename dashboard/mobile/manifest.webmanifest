@@ -1,0 +1,11 @@
+{
+  "name": "NEXO Mobile — Resiliência Climática Pelotas",
+  "short_name": "NEXO Pelotas",
+  "description": "Interface mobile offline-first para População, Voluntários e Entregadores em Pelotas (RS).",
+  "start_url": "/mobile/",
+  "scope": "/mobile/",
+  "display": "standalone",
+  "background_color": "#070d18",
+  "theme_color": "#0d1626",
+  "lang": "pt-BR"
+}

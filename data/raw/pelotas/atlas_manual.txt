@@ -1,0 +1,895 @@
+BASE DE DADOS
+DO ATLAS DIGITAL DE
+DESASTRES NO BRASIL
+MANUAL DE APLICAÇÃO
+
+
+
+
+           DEFESA CIVIL
+
+
+
+
+             BRASIL
+           MINISTÉRIO DO DESENVOLVIMENTO REGIONAL (MDR)
+
+       SECRETARIA NACIONAL DE PROTEÇÃO E DEFESA CIVIL (SEDEC)
+
+  FUNDAÇÃO DE AMPARO À PESQUISA E EXTENSÃO UNIVERSITÁRIA (FAPEU)
+
+           UNIVERSIDADE FEDERAL DE SANTA CATARINA (UFSC)
+
+ CENTRO DE ESTUDOS E PESQUISAS EM ENGENHARIA E DEFESA CIVIL (CEPED)
+
+
+
+
+  BASE DE DADOS
+DO ATLAS DIGITAL DE
+DESASTRES NO BRASIL
+   MANUAL DE APLICAÇÃO
+SUMÁRIO
+
+INTRODUÇÃO                                         4
+
+REGISTROS DE OCORRÊNCIAS                           6
+ FORMULÁRIO DE INFORMAÇÕES DO DESASTRE (FIDE)       8
+
+
+METODOLOGIA                                        16
+ OBTENÇÃO DOS DADOS                                17
+
+ TRATAMENTO DOS DADOS                              18
+   ANÁLISE DE ERROS DE PREENCHIMENTO               18
+
+   CONFERÊNCIA DE DADOS DUPLICADOS                 18
+
+   ANÁLISES SETORIAIS E REGIONAIS DE OCORRÊNCIAS   20
+
+
+
+ ATUALIZAÇÃO DOS VALORES MONETÁRIOS                21
+
+ CONSIDERAÇÕES FINAIS                              22
+
+
+METADADOS                                          23
+INTRODUÇÃO
+BASE DE DADOS DO ATLAS DIGITAL DE DESASTRES NO BRASIL
+
+
+
+
+     INTRODUÇÃO
+     O Atlas Digital de Desastres no Brasil possibilita a       base de dados nacional, mas sim para cumprimento
+     consulta e visualização de dados sobre a ocorrência        do processo de solicitação de recursos para as ações
+     de desastres no Brasil, e tem como principal objeti-       de resposta e reconstrução.
+     vo fornecer informações sistematizadas que servem              No entanto, a formalização desse processo,
+     como instrumento de apoio à tomada de decisão              apoiado legalmente, torna possível, após adequado
+     sobre investimentos e políticas públicas voltadas à        tratamento das informações, a criação do banco de
+     redução de riscos de desastres e dos impactos de-          dados nacional de desastres.
+     correntes.                                                     Nesse sentido, diante do seu aspecto de ferra-
+         Mesmo com ajustes metodológicos, a versão digi-        menta de apoio à gestão, o Atlas deve admitir um ca-
+     tal segue as mesmas premissas básicas do Atlas Bra-        ráter de sistema de informação contínua, demandan-
+     sileiro de Desastres Naturais, tendo como vantagem         do assim a atualização frequente dos novos registros
+     o acesso dinâmico à informação e região de interesse       e até mesmo a correção de dados já disponíveis.
+     do usuário, além da possibilidade de exportar do siste-        Dessa forma, o presente documento tem como
+     ma a base de dados completa para consultas internas.       objetivo instruir os usuários sobre como os dados
+         Os dados utilizados para sua criação são extraídos     de ocorrências de desastres são historicamente re-
+     dos registros realizados pelos estados e municípios no     gistrados, tratados e estruturados para, somente
+     Sistema Integrado de Informações sobre Desastres           depois desse processo, serem disponibilizados na
+     (S2ID). Apesar de serem dados oficiais, é importante       plataforma do Atlas. Para isso, o documento encon-
+     destacar que o processo de registro desses eventos         tra-se dividido em três capítulos principais, confor-
+     não foi estabelecido com o intuito de construir uma        me apresentado a seguir:
+
+
+
+
+         Registro de ocorrências                       Metodologia                             Metadados
+         Histórico do processo de             Apresentação da metodologia                  Descrição dos dados
+      registro de desastres no Brasil.          de tratamento dos dados                apresentados na base de
+                                                 aplicada aos registros de            dados fornecida por meio da
+                                                    desastres no Brasil.             plataforma do Atlas Digital de
+                                                                                           Desastres no Brasil.
+
+
+
+
+5     MANUAL DE APLICAÇÃO
+REGISTROS DE
+OCORRÊNCIAS
+BASE DE DADOS DO ATLAS DIGITAL DE DESASTRES NO BRASIL
+
+
+
+
+     REGISTROS DE
+     OCORRÊNCIAS
+     Ao longo da história, o processo de registro de de-     reconhecimento de Situação de Emergência (SE) e
+     sastres no Brasil passou por mudanças significa-        de Estado de Calamidade Pública (ECP) por meio
+     tivas, que permitiram com que fosse consolidada         do Sistema Integrado de Informações sobre De-
+     e estabelecida uma base de dados relacionada as         sastres (S2ID).
+     ocorrências de desastres no país.                           Em conjunto com a Instrução Normativa nº 01,
+         Nos anos 60, com a consolidação de órgãos de        de 24 de agosto de 2012, os registros de desastres
+     P&DC, o registro dos desastres era realizado de for-    passaram a ser feitos por meio de um documento
+     ma descentralizada, sem padronização dos dados          único, o Formulário de Informações do Desastre
+     inseridos ou sistematização do processo. Na época,      (FIDE). Ainda, foi determinada a substituição do CO-
+     os agentes de proteção e defesa civil utilizavam jor-   DAR pela Classificação e Codificação Brasileira
+     nais, portarias, notícias, além de outros documentos    de Desastres (Cobrade), que padroniza a classifica-
+     internos para realização dos registros de desastres,    ção dos desastres quanto à sua origem, em naturais
+     que ficavam armazenados como documento físico           e tecnológicos.
+     ou virtual nas próprias prefeituras ou em institui-         Por meio de um Acordo de Cooperação entre
+     ções relacionadas.                                      a Secretaria Nacional de Proteção e Defesa Civil
+         Posteriormente, durante a década de 90, o uso       (Sedec) e o Ceped, entre os anos de 2010 e 2012 os
+     do documento de Notificação Preliminar de De-           dados registrados anteriormente à portaria foram
+     sastre (NOPRED) e o Formulário de Avaliação             digitalizados e inseridos no S2ID para centralizar to-
+     de Danos (AVADAN) foi consolidado. Os dois do-          das as informações em um único lugar.
+     cumentos seguiam a Codificação de Desastres,                Para isso, os documentos utilizados para registro
+     Ameaças e Riscos (CODAR). O NOPRED era utili-           de desastres no país, antes da criação do S2ID, foram
+     zado para o registro inicial do desastre, devendo ser   obtidos em visitas às 26 capitais brasileiras e ao Distri-
+     preenchido em até 12 horas após a sua ocorrência.       to Federal. Em seguida, foram digitalizados e tiveram
+     Já o AVADAN apresentava os dados levantados,            seus dados tabulados e consolidados em registros
+     como a área afetada, os danos humanos, materiais        no S2ID, cada um composto pelo município, a data e
+     e ambientais e os prejuízos econômicos e sociais.       o tipo de evento que originou o desastre informado.
+         A partir de 2012, com a publicação da Portaria          Nesse contexto, a Figura 1 apresenta a distribui-
+     MI nº 526, de 06 de setembro de 2012, foram esta-       ção para cada tipo de documento das ocorrências re-
+     belecidos os procedimentos para a solicitação de        gistradas no S2ID anteriores à consolidação do FIDE.
+
+
+
+
+7     MANUAL DE APLICAÇÃO
+BASE DE DADOS DO ATLAS DIGITAL DE DESASTRES NO BRASIL
+
+
+
+          16.595
+
+
+                                                                        14.124
+
+
+
+
+                                                        3.714
+                         2.545
+                                                                                                          2.176
+
+                                          744                                             683
+
+         AVADAN          NOPRED         Relatório       Decreto         Portaria          Jornal          Outros
+
+                                                                    Figura 1: Registros do S2ID por tipo de documento.
+                                                                                                    Fonte: S2ID (2019)
+
+
+
+
+         Em 2022, por meio da Portaria nº 260, de 2 de fevereiro de 2022, foi atualizado o processo de solicitação
+     de reconhecimento federal de SE ou ECP, permitindo a troca do S2ID por outro sistema, caso esse venha a
+     ser desenvolvido.
+
+
+
+     Formulário de Informações do Desastre (FIDE)
+     O Formulário de Informações do Desastre, como           vil, quando existente a Coordenadoria Municipal de
+     o próprio nome sugere, é o documento em que, a          Proteção e Defesa Civil (Compdec). Em caso de não
+     partir de 2012, são registradas todas as informações    existência, a responsabilidade é atribuída à alguma
+     relevantes para a caracterização de um desastre, in-    autoridade municipal.
+     cluindo a estimativa de afetados, danos materiais e          Não há uma padronização nas informações acer-
+     ambientais, e prejuízos públicos e privados.            ca dos danos resultantes das ocorrências de desas-
+         Ainda assim, deve-se destacar que indepen-          tres, podendo esses serem fornecidos por diferentes
+     dente da duração de um desastre, as informações         instituições envolvidas, de acordo com a organização
+     representam, em sua maioria, a realidade até o mo-      do município e com a tipologia do desastre.
+     mento de registro. Isto significa que não há atuali-         Para contextualizar tal situação, a Figura 2 indi-
+     zação da condição dos afetados (um desaparecido         ca um relatório quantitativo elaborado pela Empre-
+     que eventualmente possa ter vindo a óbito), e dos       sa de Pesquisa Agropecuária e Extensão Rural de
+     danos materiais e prejuízos resultantes no decorrer     Santa Catarina (Epagri) para estimar as perdas re-
+     do desastre.                                            lativas à agricultura e pecuária (prejuízos privados)
+         A nível municipal, o preenchimento do docu-         para um registro de estiagem no município de São
+     mento é responsabilidade do agente de defesa ci-        Miguel do Oeste (SC), em dezembro de 2021.
+
+
+
+
+8     MANUAL DE APLICAÇÃO
+BASE DE DADOS DO ATLAS DIGITAL DE DESASTRES NO BRASIL
+
+
+
+
+           Figura 2: Relatório quantitativo de prejuízos privados para ocorrência de estiagem em São Miguel do Oeste (SC).
+                                                                                                      Fonte: Epagri (2021)
+
+
+
+
+         Nessa mesma ocorrência, a Secretaria Municipal de Agricultura fez um levantamento quantitativo da
+     distribuição de água potável para cada munícipe afetado (Figura 3), o qual permitiu estimar os custos de
+     abastecimento (prejuízo público).
+
+
+
+
+           Figura 3: Quantitativo da distribuição de água potável para afetados por estiagem em São Miguel do Oeste (SC).
+                                                  Fonte: Secretaria Municipal de Agricultura de São Miguel do Oeste (2021)
+
+
+
+
+         O FIDE é estruturado em oito seções. Cabe ressaltar que, ao abrir um FIDE dentro da plataforma do S2ID,
+     tem-se um cabeçalho de introdução que apresenta um resumo dos dados de registro: protocolo, município,
+     situação da homologação, tipo do desastre e status do protocolo (Figura 4).
+
+
+
+
+                                                                          Figura 4: Cabeçalho de introdução ao protocolo.
+                                                                                                        Fonte: S2ID (2022)
+9     MANUAL DE APLICAÇÃO
+BASE DE DADOS DO ATLAS DIGITAL DE DESASTRES NO BRASIL
+
+
+
+
+         Conforme demonstrado na Figura 5, na primeira seção devem ser inseridas informações que auxiliem a
+     identificar o município e um pouco de seu contexto socioeconômico, enquanto a segunda e a terceira de-
+     vem identificar a tipificação do desastre e sua respectiva data e horário de ocorrência.
+
+
+
+
+                                                               Figura 5: Identificação do município e do desastre no FIDE.
+                                                                                                        Fonte: S2ID (2022)
+
+
+
+
+         Ainda em relação a Figura 5, cabe pontuar que cada protocolo de registro é identificado por um código,
+     o qual é explicado pelo esquema exposto na Figura 6.
+
+
+
+
+                                           PROTOCOLO Nº MG-F-3108602-14120-20221116
+
+
+
+          MG - F - 31086 02 - 1 41 20 - 202 2 1 1 16
+
+
+           Estado                            Geocódigo                                         Data informada do
+          referente                            IBGE do                                        desastre no formato
+        ao município                          município                                           AAAAMMDD
+         solicitante                           afetado
+
+
+
+
+                    Tipo do documento,                              Código Cobrade
+                    nesse caso F de FIDE                            referente ao tipo
+                                                                       de desastre
+
+
+                                       Figura 6: Esquema explicativo do código de identificação do protocolo de desastre.
+                                                                                        Fonte: Elaborado pelo autor (2022)
+
+
+
+
+10    MANUAL DE APLICAÇÃO
+BASE DE DADOS DO ATLAS DIGITAL DE DESASTRES NO BRASIL
+
+
+
+
+         A Figura 7 exemplifica a quarta seção do documento, a qual permite a caracterização da área com po-
+     pulação afetada, em termos do tipo de ocupação, distribuição espacial (localização geográfica), e descrições
+     qualitativas num campo específico.
+
+
+
+
+                                                          Figura 7: Descrição de área com população afetada no FIDE.
+                                                                                                  Fonte: S2ID (2022)
+
+
+
+
+11    MANUAL DE APLICAÇÃO
+BASE DE DADOS DO ATLAS DIGITAL DE DESASTRES NO BRASIL
+
+
+
+
+         A Figura 8 indica a quinta seção, que corresponde a um campo de tipo qualitativo para registro de causas
+     e efeitos do desastre. É nela que deve ser relatado um breve resumo da ocorrência, constando as respectivas
+     causas e consequências. Ressalta-se que os campos qualitativos precisam ser acessados diretamente pela
+     consulta ao FIDE no S2ID. Eles não são apresentados na base de dados do Atlas Digital de Desastres no Brasil.
+
+
+
+
+                                                           Figura 8: Descrição de causas e efeitos do desastre no FIDE.
+                                                                                                     Fonte: S2ID (2022)
+
+
+
+
+         A sexta seção é subdividida em três subseções, as quais tratam respectivamente sobre os danos huma-
+     nos, materiais e ambientais. Em relação aos danos humanos, é importante compreender cada uma das ca-
+     tegorias de afetados, de forma que sejam fornecidas informações precisas. O Quadro 1 traz essas categorias,
+     assim como as suas correspondentes descrições, fornecidas no próprio FIDE.
+
+
+
+      Categoria            Descrição
+
+      Mortos               Pessoas que perderam suas vidas em decorrência direta dos efeitos do desastre.
+
+                           Pessoas que sofreram lesões em decorrência direta dos efeitos do desastre e necessitam
+      Feridos              de intervenção médico-hospitalar, materiais e insumos de saúde (medicamentos,
+                           médicos, etc.)
+
+                           Pessoas que desenvolveram processos patológicos em decorrência direta dos efeitos do
+      Enfermos
+                           desastre.
+
+                           Pessoas que necessitam de abrigo público, como habitação temporária, em função de
+      Desabrigados
+                           danos ou ameaça de danos causados em decorrência direta dos efeitos do desastre.
+
+                           Pessoas que, em decorrência dos efeitos do desastre, desocuparam seus domicílios, mas
+      Desalojados
+                           não necessitam de abrigo público.
+
+                           Pessoas que necessitam ser encontradas, pois, em decorrência direta dos efeitos do
+      Desaparecidos
+                           desastre, estão em situação de risco de morte iminente e em locais inseguros/perigosos.
+
+      Outros afetados      Pessoas afetadas diretamente pelo desastre (excetuando as já informadas acima)
+
+                                                      Quadro 1: Categorias de afetados a serem quantificadas no FIDE.
+                                                                                                     Fonte: S2ID (2022)
+
+
+
+
+         Em relação aos danos materiais, devem ser indicados quantitativamente os danos em unidades habita-
+     cionais, instalações públicas de saúde, ensino, prestadores de outros serviços, de uso comunitário, e ainda,
+     em obras de infraestrutura pública. Conforme indica a Figura 9, os danos devem ser quantificados a partir
+     de unidades danificadas, onde há comprometimento parcial do seu uso ou ocupação, e unidades destruí-
+     das, onde há comprometimento completo do seu uso ou ocupação. Ainda, no item 6.2.1, deve-se descrever
+     as informações relacionadas aos dados registrados nas categorias citadas anteriormente.
+
+
+
+12    MANUAL DE APLICAÇÃO
+BASE DE DADOS DO ATLAS DIGITAL DE DESASTRES NO BRASIL
+
+
+
+
+                                                                    Figura 9: Descrição de danos materiais no FIDE.
+                                                                                                 Fonte: S2ID (2022)
+
+
+
+
+         Os danos ambientais, conforme indicado na Figura 10, devem indicar o percentual da população do
+     município atingida pela poluição ou contaminação de água, ar e solo, ou ainda pelo exaurimento hídrico,
+     e o percentual de áreas atingidas em casos de incêndios em parques, em áreas de preservação ambiental
+     (APAs) ou áreas de preservação permanente (APPs).
+
+
+
+
+                                                                  Figura 10: Descrição de danos ambientais no FIDE.
+                                                                                                 Fonte: S2ID (2022)
+
+
+
+
+         A sétima seção é a última destinada à descrição da ocorrência, e traz todo o levantamento de prejuízos
+     econômicos públicos e privados gerados ao município em virtude do desastre. Ressalta-se que os prejuízos
+     registrados estão relacionados ao valor do prejuízo obtido com o desastre, e não o valor que é necessário
+     para, por exemplo, restabelecer ou recuperar as vias danificadas, sendo estes preenchidos na tabela de da-
+     nos materiais. Por exemplo, o valor de prejuízos privados em agricultura deve incluir o valor de alimentos
+     perdidos por não serem entregues a tempo ao seu destino final, enquanto que, para os danos materiais, o
+     valor de reconstrução da via deve ser registrado.
+
+
+
+13    MANUAL DE APLICAÇÃO
+BASE DE DADOS DO ATLAS DIGITAL DE DESASTRES NO BRASIL
+
+
+
+
+                                              Figura 11: Preenchimento dos prejuízos econômicos públicos no FIDE.
+                                                                                                Fonte: S2ID (2022)
+
+
+
+
+                                              Figura 12: Preenchimento dos prejuízos econômicos privados no FIDE.
+                                                                                                Fonte: S2ID (2022)
+
+
+
+
+14    MANUAL DE APLICAÇÃO
+BASE DE DADOS DO ATLAS DIGITAL DE DESASTRES NO BRASIL
+
+
+
+
+         Por fim, a oitava seção é destinada ao indicativo de instituição informante, devendo constar o nome do
+     responsável pelas informações, os seus respectivos cargo e contato, e também as datas de preenchimento
+     e alterações do documento.
+
+
+
+
+                                                                                    Figura 13: Seção final do FIDE.
+                                                                                                Fonte: S2ID (2022)
+
+
+
+
+15    MANUAL DE APLICAÇÃO
+METODOLOGIA
+BASE DE DADOS DO ATLAS DIGITAL DE DESASTRES NO BRASIL
+
+
+
+
+     METODOLOGIA
+     O tratamento dos dados foi pautado em três principais etapas: obtenção dos dados, tratamento da base
+     de dados e a atualização dos valores monetários. No presente capítulo será apresentado um resumo com
+     os principais aspectos da metodologia de tratamento, as correspondentes observações e as tomadas de
+     decisão no decorrer do processo.
+         Pontua-se que, independentemente dos exemplos apresentados serem referentes aos anos de 2020 e
+     2021, a metodologia foi aplicada para todo o período de registro de dados, de 1991 a 2021.
+
+
+
+     Obtenção dos dados
+     Os dados de desastres ocorridos entre 1991 e 2012 foram obtidos a partir da digitalização dos protocolos re-
+     gistrados no período. Devido à formalização do registro de desastres no S2ID a partir de 2013, os dados desse
+     período em diante foram obtidos por meio da plataforma.
+         A Figura 14 demonstra o recurso de exportação dos dados do S2ID, no qual é possível selecionar o perío-
+     do, as tipologias de desastres e os estados desejados, e gerar um arquivo em formato XLS ou CSV.
+
+
+
+
+                                                                  Figura 14: Recurso de exportação dos dados do S2ID.
+                                                                                                   Fonte: S2ID (2022)
+
+
+
+
+17    MANUAL DE APLICAÇÃO
+BASE DE DADOS DO ATLAS DIGITAL DE DESASTRES NO BRASIL
+
+
+
+
+     Tratamento dos dados
+     O tratamento dos dados foi orientado a partir de três etapas: análises de erros de preenchimento, confe-
+     rência de dados duplicados e análises setoriais e regionais. As medidas adotadas nas etapas, assim como
+     as principais observações sobre o processo são descritas a seguir.
+
+
+
+
+                                   Os registros relacionados à pandemia da Covid-19 foram retirados da base
+                                   de dados devido às especificidades do evento, escala de abrangência e
+                                   dificuldade de atualização dos dados preenchidos nos protocolos
+
+
+
+
+                                                         Dados
+                                                       duplicados
+
+                                                •   Ocorrência
+        •   Valores não inteiros                    duplicada;                          •   Tipologias
+            de pessoas;                         •   FIDEs não                               de desastres
+        •   Valores extremos                        finalizados;                            inadequadas;
+            (muito alto ou                      •   Registros de Grupo                  •   Municípios
+            muito baixo);                           de municípios;                          alterados.
+        •   Tipologias                          •   Seca e estiagem de
+            inadequadas.                            longo período.
+
+
+               Erros de                                                                     Análise setorial
+            preenchimento                                                                     e regional
+
+
+
+
+     Análise de erros de preenchimento
+
+     A etapa de análise de erros de preenchimento teve como objetivo identificar inconsistências na base de da-
+     dos como valores não inteiros preenchidos em alguma categoria de dano humano, valores extremos em ge-
+     ral (tanto muito alto como muito baixo), e tipologias inadequadas de desastres. Tal análise foi realizada con-
+     siderando a individualidade das classes de dados, sendo essas filtradas de acordo com o objetivo da análise.
+
+
+
+     Conferência de dados duplicados
+
+     A etapa de conferência de dados duplicados teve como objetivo identificar situações em que uma mesma
+     ocorrência foi registrada mais de uma vez. Esse tipo de situação é recorrente pelo fato dos órgãos de Prote-
+     ção e Defesa Civil optarem por registrar um novo FIDE para atualizar ou corrigir dados de outro FIDE ante-
+     riormente registrado.
+
+
+
+18    MANUAL DE APLICAÇÃO
+BASE DE DADOS DO ATLAS DIGITAL DE DESASTRES NO BRASIL
+
+
+
+
+         Para identificar os registros duplicados, foram observados aspectos como o município, a data e a Co-
+     brade da ocorrência, buscando uma proximidade entre os dados. Em muitos casos, foi possível constatar a
+     duplicidade pelo fato de existir um FIDE vazio e um outro com as informações devidamente preenchidas.
+         Além disso, os casos de registros realizados pelos estados para um grupo de município foram tratados
+     com o objetivo de manter somente os protocolos de registro do evento preenchidos pelos municípios, reti-
+     rando o FIDE de grupo de municípios, conforme exemplificado no fluxograma a seguir.
+
+
+
+
+         FIDE                                                                  FIDEs
+         estadual                                                              municipais
+
+
+
+
+         Soma dos impactos de todo                                             Impactos registrados em cada
+         o estado (excluídos da base)                                          município (mantidos na base)
+
+         No decorrer dessa etapa, observou-se uma problemática envolvendo os registros das tipologias de seca
+     e estiagem. No Brasil, segundo a Instrução Normativa nº 01, de 24 de agosto de 2012,
+
+
+
+
+                                  “O prazo de validade do Decreto que declara a situação anormal
+                                  decorrente do desastre é de 180 dias a contar de sua publicação
+                                  em veículo oficial do município ou do estado”.
+
+
+
+         Dessa forma, por se tratar de um desastre gradual, no qual a ocorrência de um único evento pode durar
+     mais de um ano, os registros de uma seca ou estiagem muitas vezes são duplicados, de modo a manter a
+     validade do decreto durante todo o período de anormalidade ocasionado pelo desastre.
+         Pelos registros evidentemente duplicados, as tipologias em questão geraram uma distorção na interpre-
+     tação dos dados, uma vez que, para alguns casos, os danos informados eram apenas copiados ou somados
+     ao registro anterior. Dessa forma, optou-se por manter os registros que apresentassem maior valor de danos
+     materiais e prejuízos.
+         Como resultado, obteve-se uma redução de 26,3% no número de ocorrências de seca e estiagem regis-
+     tradas, reduzindo de 33.951 registros para 25.024, entre os anos de 1991 a 2019.
+
+
+
+
+19    MANUAL DE APLICAÇÃO
+BASE DE DADOS DO ATLAS DIGITAL DE DESASTRES NO BRASIL
+
+
+
+
+     Análises setoriais e regionais de ocorrências
+
+     A etapa de análises setoriais e regionais de ocorrên-   cada município no território e avaliar a possibilidade
+     cias teve como objetivo identificar as inconsistên-     de ocorrência ou não dos respectivos desastres.
+     cias relacionadas às tipologias de desastres, princi-       Conforme demonstrado na Figura 15, os municí-
+     palmente as que têm sua ocorrência condicionadas        pios que apresentavam tais ocorrências registradas
+     à alguma região específica, como, por exemplo, a        foram destacados. Por meio da tabela de atributos
+     erosão costeira ou ciclones, ambos atrelados ao am-     do mapa, foi possível consultar o protocolo corres-
+     biente costeiro.                                        pondente ao desastre em que havia inconsistências
+         A partir do georreferenciamento das ocorrên-        espaciais. As inconsistências encontradas passaram
+     cias em que foram atribuídas as tipologias de ero-      pela avaliação do FIDE. Dessa forma, alguns regis-
+     são costeira, ventos costeiros (mobilidade de dunas)    tros tiveram sua tipologia ou o município modifica-
+     e ressaca, foi possível compreender a posição de        do, e outros foram excluídos.
+
+
+
+
+                                                               Figura 15: Feições espaciais dos municípios brasileiros.
+                                                                                   Fonte: Elaborado pelo autor (2022)
+
+
+
+
+20    MANUAL DE APLICAÇÃO
+BASE DE DADOS DO ATLAS DIGITAL DE DESASTRES NO BRASIL
+
+
+
+
+     Atualização dos valores monetários
+     A última etapa de tratamento consistiu na correção     lidade Interna (IGP-DI), medido pela Fundação Ge-
+     monetária dos valores de danos e prejuízos. Somen-     túlio Vargas (FGV), foi utilizado. Nele é considerado
+     te com a padronização dos dados monetários é pos-      apenas o período a partir de 1994, após a vigência
+     sível fazer a comparação direta entre os valores dos   do Plano Real. Dessa forma, os valores anteriores
+     diversos anos existentes na base.                      foram retirados da base de dados (1991 a 1994). Os
+         Para isso, o Índice Geral de Preços – Disponibi-   dados utilizados são os expostos na Tabela 1.
+
+
+
+      Mês/Ano            IGP-DI (dezembro)            Fator para conversão           Fator para conversão
+                                                       dezembro de 2020               dezembro de 2021
+
+      12/1991                     -                             0                               0
+
+      12/1992                     -                             0                               0
+
+      12/1993                     -                             0                               0
+
+      12/1994                  107,325                          0                               0
+
+      12/1995                  123,187                        7,505                           8,836
+
+      12/1996                  134,689                        6,864                           8,081
+
+      12/1997                  144,765                        6,386                           7,519
+
+      12/1998                  147,231                        6,279                           7,393
+
+      12/1999                  176,647                        5,234                           6,162
+
+      12/2000                   193,97                        4,766                           5,612
+
+      12/2001                  214,137                        4,317                           5,083
+
+      12/2002                  270,692                        3,415                           4,021
+
+      12/2003                  291,462                        3,172                           3,735
+
+      12/2004                  326,833                        2,829                           3,330
+
+      12/2005                  330,835                        2,794                           3,290
+
+      12/2006                  343,384                        2,692                           3,170
+
+      12/2007                  370,485                        2,495                           2,938
+
+      12/2008                  404,185                        2,287                           2,693
+
+      12/2009                  398,407                        2,321                           2,732
+
+      12/2010                  443,427                        2,085                           2,455
+
+      12/2011                  465,586                        1,986                           2,338
+
+      12/2012                  503,283                        1,837                           2,163
+
+      12/2013                  531,056                         1,741                          2,050
+
+
+
+
+21    MANUAL DE APLICAÇÃO
+BASE DE DADOS DO ATLAS DIGITAL DE DESASTRES NO BRASIL
+
+
+
+
+      Mês/Ano             IGP-DI (dezembro)                  Fator para conversão                 Fator para conversão
+                                                              dezembro de 2020                     dezembro de 2021
+
+      12/2014                    551,149                               1,677                               1,975
+
+      12/2015                    610,128                               1,515                               1,784
+
+      12/2016                    653,951                               1,414                               1,664
+
+      12/2017                    651,214                               1,420                               1,671
+
+      12/2018                   697,446                                1,326                               1,561
+
+      12/2019                    751,121                               1,231                              1,449
+
+      12/2020                   924,504                                  1                                 1,177
+
+      12/2021                                                            1                                   1
+
+                                           Tabela 1: Dados do IGP-DI e fatores de conversão utilizados na correção monetária.
+                                                                                                             Fonte: FGV (2022)
+
+
+
+
+     Considerações finais
+     A construção da base de dados nacional de ocorrên-                 1. Organizar-se para
+     cia de desastres é fundamental para o entendimento                        resiliência a desastres;
+     do perfil de risco do Brasil. Somente a partir de sua              2. Identificar, entender e usar
+     estruturação é possível reconhecer historicamente os                      cenários de risco atuais e futuros;
+     impactos e as especificidades dos desastres no país.               3. Fortalecer a capacidade financeira
+         Alguns esforços internacionais podem ser obser-                       de resiliência.
+     vados para o incentivo da geração de dados relacio-
+     nados aos desastres. O Marco de Sendai, que apre-                  Dessa forma, a manutenção do banco de dados,
+     senta os indicadores para monitoramento de cada                agora mantida pela Sedec/MDR, representa um es-
+     uma de suas sete metas globais, incentiva a constru-           forço nacional em apoio a essas iniciativas.
+     ção de bancos de dados com os impactos decorren-                   Nesse contexto, conforme apresentado ao lon-
+     tes de desastres por meio da iniciativa DesInventar.           go do documento, a existência de um sistema que
+         Ainda, a Campanha Construindo Cidades Resilien-            centraliza e sistematiza o registro dos desastres
+     tes define os 10 fundamentos para o alcance da resili-         é fundamental para a obtenção dos dados relacio-
+     ência. A manutenção de um banco de dados nacional              nados ao tema. Somente a partir disso é possível
+     dos impactos decorrentes de desastres preenche lacu-           coletar e reunir as informações que alimentam o
+     nas dos três primeiros fundamentos, que demandam               banco de dados do Atlas.
+     um entendimento do perfil de risco do país. São eles:              Ressalta-se que existem limitações tanto de co-
+                                                                    leta como de tratamento das informações utilizadas.
+                                                                    No entanto, reconhece-se a importância e validade
+                                                                    dos dados fornecidos, bem como sua aplicabilidade
+                                                                    no desenvolvimento de estudos relacionados com
+                                                                    as ocorrências e os impactos de desastres no Brasil.
+
+
+
+
+22    MANUAL DE APLICAÇÃO
+METADADOS
+BASE DE DADOS DO ATLAS DIGITAL DE DESASTRES NO BRASIL
+
+
+
+
+     METADADOS
+      Coluna                   Descrição
+
+      protocolo                Código do protocolo de registro
+
+      municipio                Nome do município
+
+      uf                       Estado do município
+
+      data                     Data de registro do protocolo
+
+      cobrade                  Número Cobrade que identifica a tipologia do desastre
+
+      ibge                     Código de identificação do município
+
+      obitos                   Pessoas que perderam suas vidas em decorrência direta dos efeitos do desastre
+
+                               Pessoas que sofreram lesões em decorrência direta dos efeitos do desastre e
+      feridos                  necessitam de intervenção médico-hospitalar, materiais e insumos de saúde
+                               (medicamentos, médicos, etc.)
+
+                               Pessoas que desenvolveram processos patológicos em decorrência direta dos
+      enfermos
+                               efeitos do desastre.
+
+                               Pessoas que necessitam de abrigo público, como habitação temporária, em função
+      desabrigados             de danos ou ameaça de danos causados em decorrência direta dos efeitos do
+                               desastre.
+
+                               Pessoas que, em decorrência dos efeitos do desastre, desocuparam seus
+      desalojados
+                               domicílios, mas não necessitam de abrigo público.
+
+                               Pessoas que necessitam ser encontradas, pois, em decorrência direta dos efeitos
+      desaparecidos            do desastre, estão em situação de risco de morte iminente e em locais inseguros/
+                               perigosos.
+
+      outros                   Pessoas afetadas diretamente pelo desastre (excetuando as já informadas acima)
+
+      saude_dest               Instalações públicas de saúde destruídas
+
+      saude_danif              Instalações públicas de saúde danificadas
+
+      saude_valor              Valor dos danos materiais das instalações públicas de saúde
+
+      ensino_dest              Instalações públicas de ensino destruídas
+
+      ensino_danif             Instalações públicas de ensino danificadas
+
+      ensino_valor             Valor dos danos materiais das instalações públicas de ensino
+
+      outros_dest              Outras instalações destruídas
+
+      outros_danif             Outras instalações danificadas
+
+      outros_valor             Valor dos danos materiais das outras instalações
+
+      comuni_dest              Instalações públicas de uso comunitário destruídas
+
+      comuni_danif             Instalações públicas de uso comunitário danificadas
+
+      comuni_valor             Valor dos danos materiais das instalações públicas de uso comunitário
+
+      hab_dest                 Habitações destruídas
+
+
+
+
+24    MANUAL DE APLICAÇÃO
+BASE DE DADOS DO ATLAS DIGITAL DE DESASTRES NO BRASIL
+
+
+
+
+      Coluna                   Descrição
+
+      habt_danif               Habitações danificadas
+
+      hab_valor                Valor dos danos materiais das habitações
+
+      infra_dest               Obras de infraestrutura pública destruídas
+
+      infra_danif              Obras de infraestrutura pública danificadas
+
+      infra_valor              Valor dos danos materiais com obras de infraestrutura pública
+
+      agricultura              Prejuízos privados com agricultura
+
+      pecuaria                 Prejuízos privados com pecuária
+
+      industria                Prejuízos privados com indústria
+
+      servicos                 Prejuízos privados com serviços
+
+      total_privado            Prejuízos privados totais
+
+                               Prejuízos públicos com assistência médica, saúde pública e atendimento de
+      saude
+                               emergências médicas
+
+      agua                     Prejuízos públicos com abastecimento de água potável
+
+      esgoto                   Prejuízos públicos com esgoto de águas pluviais e sistema de esgotos sanitários
+
+                               Prejuízos públicos com sistema de limpeza urbana e de recolhimento e destinação
+      limpeza
+                               do lixo
+
+                               Prejuízos públicos com sistema de desinfestação/desinfecção do habitat/controle
+      pragas
+                               de pragas e vetores
+
+      energia                  Prejuízos públicos com geração e distribuição de energia elétrica
+
+      telecom                  Prejuízos públicos com telecomunicações
+
+      trasportes               Prejuízos públicos com transportes locais, regionais e de longo curso
+
+                               Prejuízos públicos com distribuição de combustíveis, especialmente os de uso
+      combustiveis
+                               doméstico
+
+      seguranca                Prejuízos públicos com segurança pública
+
+      ensino                   Prejuízos públicos com ensino
+
+      total_publico            Prejuízos públicos totais
+
+      total_danos_materiais    Danos materiais totais
+
+      total_danos_humanos      Danos humanos totais
+
+      prejuizos_totais         Prejuízos públicos e privados totais
+
+      regiao                   Nome da Grande Região do Brasil
+
+      descricao_tipologia      Descrição da tipologia de desastre
+
+      grupo_de_desastre        Grupo da tipologia de desastre
+
+
+
+
+25    MANUAL DE APLICAÇÃO
+DEFESA CIVIL
+
+
+
+
+  BRASIL
+

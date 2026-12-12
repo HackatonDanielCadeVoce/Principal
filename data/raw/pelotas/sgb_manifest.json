@@ -1,0 +1,7 @@
+{
+  "url": "https://geoportal.sgb.gov.br/server/rest/services/gestaoterritorial/risco/MapServer/0/query?f=geojson&where=municipio+%3D+%27PELOTAS+%28RS%29%27&outFields=%2A&returnGeometry=true&outSR=4326",
+  "file": "data/raw/pelotas/sgb_risco_2025.geojson",
+  "retrieved_at": "2026-12-12T14:12:48.948293+00:00",
+  "sha256": "ffec00e3755e077fc59762d3304652a8ee4f055d90e5f65cb46762f906d6b8b5",
+  "bytes": 118395
+}

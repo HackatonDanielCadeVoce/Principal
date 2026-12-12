@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <meta name="theme-color" content="#0d1626" />
+  <title>NEXO Mobile — Pelotas (População &amp; Funcionário/Equipe)</title>
+  <link rel="manifest" href="/mobile/manifest.webmanifest" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/mobile/mobile.css" />
+</head>
+<body>
+  <div class="mobile-frame">
+    <!-- HEADER -->
+    <header class="m-header">
+      <div class="m-brand">
+        <span class="m-logo">⬡ NEXO Mobile</span>
+        <span class="m-city">Pelotas · Offline-First PWA</span>
+      </div>
+      <a href="/" class="m-web-link">🏛️ Gestão Web ↗</a>
+    </header>
+
+    <!-- MODO OFFLINE + FILA DE SINCRONIZAÇÃO -->
+    <section class="offline-bar" id="offline-bar">
+      <div class="offline-status">
+        <span class="status-dot" id="net-dot"></span>
+        <span id="net-label">Online</span>
+        <span class="queue-badge" id="queue-badge">0 pendente(s)</span>
+      </div>
+      <div class="offline-actions">
+        <button class="m-btn-xs" id="btn-toggle-offline">Simular Offline</button>
+        <button class="m-btn-xs m-btn-sync" id="btn-sync-now">↻ Sync</button>
+      </div>
+    </section>
+
+    <!-- 2 PERFIS DE USUÁRIO/CAMPO (SEM SENHA) -->
+    <nav class="profile-switcher profile-2" role="tablist">
+      <button class="profile-btn active" data-profile="populacao">👤 População</button>
+      <button class="profile-btn" data-profile="equipe">👷 Funcionário / Equipe</button>
+    </nav>
+
+    <!-- 3 FASES: ANTES · DURANTE · DEPOIS -->
+    <nav class="m-phase-bar" role="tablist">
+      <button class="m-phase-btn active" data-mphase="antes">01 · Antes</button>
+      <button class="m-phase-btn" data-mphase="durante">02 · Durante</button>
+      <button class="m-phase-btn" data-mphase="depois">03 · Depois</button>
+    </nav>
+
+    <!-- =================== POPULAÇÃO · ANTES =================== -->
+    <main class="m-view active" id="mview-populacao-antes">
+      <section class="m-card">
+        <div class="m-card-head">
+          <h2>🏡 Risco no Meu Bairro</h2>
+          <span class="m-tag m-tag-blue">SGB 2025</span>
+        </div>
+        <select id="mpop-sector-check" class="m-select"></select>
+        <div id="mpop-sector-info" class="m-item"></div>
+      </section>
+
+      <section class="m-card">
+        <div class="m-card-head">
+          <h2>🏠 Abrigos Oficiais Próximos</h2>
+          <span class="m-tag m-tag-green">8 Abrigos</span>
+        </div>
+        <div id="m-shelters-list" class="m-stack"></div>
+      </section>
+    </main>
+
+    <!-- =================== POPULAÇÃO · DURANTE =================== -->
+    <main class="m-view" id="mview-populacao-durante">
+      <section class="m-card">
+        <div class="m-card-head">
+          <h2>🚨 Alertas Oficiais (Defesa Civil)</h2>
+          <span class="m-tag m-tag-green">WhatsApp · SMS</span>
+        </div>
+        <div id="m-alerts-list" class="m-stack"></div>
+      </section>
+
+      <section class="m-card">
+        <div class="m-card-head">
+          <h2>📍 Enviar Relato / Pedir Ajuda</h2>
+          <span class="m-tag m-tag-purple">Funciona Offline</span>
+        </div>
+        <form id="m-report-form" class="m-form">
+          <label>Tipo de ocorrência
+            <select id="rep-category">
+              <option value="alagamento">Alagamento / Água na rua ou casa</option>
+              <option value="pessoa_ilhada">Pessoa / Família ilhada (urgente)</option>
+              <option value="via_bloqueada">Via ou ponte bloqueada</option>
+              <option value="falta_agua">Falta de água potável</option>
+              <option value="dano_imovel">Casa destelhada / Dano</option>
+            </select>
+          </label>
+          <label>Seu bairro / setor<select id="rep-sector"></select></label>
+          <div class="m-row-2">
+            <label>Nome (opcional)<input type="text" id="rep-name" placeholder="Ex.: Maria" /></label>
+            <label>Urgência
+              <select id="rep-severity">
+                <option value="critica">Crítica</option>
+                <option value="alta" selected>Alta</option>
+                <option value="media">Média</option>
+              </select>
+            </label>
+          </div>
+          <label>O que está acontecendo?
+            <textarea id="rep-desc" rows="2" placeholder="Descreva o local e o que precisa..." required></textarea>
+          </label>
+          <div class="m-row-2">
+            <button type="button" class="m-btn-ghost" id="btn-get-gps">📡 Usar GPS</button>
+            <label class="m-file-btn">📷 Foto<input type="file" id="rep-photo" accept="image/*" hidden /></label>
+          </div>
+          <div class="m-geo-hint mono" id="rep-geo-hint">Coordenada vinculada ao setor</div>
+          <button type="submit" class="m-btn-primary">Enviar Relato (ou Salvar Offline)</button>
+        </form>
+      </section>
+    </main>
+
+    <!-- =================== POPULAÇÃO · DEPOIS =================== -->
+    <main class="m-view" id="mview-populacao-depois">
+      <section class="m-card">
+        <div class="m-card-head">
+          <h2>📦 Entregas de Apoio (Água, Cestas, Telhas)</h2>
+          <span class="m-tag m-tag-blue">Oficial</span>
+        </div>
+        <div id="mpop-batches-list" class="m-stack"></div>
+      </section>
+
+      <section class="m-card">
+        <div class="m-card-head">
+          <h2>🏚️ Informar Dano na Residência</h2>
+          <span class="m-tag m-tag-purple">Funciona Offline</span>
+        </div>
+        <form id="mpop-damage-form" class="m-form">
+          <label>Seu bairro / setor<select id="mpop-dmg-sector"></select></label>
+          <label>Descrição do dano (telhado, alagamento, acesso)
+            <textarea id="mpop-dmg-desc" rows="2" placeholder="Ex.: Telhado danificado, precisamos de telhas e lona..." required></textarea>
+          </label>
+          <button type="submit" class="m-btn-primary">Solicitar Vistoria / Apoio</button>
+        </form>
+      </section>
+    </main>
+
+    <!-- =================== FUNCIONÁRIO / EQUIPE · ANTES =================== -->
+    <main class="m-view" id="mview-equipe-antes">
+      <section class="m-card">
+        <div class="m-card-head">
+          <h2>📋 Áreas Prioritárias &amp; Rotas</h2>
+          <span class="m-tag m-tag-blue">Pré-Posicionamento</span>
+        </div>
+        <div id="meq-routes-list" class="m-stack"></div>
+      </section>
+    </main>
+
+    <!-- =================== FUNCIONÁRIO / EQUIPE · DURANTE =================== -->
+    <main class="m-view" id="mview-equipe-durante">
+      <section class="m-card">
+        <div class="m-card-head">
+          <h2>🛡️ Missões da Equipe</h2>
+          <span class="m-tag m-tag-purple">Sync Offline</span>
+        </div>
+        <div id="m-missions-list" class="m-stack"></div>
+      </section>
+
+      <section class="m-card">
+        <div class="m-card-head">
+          <h2>🚚 Entregas (Telhas, Mantimentos, Água)</h2>
+          <span class="m-tag m-tag-green">Rastreio SHA-256</span>
+        </div>
+        <div id="m-batches-list" class="m-stack"></div>
+      </section>
+    </main>
+
+    <!-- =================== FUNCIONÁRIO / EQUIPE · DEPOIS =================== -->
+    <main class="m-view" id="mview-equipe-depois">
+      <section class="m-card">
+        <div class="m-card-head">
+          <h2>📝 Registrar Mapeamento de Danos (Vistoria)</h2>
+          <span class="m-tag m-tag-purple">Funciona Offline</span>
+        </div>
+        <form id="m-damage-form" class="m-form">
+          <label>Setor / Localidade<select id="mdmg-sector"></select></label>
+          <div class="m-row-2">
+            <label>Categoria
+              <select id="mdmg-category">
+                <option value="habitacao">Habitação</option>
+                <option value="ponte_via">Ponte / Via</option>
+                <option value="escola">Escola</option>
+                <option value="saude">UBS / Saúde</option>
+                <option value="agricultura">Zona Rural</option>
+              </select>
+            </label>
+            <label>Unidades<input type="number" id="mdmg-units" min="1" value="3" required /></label>
+          </div>
+          <label>Descrição verificada no local
+            <textarea id="mdmg-desc" rows="2" placeholder="Ex.: 3 casas destelhadas, necessidade de 60 telhas..." required></textarea>
+          </label>
+          <button type="submit" class="m-btn-primary">Enviar Vistoria (ou Salvar Offline)</button>
+        </form>
+      </section>
+    </main>
+
+    <!-- FILA LOCAL OFFLINE -->
+    <section class="m-card" id="offline-queue-card">
+      <div class="m-card-head">
+        <h2>📦 Fila Offline no Dispositivo</h2>
+        <span class="m-tag m-tag-purple" id="queue-count-tag">0 itens</span>
+      </div>
+      <div id="m-queue-list" class="m-stack"></div>
+    </section>
+  </div>
+
+  <div id="m-toast" class="m-toast hidden"></div>
+  <script src="/mobile/mobile.js"></script>
+</body>
+</html>

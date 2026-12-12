@@ -1,0 +1,7 @@
+{
+  "url": "https://apisidra.ibge.gov.br/values/t/1301/n6/in%20n3%2043/v/615/p/2010?formato=json",
+  "file": "data/raw/pelotas/censo2010_area_rs.json",
+  "retrieved_at": "2026-12-12T14:13:03.265135+00:00",
+  "bytes": 103111,
+  "sha256": "b5432c9eedbe7edb772abb25346da72fd54d0ebaed271941f3ff582374e51e80"
+}

@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEXO — Sistema Integrado de Resiliência Climática | Pelotas (RS)</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- =================================================================== -->
+    <!-- HEADER LIMPO: IDENTIDADE + SELETOR DE PERFIL (3) + AÇÕES ESSENCIAIS -->
+    <!-- =================================================================== -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" fill="none">
+            <polygon points="14,2 25,8.5 25,19.5 14,26 3,19.5 3,8.5" stroke="currentColor" stroke-width="2" fill="rgba(56,189,248,0.14)"/>
+            <circle cx="14" cy="14" r="4" fill="currentColor"/>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-title">NEXO <span class="brand-sub">Pelotas · RS</span></div>
+          <div class="brand-meta">Sistema Integrado de Resiliência Climática</div>
+        </div>
+      </div>
+
+      <!-- SELETOR PRINCIPAL DE PERFIL (TROCA RÁPIDA SEM SENHA) -->
+      <div class="role-switcher" role="tablist" aria-label="Selecionar perfil de uso">
+        <button class="role-btn active" data-role="gestao" role="tab" aria-selected="true">
+          🏛️ Gestão · Defesa Civil
+        </button>
+        <button class="role-btn" data-role="equipe" role="tab" aria-selected="false">
+          👷 Funcionário / Equipe
+        </button>
+        <button class="role-btn" data-role="populacao" role="tab" aria-selected="false">
+          👤 População
+        </button>
+      </div>
+
+      <div class="header-actions">
+        <a href="/mobile/" target="_blank" class="btn-mobile-link" title="Abrir versão Mobile PWA Offline-First">
+          📱 Mobile PWA
+        </a>
+        <button class="btn-xs" id="btn-open-audit" title="Base empírica ERA5, métricas MAE, contrato JSON e OpenAPI /docs">
+          ⚙️ Auditoria / API
+        </button>
+      </div>
+    </header>
+
+    <!-- =================================================================== -->
+    <!-- STEPPER DE 3 FASES (ANTES · DURANTE · DEPOIS)                       -->
+    <!-- =================================================================== -->
+    <nav class="phase-stepper" role="tablist" aria-label="Fases do ciclo de resiliência">
+      <button class="phase-step active phase-antes" data-phase="antes" role="tab" aria-selected="true">
+        <span class="phase-num mono">01</span>
+        <span class="phase-info">
+          <strong>ANTES</strong>
+          <small id="phase-desc-antes">Prevenção, Simulação &amp; Risco</small>
+        </span>
+      </button>
+      <button class="phase-step phase-durante" data-phase="durante" role="tab" aria-selected="false">
+        <span class="phase-num mono">02</span>
+        <span class="phase-info">
+          <strong>DURANTE</strong>
+          <small id="phase-desc-durante">Alertas, Relatos &amp; Resposta</small>
+        </span>
+        <span class="tab-pill hidden" id="tab-badge-durante">0</span>
+      </button>
+      <button class="phase-step phase-depois" data-phase="depois" role="tab" aria-selected="false">
+        <span class="phase-num mono">03</span>
+        <span class="phase-info">
+          <strong>DEPOIS</strong>
+          <small id="phase-desc-depois">Logística, Danos &amp; Histórico</small>
+        </span>
+      </button>
+    </nav>
+
+    <!-- =================================================================== -->
+    <!-- 4 KPIS CONTEXTUAIS (MUDAM CONFORME PERFIL × FASE)                   -->
+    <!-- =================================================================== -->
+    <section class="kpi-strip-4" id="contextual-kpis" aria-label="Indicadores principais"></section>
+
+    <!-- ################################################################### -->
+    <!-- PERFIL 1: GESTÃO — DEFESA CIVIL                                     -->
+    <!-- ################################################################### -->
+    <div class="role-container active" id="role-gestao">
+
+      <!-- ==================== GESTÃO · 01 ANTES ==================== -->
+      <main class="phase-view active" id="view-gestao-antes">
+        <div class="map-layout">
+          <div class="map-column">
+            <!-- MAPA HERO -->
+            <div class="panel map-panel">
+              <div class="panel-toolbar">
+                <div class="toolbar-group">
+                  <select id="map-lens" class="select-sm" title="Camada temática dos setores">
+                    <option value="scenario" selected>Camada: Simulação Monte Carlo (F_i)</option>
+                    <option value="vulnerability">Camada: Vulnerabilidade Social (V_i)</option>
+                    <option value="recurrence">Camada: Recorrência Histórica (SGB)</option>
+                    <option value="risk">Camada: Grau de Risco SGB 2025</option>
+                    <option value="population">Camada: População Estimada (SGB)</option>
+                  </select>
+
+                  <div class="layer-toggles">
+                    <label class="toggle-chip"><input type="checkbox" id="toggle-plume" checked /> 🌊 Mancha DEM</label>
+                    <label class="toggle-chip"><input type="checkbox" id="toggle-heatmap" checked /> 🔥 Calor</label>
+                    <label class="toggle-chip"><input type="checkbox" id="toggle-effects" checked /> 💨 Vento &amp; Pulsos</label>
+                    <label class="toggle-chip"><input type="checkbox" id="toggle-routes" /> 🚚 Rotas IA</label>
+                    <label class="toggle-chip"><input type="checkbox" id="toggle-graph" checked /> 🛣️ Grafo</label>
+                    <label class="toggle-chip"><input type="checkbox" id="toggle-sectors" checked /> Setores</label>
+                    <label class="toggle-chip"><input type="checkbox" id="toggle-shelters" checked /> Abrigos</label>
+                    <label class="toggle-chip"><input type="checkbox" id="toggle-reports" checked /> Relatos</label>
+                  </div>
+                </div>
+
+                <div class="toolbar-group">
+                  <div class="zoom-presets">
+                    <button class="btn-xs" data-zoom="urban">Urbano</button>
+                    <button class="btn-xs" data-zoom="laranjal">Laranjal</button>
+                    <button class="btn-xs" data-zoom="z3">Z3</button>
+                    <select id="basemap-select" class="select-sm" title="Mapa de fundo 100% gratuito">
+                      <option value="osm-dark" selected>OSM Escuro</option>
+                      <option value="satellite">Satélite (Esri)</option>
+                      <option value="osm">OpenStreetMap</option>
+                      <option value="topo">Relevo (Topo)</option>
+                    </select>
+                    <button class="btn-cinema" id="btn-cinema-mode">🎬 Apresentação</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="map-stage">
+                <div id="pelotas-map"></div>
+
+                <!-- HUD AO VIVO SOBRE O MAPA -->
+                <div class="map-hud-top">
+                  <div class="hud-pill">
+                    <div class="hud-pill-label">Horizonte</div>
+                    <div class="hud-pill-val mono" id="hud-horizon">T+24h</div>
+                  </div>
+                  <div class="hud-pill">
+                    <div class="hud-pill-label">Exposição p50</div>
+                    <div class="hud-pill-val mono" id="hud-exposed">—</div>
+                  </div>
+                  <div class="hud-pill">
+                    <div class="hud-pill-label">Mancha DEM</div>
+                    <div class="hud-pill-val mono" id="hud-area">— km²</div>
+                  </div>
+                  <div class="hud-pill">
+                    <div class="hud-pill-label">Lâmina Máx.</div>
+                    <div class="hud-pill-val mono" id="hud-depth">— m</div>
+                  </div>
+                  <div class="hud-pill">
+                    <div class="hud-pill-label">Isoladas</div>
+                    <div class="hud-pill-val mono" id="hud-isolated">—</div>
+                  </div>
+                </div>
+
+                <!-- TIMELINE FLUTUANTE (MODO APRESENTAÇÃO) -->
+                <div class="cinema-timeline" id="cinema-timeline">
+                  <div class="cinema-timeline-top">
+                    <div class="preset-bar">
+                      <button class="preset-btn" data-preset="normal">🟢 Normal</button>
+                      <button class="preset-btn" data-preset="urban_storm">⛈️ Chuva Urbana</button>
+                      <button class="preset-btn" data-preset="lagoon_may24">🌊 Cheia Lagunar (Mai/24)</button>
+                      <button class="preset-btn active" data-preset="compound_extreme">🚨 Composto Crítico</button>
+                    </div>
+                    <div class="scenario-play-controls">
+                      <button class="btn-primary" id="btn-cinema-play">▶ Animar 72h</button>
+                      <button class="btn-ghost" id="btn-cinema-exit">✕ Sair</button>
+                    </div>
+                  </div>
+                  <div>
+                    <input type="range" id="cinema-horizon-slider" min="0" max="6" step="1" value="3" />
+                    <div class="horizon-ticks mono">
+                      <span>T+0h</span><span>T+6h</span><span>T+12h</span><span>T+24h</span><span>T+36h</span><span>T+48h</span><span>T+72h</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="map-legend" id="map-legend"></div>
+                <div class="map-floating-note">
+                  <strong>Base real + simulação experimental:</strong> Polígonos SGB 2025 + elevação real AWS Terrarium + Monte Carlo embasado em 36 anos ERA5. Não substitui verificação de campo.
+                </div>
+              </div>
+            </div>
+
+            <!-- CONTROLES ESSENCIAIS DA SIMULAÇÃO (ENXUTOS) -->
+            <div class="panel scenario-panel">
+              <div class="scenario-header">
+                <div class="preset-bar">
+                  <span class="preset-title">Cenários rápidos:</span>
+                  <button class="preset-btn" data-preset="normal">🟢 Normal</button>
+                  <button class="preset-btn" data-preset="urban_storm">⛈️ Chuva Urbana</button>
+                  <button class="preset-btn" data-preset="lagoon_may24">🌊 Cheia Lagunar (Mai/24)</button>
+                  <button class="preset-btn active" data-preset="compound_extreme">🚨 Composto Crítico</button>
+                </div>
+                <div class="scenario-play-controls">
+                  <button class="btn-primary" id="btn-play-sim">▶ Animar 72h</button>
+                  <button class="btn-xs" id="btn-toggle-sliders">🎛️ Ajuste fino</button>
+                </div>
+              </div>
+
+              <div class="horizon-bar">
+                <div class="slider-label">
+                  <label for="sim-horizon">Evolução no tempo (Horizonte)</label>
+                  <span class="mono horizon-pill" id="val-sim-horizon">T + 24h</span>
+                </div>
+                <input type="range" id="sim-horizon" min="0" max="6" step="1" value="3" />
+                <div class="horizon-ticks mono">
+                  <span>T+0h</span><span>T+6h</span><span>T+12h</span><span>T+24h</span><span>T+36h</span><span>T+48h</span><span>T+72h</span>
+                </div>
+              </div>
+
+              <!-- SLIDERS AVANÇADOS RECOLHÍVEIS -->
+              <div class="scenario-grid hidden" id="fine-tune-sliders">
+                <div class="control-block">
+                  <label for="sim-hazard">Tipo de ameaça</label>
+                  <select id="sim-hazard">
+                    <option value="compound" selected>Evento Composto</option>
+                    <option value="lagoon">Inundação Lagunar</option>
+                    <option value="rain">Chuva Urbana</option>
+                  </select>
+                </div>
+                <div class="control-block">
+                  <div class="slider-label"><label for="sim-level">Elevação relativa</label><span class="mono val-accent" id="val-sim-level">+1,20 m</span></div>
+                  <input type="range" id="sim-level" min="0" max="2.5" step="0.1" value="1.2" />
+                </div>
+                <div class="control-block">
+                  <div class="slider-label"><label for="sim-rain">Chuva 24h</label><span class="mono val-accent" id="val-sim-rain">85 mm</span></div>
+                  <input type="range" id="sim-rain" min="0" max="180" step="5" value="85" />
+                </div>
+                <div class="control-block">
+                  <div class="slider-label"><label for="sim-wind">Vento S/SE</label><span class="mono val-accent" id="val-sim-wind">45 km/h</span></div>
+                  <input type="range" id="sim-wind" min="0" max="100" step="5" value="45" />
+                </div>
+              </div>
+
+              <!-- SUGESTÃO DE ALERTA PREVENTIVO (PONTE ANTES -> DURANTE) -->
+              <div class="alert-suggestion-bar" id="alert-suggestion-bar"></div>
+            </div>
+          </div>
+
+          <!-- COLUNA LATERAL ENXUTA (2 CARDS) -->
+          <aside class="side-column">
+            <div class="panel">
+              <div class="panel-header-compact">
+                <div>
+                  <h2 class="panel-title">Isolamento Viário (Grafo)</h2>
+                  <p class="panel-subtitle">Comunidades sem acesso livre ao Hub</p>
+                </div>
+                <span class="badge badge-sim">NetworkX</span>
+              </div>
+              <div id="isolation-body" class="isolation-body"></div>
+            </div>
+
+            <!-- CARD ÚNICO COM ABAS: SETORES CRÍTICOS | DOSSIÊ -->
+            <div class="panel">
+              <div class="panel-header-compact">
+                <div class="mini-tabs" id="side-sector-tabs">
+                  <button class="mini-tab active" data-subtab="ranking">Setores Críticos (11)</button>
+                  <button class="mini-tab" data-subtab="dossier">Dossiê do Setor</button>
+                </div>
+                <select id="hotspot-sort" class="select-sm">
+                  <option value="priority" selected>Prioridade</option>
+                  <option value="recurrence">Recorrência</option>
+                  <option value="vulnerability">Vulnerab. V_i</option>
+                  <option value="people">População</option>
+                </select>
+              </div>
+
+              <div id="subtab-ranking">
+                <div class="hotspot-list" id="hotspot-list"></div>
+              </div>
+              <div id="subtab-dossier" class="hidden">
+                <div class="panel-header-compact" style="margin-bottom:8px">
+                  <div>
+                    <strong id="insp-title" style="font-size:13.5px">Setor</strong>
+                    <div id="insp-subtitle" class="panel-subtitle"></div>
+                  </div>
+                  <span class="badge badge-real" id="insp-risk-badge">SGB</span>
+                </div>
+                <div id="insp-body" class="inspector-body"></div>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <!-- APENAS 2 GRÁFICOS ESSENCIAIS ABAIXO DO MAPA -->
+        <div class="grid-2">
+          <div class="panel">
+            <div class="panel-header-compact">
+              <div>
+                <h2 class="panel-title">Evolução Monte Carlo T+0h → T+72h</h2>
+                <p class="panel-subtitle">Exposição estimada (p10 · p50 · p90) embasada em 36 anos ERA5</p>
+              </div>
+              <span class="badge badge-sim">Incerteza</span>
+            </div>
+            <div class="chart-wrap"><canvas id="chart-sim-trajectory"></canvas></div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-header-compact">
+              <div class="mini-tabs" id="climate-chart-tabs">
+                <button class="mini-tab active" data-chart="forecast7d">Previsão 7d (Ao Vivo)</button>
+                <button class="mini-tab" data-chart="seasonality">Sazonalidade 36a</button>
+                <button class="mini-tab" data-chart="may2024">Cheia Mai/2024</button>
+              </div>
+              <span class="badge badge-reanalysis" id="live-forecast-badge">Open-Meteo</span>
+            </div>
+            <p class="panel-subtitle" id="climate-chart-subtitle">Consultando previsão gratuita Open-Meteo (-31,77; -52,34)...</p>
+            <div class="chart-wrap">
+              <canvas id="chart-live-forecast"></canvas>
+              <canvas id="chart-seasonality" class="hidden"></canvas>
+              <canvas id="chart-may2024" class="hidden"></canvas>
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <!-- ==================== GESTÃO · 02 DURANTE ==================== -->
+      <main class="phase-view" id="view-gestao-durante">
+        <div class="grid-2">
+          <!-- ALERTAS + BOTÕES WHATSAPP/SMS INTEGRADOS NO PRÓPRIO CARD -->
+          <div class="panel">
+            <div class="panel-header-compact">
+              <div>
+                <h2 class="panel-title">Alertas &amp; Disparo WhatsApp / SMS</h2>
+                <p class="panel-subtitle">Revisão humana obrigatória • após aprovar, os links gratuitos WhatsApp e SMS ficam prontos no card</p>
+              </div>
+              <button class="btn-xs" id="btn-toggle-new-alert">+ Novo Alerta</button>
+            </div>
+
+            <form id="form-new-alert" class="inline-form hidden">
+              <div class="form-row-2">
+                <select id="alert-phase">
+                  <option value="durante">Fase: Durante (Emergencial)</option>
+                  <option value="antes">Fase: Antes (Preventivo)</option>
+                </select>
+                <select id="alert-severity">
+                  <option value="emergencia">Emergência</option>
+                  <option value="alerta" selected>Alerta</option>
+                  <option value="atencao">Atenção</option>
+                </select>
+              </div>
+              <input type="text" id="alert-title" placeholder="Título do alerta..." required />
+              <textarea id="alert-msg-pop" rows="2" placeholder="Mensagem clara para a população (WhatsApp / SMS)..." required></textarea>
+              <div class="form-actions"><button type="submit" class="btn-primary">Criar Sugestão</button></div>
+            </form>
+
+            <div id="alerts-list" class="stack-list"></div>
+          </div>
+
+          <!-- RELATOS DA POPULAÇÃO ↔ MISSÕES DAS EQUIPES -->
+          <div class="panel">
+            <div class="panel-header-compact">
+              <div class="mini-tabs" id="durante-ops-tabs">
+                <button class="mini-tab active" data-opstab="reports">Relatos da População (<span id="count-reports-tab">0</span>)</button>
+                <button class="mini-tab" data-opstab="missions">Missões das Equipes (<span id="count-missions-tab">0</span>)</button>
+              </div>
+              <div class="toolbar-group">
+                <button class="btn-xs" id="btn-toggle-new-mission">+ Missão</button>
+                <button class="btn-xs" id="btn-refresh-ops">↻</button>
+              </div>
+            </div>
+
+            <form id="form-new-mission" class="inline-form hidden">
+              <div class="form-row-2">
+                <input type="text" id="mission-title" placeholder="Título da missão p/ equipe..." required />
+                <select id="mission-type">
+                  <option value="resgate">Resgate</option>
+                  <option value="vistoria" selected>Vistoria</option>
+                  <option value="desobstrucao">Desobstrução</option>
+                  <option value="abrigo">Apoio Abrigo</option>
+                </select>
+              </div>
+              <div class="form-row-2">
+                <select id="mission-sector"></select>
+                <input type="text" id="mission-assigned" value="Equipe de Campo Pelotas" placeholder="Equipe" />
+              </div>
+              <div class="form-actions"><button type="submit" class="btn-primary">Atribuir à Equipe</button></div>
+            </form>
+
+            <div id="opstab-reports"><div id="reports-list" class="stack-list"></div></div>
+            <div id="opstab-missions" class="hidden"><div id="missions-list" class="stack-list"></div></div>
+          </div>
+        </div>
+
+        <!-- 8 ABRIGOS OFICIAIS (BARRAS VISUAIS DE LOTAÇÃO) -->
+        <div class="panel">
+          <div class="panel-header-compact">
+            <div>
+              <h2 class="panel-title">Monitoramento dos 8 Abrigos Oficiais (Pelotas)</h2>
+              <p class="panel-subtitle">Referência real FIDE mai/2024 • ajuste a ocupação para atualizar o otimizador logístico</p>
+            </div>
+            <span class="badge badge-real">8 Abrigos</span>
+          </div>
+          <div class="shelters-grid" id="gestao-shelters-grid"></div>
+        </div>
+      </main>
+
+      <!-- ==================== GESTÃO · 03 DEPOIS ==================== -->
+      <main class="phase-view" id="view-gestao-depois">
+        <!-- PAINEL PRINCIPAL DE LOGÍSTICA & DESPACHO COM IA (MILP + NLP + ROTAS) -->
+        <div class="panel ai-logistics-panel">
+          <div class="panel-header-compact">
+            <div>
+              <h2 class="panel-title">
+                🧠 Logística &amp; Despacho de Equipes com IA (MILP + NLP + Rotas)
+                <span class="badge badge-sim" id="ai-solver-badge">SciPy HiGHS MILP</span>
+              </h2>
+              <p class="panel-subtitle">
+                Ajuste a frota disponível, rode o otimizador exato (respeita estoque, carga em kg e vias bloqueadas/isolamento) e despache lotes + missões em 1 clique.
+              </p>
+            </div>
+            <div class="toolbar-group">
+              <button class="btn-primary" id="btn-run-ai-logistics">🧠 Otimizar Frota &amp; Entregas (IA)</button>
+              <button class="btn-wa" id="btn-approve-ai-plan">✓ Aprovar e Despachar Plano</button>
+              <button class="btn-xs" id="btn-show-routes-on-map">🗺️ Ver Rotas no Mapa</button>
+            </div>
+          </div>
+
+          <!-- CONFIGURADOR INTERATIVO DE FROTA -->
+          <div class="fleet-bar">
+            <label class="fleet-input">🚚 Caminhões Baú (3,5t)<input type="number" id="fleet-trucks" min="0" max="6" value="2" /></label>
+            <label class="fleet-input">🛻 Pick-ups 4x4 (1,35t)<input type="number" id="fleet-4x4" min="0" max="6" value="2" /></label>
+            <label class="fleet-input">🚤 Embarcações / Barcos (0,95t)<input type="number" id="fleet-boats" min="0" max="5" value="1" /></label>
+            <label class="fleet-input">👷 Equipes Campo/Resgate<input type="number" id="fleet-teams" min="0" max="6" value="2" /></label>
+          </div>
+
+          <div id="logistics-stock-strip" class="stock-strip"></div>
+
+          <!-- JANELAS PREDITIVAS DE PRÉ-POSICIONAMENTO + TRIAGEM NLP -->
+          <div class="grid-2">
+            <div class="subpanel">
+              <h3 class="subpanel-title">⏳ Janelas de Pré-Posicionamento (Antes da Via Cortar)</h3>
+              <div id="ai-prepos-list" class="stack-list" style="max-height:175px"></div>
+            </div>
+            <div class="subpanel">
+              <h3 class="subpanel-title">🤖 Triagem NLP de Relatos &amp; Duplicatas (scikit-learn)</h3>
+              <div id="ai-triage-list" class="stack-list" style="max-height:175px"></div>
+            </div>
+          </div>
+
+          <!-- PLANO POR VEÍCULO / EQUIPE (ROTEIRO + XAI + BRIEFING WHATSAPP) -->
+          <div>
+            <h3 class="subpanel-title" style="margin-bottom:8px">🚚 Plano Ótimo por Veículo / Equipe (Explicabilidade XAI)</h3>
+            <div id="ai-vehicles-grid" class="vehicles-grid"></div>
+            <div id="ai-unassigned-box" class="mini-note hidden" style="margin-top:8px"></div>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <!-- RASTREABILIDADE SHA-256 -->
+          <div class="panel">
+            <div class="panel-header-compact">
+              <div>
+                <h2 class="panel-title">Rastreabilidade de Entregas (SHA-256)</h2>
+                <p class="panel-subtitle">Acompanhe em tempo real o que os funcionários retiraram e entregaram</p>
+              </div>
+              <div class="toolbar-group">
+                <input type="text" id="trace-search-input" class="input-sm mono" placeholder="NEXO-PEL-2026-001" style="width:155px" />
+                <button class="btn-xs" id="btn-trace-search">Rastrear</button>
+              </div>
+            </div>
+            <div id="trace-result-box" class="trace-box"></div>
+            <div id="batches-list" class="stack-list" style="max-height:220px"></div>
+          </div>
+
+          <!-- MAPEAMENTO DE DANOS & APRENDIZADO -->
+          <div class="panel">
+            <div class="panel-header-compact">
+              <div>
+                <h2 class="panel-title">Mapeamento de Danos &amp; Aprendizado Histórico</h2>
+                <p class="panel-subtitle">Recebe vistorias das equipes e relatos residenciais; consolida sem alterar o Atlas original</p>
+              </div>
+              <button class="btn-primary" id="btn-consolidate-learning">🧠 Consolidar</button>
+            </div>
+            <div id="learning-summary-box" class="mini-note hidden"></div>
+            <div id="damages-list" class="stack-list" style="max-height:220px"></div>
+            <div class="panel-header-compact" style="margin-top:6px">
+              <strong style="font-size:12.5px">Histórico Oficial Atlas (1995–2025)</strong>
+              <button class="btn-xs" id="btn-toggle-atlas-table">Ver 18 protocolos</button>
+            </div>
+            <div class="chart-wrap" style="height:175px"><canvas id="chart-displaced"></canvas></div>
+          </div>
+        </div>
+
+        <!-- TABELA DO ATLAS RECOLHIDA POR PADRÃO -->
+        <div class="panel hidden" id="atlas-full-panel">
+          <div class="panel-header-compact">
+            <h2 class="panel-title">18 Protocolos Oficiais do Atlas (Pelotas)</h2>
+            <div class="filter-pills" id="event-type-filters">
+              <button class="pill active" data-filter="all">Todos</button>
+              <button class="pill" data-filter="water">Chuvas/Cheia</button>
+              <button class="pill" data-filter="dry">Seca</button>
+              <button class="pill" data-filter="wind">Vendaval</button>
+            </div>
+          </div>
+          <div class="table-scroll">
+            <table class="data-table">
+              <thead>
+                <tr><th>Data</th><th>Tipo</th><th>Desabrig.</th><th>Desaloj.</th><th>Outros</th><th>Seca</th><th>Chuva 3d/30d</th><th>Setores</th></tr>
+              </thead>
+              <tbody id="events-tbody"></tbody>
+            </table>
+          </div>
+          <div class="event-detail-box" id="event-detail-box">Clique em um protocolo para ler o relato FIDE.</div>
+        </div>
+      </main>
+    </div>
+
+    <!-- ################################################################### -->
+    <!-- PERFIL 2: FUNCIONÁRIO / EQUIPE (CAMPO, TELHAS, MANTIMENTOS)         -->
+    <!-- ################################################################### -->
+    <div class="role-container" id="role-equipe">
+
+      <!-- ==================== EQUIPE · 01 ANTES ==================== -->
+      <main class="phase-view active" id="view-equipe-antes">
+        <div class="grid-2">
+          <div class="panel">
+            <div class="panel-header-compact">
+              <div>
+                <h2 class="panel-title">📋 Áreas Prioritárias para Pré-Posicionamento</h2>
+                <p class="panel-subtitle">Setores de Pelotas que entram primeiro em atenção/alerta no cenário atual da Defesa Civil</p>
+              </div>
+              <span class="badge badge-sim">Preparação</span>
+            </div>
+            <div id="equipe-priority-sectors" class="stack-list"></div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-header-compact">
+              <div>
+                <h2 class="panel-title">🚧 Rotas Bloqueadas &amp; Status dos Abrigos</h2>
+                <p class="panel-subtitle">Verifique corredores com restrição antes de deslocar caminhões de telhas e mantimentos</p>
+              </div>
+              <span class="badge badge-real">Campo</span>
+            </div>
+            <div id="equipe-routes-box" class="isolation-body"></div>
+            <div id="equipe-shelters-summary" class="stack-list" style="max-height:230px"></div>
+          </div>
+        </div>
+      </main>
+
+      <!-- ==================== EQUIPE · 02 DURANTE ==================== -->
+      <main class="phase-view" id="view-equipe-durante">
+        <div class="grid-2">
+          <div class="panel">
+            <div class="panel-header-compact">
+              <div>
+                <h2 class="panel-title">🛡️ Minhas Missões em Campo</h2>
+                <p class="panel-subtitle">Vistorias, resgates e desobstruções designadas pela Defesa Civil</p>
+              </div>
+              <span class="badge badge-high">Em Execução</span>
+            </div>
+            <div id="equipe-missions-list" class="stack-list"></div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-header-compact">
+              <div>
+                <h2 class="panel-title">🚚 Entregas Urgentes (Água, Telhas, Lonas, Mantimentos)</h2>
+                <p class="panel-subtitle">Confirme retirada no hub e entrega no destino — cada passo grava hash SHA-256 na Gestão</p>
+              </div>
+              <span class="badge badge-real">Rastreável</span>
+            </div>
+            <div id="equipe-batches-list" class="stack-list"></div>
+          </div>
+        </div>
+      </main>
+
+      <!-- ==================== EQUIPE · 03 DEPOIS ==================== -->
+      <main class="phase-view" id="view-equipe-depois">
+        <div class="grid-2">
+          <div class="panel">
+            <div class="panel-header-compact">
+              <div>
+                <h2 class="panel-title">📝 Registrar Vistoria / Mapeamento de Danos</h2>
+                <p class="panel-subtitle">O registro entra automaticamente no painel Pós-Evento da Gestão (Defesa Civil)</p>
+              </div>
+              <span class="badge badge-real">Vistoria</span>
+            </div>
+            <form id="equipe-damage-form" class="inline-form">
+              <div class="form-row-2">
+                <label class="field-col">Setor / Bairro<select id="eq-dmg-sector"></select></label>
+                <label class="field-col">Categoria
+                  <select id="eq-dmg-category">
+                    <option value="habitacao">Habitação (casas/telhados)</option>
+                    <option value="ponte_via">Ponte / Estrada / Via</option>
+                    <option value="escola">Escola</option>
+                    <option value="saude">Unidade de Saúde (UBS)</option>
+                    <option value="agricultura">Zona Rural / Lavoura</option>
+                  </select>
+                </label>
+              </div>
+              <div class="form-row-3">
+                <label class="field-col">Gravidade
+                  <select id="eq-dmg-severity">
+                    <option value="parcial">Parcial</option>
+                    <option value="severo" selected>Severo</option>
+                    <option value="destruido">Destruído</option>
+                  </select>
+                </label>
+                <label class="field-col">Unidades<input type="number" id="eq-dmg-units" min="1" value="4" required /></label>
+                <label class="field-col">Estimativa (R$)<input type="number" id="eq-dmg-loss" min="0" step="1000" value="25000" /></label>
+              </div>
+              <textarea id="eq-dmg-desc" rows="2" placeholder="Descreva os danos constatados no local (ex.: 4 casas destelhadas necessitando telhas 6mm e lonas)..." required></textarea>
+              <div class="form-actions"><button type="submit" class="btn-primary">Enviar Vistoria à Gestão</button></div>
+            </form>
+          </div>
+
+          <div class="panel">
+            <div class="panel-header-compact">
+              <div>
+                <h2 class="panel-title">✅ Entregas Concluídas &amp; Danos Registrados</h2>
+                <p class="panel-subtitle">Resumo operacional da sua equipe</p>
+              </div>
+            </div>
+            <div id="equipe-depois-summary" class="stack-list"></div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <!-- ################################################################### -->
+    <!-- PERFIL 3: INDIVÍDUO DA POPULAÇÃO (INTERFACE CIDADÃ SIMPLES)         -->
+    <!-- ################################################################### -->
+    <div class="role-container" id="role-populacao">
+
+      <!-- ==================== POPULAÇÃO · 01 ANTES ==================== -->
+      <main class="phase-view active" id="view-populacao-antes">
+        <div class="grid-2">
+          <div class="panel">
+            <h2 class="panel-title">🏡 Meu Bairro Está em Área de Risco?</h2>
+            <p class="panel-subtitle">Selecione sua região em Pelotas para ver a situação atual e orientações preventivas</p>
+            <select id="pop-sector-select" class="select-lg"></select>
+            <div id="pop-sector-card" class="citizen-status-card"></div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-header-compact">
+              <div>
+                <h2 class="panel-title">🏠 Abrigos Oficiais Mais Próximos</h2>
+                <p class="panel-subtitle">Endereços oficiais da Prefeitura de Pelotas e disponibilidade atual</p>
+              </div>
+              <span class="badge badge-real">8 Abrigos</span>
+            </div>
+            <div id="pop-shelters-list" class="stack-list"></div>
+          </div>
+        </div>
+      </main>
+
+      <!-- ==================== POPULAÇÃO · 02 DURANTE ==================== -->
+      <main class="phase-view" id="view-populacao-durante">
+        <div class="grid-2">
+          <div class="panel">
+            <div class="panel-header-compact">
+              <div>
+                <h2 class="panel-title">🚨 Alertas Oficiais da Defesa Civil</h2>
+                <p class="panel-subtitle">Apenas alertas validados • compartilhe gratuitamente com familiares no WhatsApp ou SMS</p>
+              </div>
+              <span class="badge badge-real">WhatsApp · SMS</span>
+            </div>
+            <div id="pop-alerts-list" class="stack-list"></div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-header-compact">
+              <div>
+                <h2 class="panel-title">📍 Enviar Relato ou Pedido de Ajuda</h2>
+                <p class="panel-subtitle">Seu relato cai direto na Central da Defesa Civil (para uso sem internet, use o botão Mobile PWA)</p>
+              </div>
+              <a href="/mobile/" target="_blank" class="btn-xs">📱 Versão Offline</a>
+            </div>
+            <form id="pop-report-form" class="inline-form">
+              <div class="form-row-2">
+                <label class="field-col">O que está acontecendo?
+                  <select id="pop-rep-cat">
+                    <option value="alagamento">Água entrando na rua ou casa</option>
+                    <option value="pessoa_ilhada">Preciso de ajuda / Família ilhada</option>
+                    <option value="via_bloqueada">Rua ou ponte bloqueada</option>
+                    <option value="falta_agua">Falta de água potável</option>
+                    <option value="dano_imovel">Casa destelhada / Dano</option>
+                  </select>
+                </label>
+                <label class="field-col">Seu bairro / região<select id="pop-rep-sector"></select></label>
+              </div>
+              <div class="form-row-2">
+                <input type="text" id="pop-rep-name" placeholder="Seu nome (opcional)" />
+                <select id="pop-rep-sev">
+                  <option value="critica">Urgência Crítica</option>
+                  <option value="alta" selected>Urgência Alta</option>
+                  <option value="media">Atenção</option>
+                </select>
+              </div>
+              <textarea id="pop-rep-desc" rows="2" placeholder="Conte onde você está e o que precisa (ex.: Rua Cinco, água subindo, precisamos de apoio)..." required></textarea>
+              <div class="form-actions"><button type="submit" class="btn-primary">Enviar para a Defesa Civil</button></div>
+            </form>
+          </div>
+        </div>
+      </main>
+
+      <!-- ==================== POPULAÇÃO · 03 DEPOIS ==================== -->
+      <main class="phase-view" id="view-populacao-depois">
+        <div class="grid-2">
+          <div class="panel">
+            <h2 class="panel-title">📦 Entregas de Apoio (Água, Cestas e Telhas)</h2>
+            <p class="panel-subtitle">Acompanhe os lotes oficiais despachados para os abrigos e bairros de Pelotas</p>
+            <div id="pop-support-batches" class="stack-list"></div>
+          </div>
+
+          <div class="panel">
+            <h2 class="panel-title">🏚️ Informar Dano na Minha Residência</h2>
+            <p class="panel-subtitle">Registre danos no telhado, imóvel ou acesso para agilizar a vistoria e entrega de telhas/lonas</p>
+            <form id="pop-damage-form" class="inline-form">
+              <div class="form-row-2">
+                <label class="field-col">Seu bairro / região<select id="pop-dmg-sector"></select></label>
+                <label class="field-col">Gravidade
+                  <select id="pop-dmg-sev">
+                    <option value="parcial">Dano parcial (ex.: telhas)</option>
+                    <option value="severo" selected>Dano severo (alagou casa)</option>
+                    <option value="destruido">Imóvel interditado</option>
+                  </select>
+                </label>
+              </div>
+              <textarea id="pop-dmg-desc" rows="2" placeholder="Descreva o dano e o endereço aproximado para a equipe de vistoria..." required></textarea>
+              <div class="form-actions"><button type="submit" class="btn-primary">Solicitar Vistoria / Apoio</button></div>
+            </form>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL DISCRETO: AUDITORIA CIENTÍFICA, BASE ERA5 & API /DOCS           -->
+  <!-- ===================================================================== -->
+  <div class="modal-backdrop hidden" id="audit-modal">
+    <div class="modal-dialog">
+      <div class="panel-header-compact">
+        <div>
+          <h2 class="panel-title">⚙️ Auditoria Científica, Base Empírica &amp; API</h2>
+          <p class="panel-subtitle">Transparência metodológica do motor NEXO — fora da tela principal para manter a operação limpa</p>
+        </div>
+        <div class="toolbar-group">
+          <a href="/docs" target="_blank" class="btn-primary">Abrir Swagger /docs ↗</a>
+          <button class="btn-ghost" id="btn-close-audit">✕ Fechar</button>
+        </div>
+      </div>
+
+      <div id="quality-audit-box" class="grid-2"></div>
+
+      <div class="grid-2">
+        <div class="panel">
+          <h3 class="panel-title">MAE em Pelotas (Experimento Ambiental)</h3>
+          <div class="chart-wrap" style="height:220px"><canvas id="chart-model-mae"></canvas></div>
+        </div>
+        <div class="panel">
+          <h3 class="panel-title">Maio/2024: Declarado vs Modelos</h3>
+          <div class="chart-wrap" style="height:220px"><canvas id="chart-may24-models"></canvas></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3 class="panel-title">Contrato Canônico de Saída (Seção 12 — Setor Selecionado)</h3>
+        <pre id="canonical-contract-json" class="code-box"></pre>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+{
+  "file": "data/raw/pelotas/ambiental/limites/4314605.json",
+  "url": "https://servicodados.ibge.gov.br/api/v3/malhas/municipios/4314605?formato=application%2Fvnd.geo%2Bjson&qualidade=minima",
+  "retrieved_at": "2026-12-12T14:30:35.346384+00:00",
+  "sha256": "fa595153063b2b8426a66d9479e95869acff056445f15061b2c1ced36720cd0a",
+  "bytes": 1397
+}

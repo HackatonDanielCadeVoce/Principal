@@ -1,0 +1,8 @@
+{
+  "local_events": 16,
+  "regional_events": 302,
+  "local_water_events": 10,
+  "local_dry_events": 6,
+  "hydro_event_match": "HidroSens cobre parte de maio de 2024; unidades, datum e homogeneidade ainda não confirmados.",
+  "human_time_resolution": "municipio/protocolo; sem contagem horária ou diária de pessoas"
+}

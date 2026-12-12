@@ -1,0 +1,70 @@
+[
+  {
+    "file": "data/raw/pelotas/atlas.csv",
+    "url": "https://atlasdigital.mdr.gov.br/arquivos/2026/BD_Atlas_1991_2025_v1.1_2026.08.06_Consolidado.csv",
+    "retrieved_at": "2026-12-12T14:11:54.106087+00:00",
+    "bytes": 86134318,
+    "sha256": "78f7efd2d853021678ff4af891e938375b9fd0ce77026cbe052a53dae12bf425",
+    "content_type": null,
+    "license": "Licença específica não auditada; fonte de acesso público."
+  },
+  {
+    "file": "data/raw/pelotas/atlas_manual.pdf",
+    "url": "https://atlasdigital.mdr.gov.br/arquivos/Atlas_Digital_Desastres_Manual_Aplicacao.pdf",
+    "retrieved_at": "2026-12-12T14:11:59.854228+00:00",
+    "bytes": 6927029,
+    "sha256": "2287740926d28205c3f3c58ae5d0b0ae5e16daa8e8bb565e613077e61d9af808",
+    "content_type": "application/pdf",
+    "license": "Licença específica não auditada; fonte de acesso público."
+  },
+  {
+    "file": "data/raw/pelotas/municipios_rs.json",
+    "url": "https://servicodados.ibge.gov.br/api/v1/localidades/estados/43/municipios",
+    "retrieved_at": "2026-12-12T14:11:54.324977+00:00",
+    "bytes": 226419,
+    "sha256": "0bb9694c5b2eaf295fb53df186d3573bf7a82e8e9d196d383518d240dde90e86",
+    "content_type": "application/json; charset=utf-8",
+    "license": "Licença específica não auditada; fonte de acesso público."
+  },
+  {
+    "file": "data/raw/pelotas/pelotas_limite.geojson",
+    "url": "https://servicodados.ibge.gov.br/api/v3/malhas/municipios/4314407?formato=application/vnd.geo+json&qualidade=maxima",
+    "retrieved_at": "2026-12-12T14:11:54.500785+00:00",
+    "bytes": 17006,
+    "sha256": "23b93e547c17a89aafbd4376d7caa91a0670d6c5a15ea9253ee59c77989527ca",
+    "content_type": "application/vnd.geo+json; charset=utf-8",
+    "license": "Licença específica não auditada; fonte de acesso público."
+  },
+  {
+    "url": "https://apisidra.ibge.gov.br/values/t/4714/n6/in%20n3%2043/v/all/p/2022?formato=json",
+    "file": "data/raw/pelotas/censo2022_rs.json",
+    "bytes": 288763,
+    "sha256": "c41054bb20b1f6d8f49a84a59cd2b01dee79883375b76a057affd6e4efdd36ed",
+    "retrieved_at": "2026-12-12T14:11:24.552899+00:00",
+    "license": "Licença específica não auditada; fonte de acesso público."
+  },
+  {
+    "url": "https://apisidra.ibge.gov.br/values/t/202/n6/in%20n3%2043/v/93/p/2010/c2/0/c1/0?formato=json",
+    "file": "data/raw/pelotas/censo2010_pop_rs.json",
+    "retrieved_at": "2026-12-12T14:13:03.270915+00:00",
+    "bytes": 110864,
+    "sha256": "a3baa04db14401d9751a7b8b7d2603064381550d0997bf8ce3f52ea808572477",
+    "license": "Licença específica não auditada; fonte de acesso público."
+  },
+  {
+    "url": "https://apisidra.ibge.gov.br/values/t/1301/n6/in%20n3%2043/v/615/p/2010?formato=json",
+    "file": "data/raw/pelotas/censo2010_area_rs.json",
+    "retrieved_at": "2026-12-12T14:13:03.265135+00:00",
+    "bytes": 103111,
+    "sha256": "b5432c9eedbe7edb772abb25346da72fd54d0ebaed271941f3ff582374e51e80",
+    "license": "Licença específica não auditada; fonte de acesso público."
+  },
+  {
+    "url": "https://geoportal.sgb.gov.br/server/rest/services/gestaoterritorial/risco/MapServer/0/query?f=geojson&where=municipio%20%3D%20%27PELOTAS%20%28RS%29%27&outFields=*&returnGeometry=true&outSR=4326",
+    "file": "data/raw/pelotas/sgb_risco_2025.geojson",
+    "retrieved_at": "2026-12-12T14:12:48.948293+00:00",
+    "sha256": "ffec00e3755e077fc59762d3304652a8ee4f055d90e5f65cb46762f906d6b8b5",
+    "bytes": 118395,
+    "license": "Licença específica não auditada; fonte de acesso público."
+  }
+]

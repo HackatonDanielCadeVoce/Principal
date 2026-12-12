@@ -1,0 +1,12 @@
+num_setor,local,data_setor,grau_risco,num_domi,num_pess,tipolo_g1,area_km2,fraction_inside_municipality
+RS_PELOTAS_SR_001_SGB,Rua João Manoel - Bairro Centro,2025-03-17,Alto,1839,7356,Inundação,0.9020493057845858,1.0000000000000002
+RS_PELOTAS_SR_002_SGB,Rua Afonso Arinos - Bairro Centro      ,2025-03-17,Alto,807,3228,Inundação,0.19069496365755106,1.0000000000000007
+RS_PELOTAS_SR_003_SGB,Rua Adalberto Guerra Duval - Bairro Cohab Guabiroba,2025-03-17,Muito alto,942,3768,Inundação,0.1806048165834537,1.0000000000000007
+RS_PELOTAS_SR_004_SGB,Rua José Bertaso - Bairro Colina do Sol,2025-03-18,Alto,107,428,Inundação,0.03738891812487425,0.9999999999999994
+RS_PELOTAS_SR_005_SGB,"Estrada do Engenho - Bairros Balsa, Vila da Palha, São Gonçalo e Recanto de Portugal",2025-03-18,Alto,1206,4824,Inundação,3.187950268044188,1.0000000000000007
+RS_PELOTAS_SR_006_SGB,Comunidade do Laranjal – Praia do Laranja e Balneário Valverde,2025-03-19,Alto,3755,15020,Inundação,3.668263409668045,1.0000000000000004
+RS_PELOTAS_SR_007_SGB,Rua Abrilino Ferreira Cardoso - Bairro Sítio Floresta,2025-03-20,Muito alto,7,28,Inundação,0.004739512151728174,1.0
+RS_PELOTAS_SR_008_SGB,Rua Um - Três Vendas,2025-03-20,Muito alto,589,2356,Inundação,0.3010807673755123,0.9999999999999997
+RS_PELOTAS_SR_009_SGB,Rua Jorge Murum Hallal - Vila Princesa      ,2025-03-20,Muito alto,1287,5148,Inundação,0.7395969443909849,0.9999999999999997
+RS_PELOTAS_SR_010_SGB,Colônia de Pescadores Z3       ,2025-03-20,Muito alto,983,3932,Inundação,0.3400561886391112,0.9706404995074427
+RS_PELOTAS_SR_011_SGB,Tv. Um - Bairro Porto,2025-04-26,Alto,165,660,Inundação,0.03963655809266031,1.0

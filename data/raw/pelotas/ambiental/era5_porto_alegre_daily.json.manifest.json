@@ -1,0 +1,17 @@
+{
+  "file": "data/raw/pelotas/ambiental/era5_porto_alegre_daily.json",
+  "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-30.03&longitude=-51.23&start_date=1990-01-01&end_date=2025-12-31&daily=precipitation_sum&models=era5&timezone=America%2FSao_Paulo",
+  "retrieved_at": "2026-12-12T14:26:17.947902+00:00",
+  "sha256": "3a30cf9d1727e661ba5cc0186813517f89263ac73ae1b8c721f17e8f2dd4a055",
+  "bytes": 238855,
+  "grid": {
+    "latitude": -30.0,
+    "longitude": -51.25,
+    "elevation": 30.0,
+    "timezone": "America/Sao_Paulo",
+    "daily_units": {
+      "time": "iso8601",
+      "precipitation_sum": "mm"
+    }
+  }
+}

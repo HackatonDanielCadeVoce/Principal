@@ -1,0 +1,72 @@
+{
+  "splits": [
+    {
+      "group": "chuva_inundacao",
+      "zero_policy": "zeros_declarados",
+      "train": 87,
+      "test": 84,
+      "train_municipalities": 21,
+      "test_pelotas": 4
+    },
+    {
+      "group": "chuva_inundacao",
+      "zero_policy": "excluir_todos_humanos_zero",
+      "train": 73,
+      "test": 75,
+      "train_municipalities": 21,
+      "test_pelotas": 4
+    },
+    {
+      "group": "seca",
+      "zero_policy": "zeros_declarados",
+      "train": 67,
+      "test": 34,
+      "train_municipalities": 22,
+      "test_pelotas": 1
+    },
+    {
+      "group": "seca",
+      "zero_policy": "excluir_todos_humanos_zero",
+      "train": 66,
+      "test": 34,
+      "train_municipalities": 22,
+      "test_pelotas": 1
+    }
+  ],
+  "rain_features": [
+    "rain_prev_1d_mm",
+    "rain_prev_3d_mm",
+    "rain_prev_7d_mm",
+    "rain_prev_30d_mm"
+  ],
+  "dry_features": [
+    "rain_prev_30d_mm",
+    "rain_prev_90d_mm",
+    "rain_prev_180d_mm",
+    "balance_prev_90d_mm"
+  ],
+  "territory_features": [
+    "population_2010",
+    "area_km2_2010",
+    "density_2010"
+  ],
+  "seed": 42,
+  "training": "2013-01-01 a 2022-11-30, com Data_Registro anterior a 2022-12-01, excluindo Pelotas",
+  "test": "2023-2025",
+  "region": "24 municípios da região intermediária IBGE 4302",
+  "model": {
+    "n_estimators": 200,
+    "min_samples_leaf": 5,
+    "max_depth": 6,
+    "response": "taxa por população de 2010"
+  },
+  "caveats": [
+    "Reanálise usa assimilação posterior: experimento retrospectivo, sem antecedência operacional comprovada.",
+    "Acumulados terminam em d-1; não provam que d seja o início físico do episódio.",
+    "Um ponto de grade por município não representa toda a chuva municipal; centroides podem ficar longe da população.",
+    "Sem níveis históricos harmonizados ou mancha, o modelo de impacto não é modelo hidrodinâmico.",
+    "Registros municipais de uma mesma seca/enchente são correlacionados; n não é número de episódios independentes.",
+    "Atlas consolidado em 2026 pode conter revisões posteriores; classificação e mês são condições informadas.",
+    "Não comparar diretamente estas métricas com o experimento anterior, que usou outro domínio e período de treino."
+  ]
+}

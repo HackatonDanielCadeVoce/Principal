@@ -1,0 +1,7 @@
+{
+  "file": "data/raw/pelotas/ambiental/era5_regiao/4301305.json",
+  "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-32.18828&longitude=-52.91889&start_date=2012-01-01&end_date=2025-12-31&daily=precipitation_sum%2Cet0_fao_evapotranspiration%2Cwind_speed_10m_max%2Cwind_direction_10m_dominant&models=era5&timezone=America%2FSao_Paulo&wind_speed_unit=ms",
+  "retrieved_at": "2026-12-12T14:30:39.802363+00:00",
+  "sha256": "16dfe2e78a2472424c224f523a716049bbd212e679965883f35a61ad22b3b995",
+  "bytes": 162556
+}

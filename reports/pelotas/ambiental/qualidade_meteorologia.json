@@ -1,0 +1,482 @@
+[
+  {
+    "municipality_id": 4300034,
+    "query_latitude": -31.68907,
+    "query_longitude": -54.13862,
+    "grid_latitude": -31.75,
+    "grid_longitude": -54.25,
+    "days": 5114,
+    "first_date": "2012-01-01",
+    "last_date": "2025-12-31",
+    "rain_missing": 0,
+    "et0_missing": 0,
+    "timezone": "America/Sao_Paulo",
+    "units": {
+      "time": "iso8601",
+      "precipitation_sum": "mm",
+      "et0_fao_evapotranspiration": "mm",
+      "wind_speed_10m_max": "m/s",
+      "wind_direction_10m_dominant": "°"
+    }
+  },
+  {
+    "municipality_id": 4301073,
+    "query_latitude": -31.44382,
+    "query_longitude": -52.38842,
+    "grid_latitude": -31.5,
+    "grid_longitude": -52.5,
+    "days": 5114,
+    "first_date": "2012-01-01",
+    "last_date": "2025-12-31",
+    "rain_missing": 0,
+    "et0_missing": 0,
+    "timezone": "America/Sao_Paulo",
+    "units": {
+      "time": "iso8601",
+      "precipitation_sum": "mm",
+      "et0_fao_evapotranspiration": "mm",
+      "wind_speed_10m_max": "m/s",
+      "wind_direction_10m_dominant": "°"
+    }
+  },
+  {
+    "municipality_id": 4301305,
+    "query_latitude": -32.18828,
+    "query_longitude": -52.91889,
+    "grid_latitude": -32.25,
+    "grid_longitude": -53.0,
+    "days": 5114,
+    "first_date": "2012-01-01",
+    "last_date": "2025-12-31",
+    "rain_missing": 0,
+    "et0_missing": 0,
+    "timezone": "America/Sao_Paulo",
+    "units": {
+      "time": "iso8601",
+      "precipitation_sum": "mm",
+      "et0_fao_evapotranspiration": "mm",
+      "wind_speed_10m_max": "m/s",
+      "wind_direction_10m_dominant": "°"
+    }
+  },
+  {
+    "municipality_id": 4301602,
+    "query_latitude": -31.23468,
+    "query_longitude": -54.01493,
+    "grid_latitude": -31.25,
+    "grid_longitude": -54.0,
+    "days": 5114,
+    "first_date": "2012-01-01",
+    "last_date": "2025-12-31",
+    "rain_missing": 0,
+    "et0_missing": 0,
+    "timezone": "America/Sao_Paulo",
+    "units": {
+      "time": "iso8601",
+      "precipitation_sum": "mm",
+      "et0_fao_evapotranspiration": "mm",
+      "wind_speed_10m_max": "m/s",
+      "wind_direction_10m_dominant": "°"
+    }
+  },
+  {
+    "municipality_id": 4304358,
+    "query_latitude": -31.55183,
+    "query_longitude": -53.74578,
+    "grid_latitude": -31.5,
+    "grid_longitude": -53.75,
+    "days": 5114,
+    "first_date": "2012-01-01",
+    "last_date": "2025-12-31",
+    "rain_missing": 0,
+    "et0_missing": 0,
+    "timezone": "America/Sao_Paulo",
+    "units": {
+      "time": "iso8601",
+      "precipitation_sum": "mm",
+      "et0_fao_evapotranspiration": "mm",
+      "wind_speed_10m_max": "m/s",
+      "wind_direction_10m_dominant": "°"
+    }
+  },
+  {
+    "municipality_id": 4304507,
+    "query_latitude": -31.21672,
+    "query_longitude": -52.66875,
+    "grid_latitude": -31.25,
+    "grid_longitude": -52.75,
+    "days": 5114,
+    "first_date": "2012-01-01",
+    "last_date": "2025-12-31",
+    "rain_missing": 0,
+    "et0_missing": 0,
+    "timezone": "America/Sao_Paulo",
+    "units": {
+      "time": "iso8601",
+      "precipitation_sum": "mm",
+      "et0_fao_evapotranspiration": "mm",
+      "wind_speed_10m_max": "m/s",
+      "wind_direction_10m_dominant": "°"
+    }
+  },
+  {
+    "municipality_id": 4304663,
+    "query_latitude": -31.83339,
+    "query_longitude": -52.53909,
+    "grid_latitude": -31.75,
+    "grid_longitude": -52.5,
+    "days": 5114,
+    "first_date": "2012-01-01",
+    "last_date": "2025-12-31",
+    "rain_missing": 0,
+    "et0_missing": 0,
+    "timezone": "America/Sao_Paulo",
+    "units": {
+      "time": "iso8601",
+      "precipitation_sum": "mm",
+      "et0_fao_evapotranspiration": "mm",
+      "wind_speed_10m_max": "m/s",
+      "wind_direction_10m_dominant": "°"
+    }
+  },
+  {
+    "municipality_id": 4305124,
+    "query_latitude": -31.72991,
+    "query_longitude": -52.79457,
+    "grid_latitude": -31.75,
+    "grid_longitude": -52.75,
+    "days": 5114,
+    "first_date": "2012-01-01",
+    "last_date": "2025-12-31",
+    "rain_missing": 0,
+    "et0_missing": 0,
+    "timezone": "America/Sao_Paulo",
+    "units": {
+      "time": "iso8601",
+      "precipitation_sum": "mm",
+      "et0_fao_evapotranspiration": "mm",
+      "wind_speed_10m_max": "m/s",
+      "wind_direction_10m_dominant": "°"
+    }
+  },
+  {
+    "municipality_id": 4305439,
+    "query_latitude": -33.65302,
+    "query_longitude": -53.41249,
+    "grid_latitude": -33.75,
+    "grid_longitude": -53.5,
+    "days": 5114,
+    "first_date": "2012-01-01",
+    "last_date": "2025-12-31",
+    "rain_missing": 0,
+    "et0_missing": 0,
+    "timezone": "America/Sao_Paulo",
+    "units": {
+      "time": "iso8601",
+      "precipitation_sum": "mm",
+      "et0_fao_evapotranspiration": "mm",
+      "wind_speed_10m_max": "m/s",
+      "wind_direction_10m_dominant": "°"
+    }
+  },
+  {
+    "municipality_id": 4306601,
+    "query_latitude": -31.05736,
+    "query_longitude": -54.66715,
+    "grid_latitude": -31.0,
+    "grid_longitude": -54.75,
+    "days": 5114,
+    "first_date": "2012-01-01",
+    "last_date": "2025-12-31",
+    "rain_missing": 0,
+    "et0_missing": 0,
+    "timezone": "America/Sao_Paulo",
+    "units": {
+      "time": "iso8601",
+      "precipitation_sum": "mm",
+      "et0_fao_evapotranspiration": "mm",
+      "wind_speed_10m_max": "m/s",
+      "wind_direction_10m_dominant": "°"
+    }
+  },
+  {
+    "municipality_id": 4307104,
+    "query_latitude": -32.02085,
+    "query_longitude": -53.40061,
+    "grid_latitude": -32.0,
+    "grid_longitude": -53.5,
+    "days": 5114,
+    "first_date": "2012-01-01",
+    "last_date": "2025-12-31",
+    "rain_missing": 0,
+    "et0_missing": 0,
+    "timezone": "America/Sao_Paulo",
+    "units": {
+      "time": "iso8601",
+      "precipitation_sum": "mm",
+      "et0_fao_evapotranspiration": "mm",
+      "wind_speed_10m_max": "m/s",
+      "wind_direction_10m_dominant": "°"
+    }
+  },
+  {
+    "municipality_id": 4309654,
+    "query_latitude": -31.44806,
+    "query_longitude": -53.88936,
+    "grid_latitude": -31.5,
+    "grid_longitude": -54.0,
+    "days": 5114,
+    "first_date": "2012-01-01",
+    "last_date": "2025-12-31",
+    "rain_missing": 0,
+    "et0_missing": 0,
+    "timezone": "America/Sao_Paulo",
+    "units": {
+      "time": "iso8601",
+      "precipitation_sum": "mm",
+      "et0_fao_evapotranspiration": "mm",
+      "wind_speed_10m_max": "m/s",
+      "wind_direction_10m_dominant": "°"
+    }
+  },
+  {
+    "municipality_id": 4311007,
+    "query_latitude": -32.40987,
+    "query_longitude": -53.3367,
+    "grid_latitude": -32.5,
+    "grid_longitude": -53.25,
+    "days": 5114,
+    "first_date": "2012-01-01",
+    "last_date": "2025-12-31",
+    "rain_missing": 0,
+    "et0_missing": 0,
+    "timezone": "America/Sao_Paulo",
+    "units": {
+      "time": "iso8601",
+      "precipitation_sum": "mm",
+      "et0_fao_evapotranspiration": "mm",
+      "wind_speed_10m_max": "m/s",
+      "wind_direction_10m_dominant": "°"
+    }
+  },
+  {
+    "municipality_id": 4312450,
+    "query_latitude": -31.63692,
+    "query_longitude": -52.63725,
+    "grid_latitude": -31.75,
+    "grid_longitude": -52.75,
+    "days": 5114,
+    "first_date": "2012-01-01",
+    "last_date": "2025-12-31",
+    "rain_missing": 0,
+    "et0_missing": 0,
+    "timezone": "America/Sao_Paulo",
+    "units": {
+      "time": "iso8601",
+      "precipitation_sum": "mm",
+      "et0_fao_evapotranspiration": "mm",
+      "wind_speed_10m_max": "m/s",
+      "wind_direction_10m_dominant": "°"
+    }
+  },
+  {
+    "municipality_id": 4314175,
+    "query_latitude": -31.8379,
+    "query_longitude": -53.69015,
+    "grid_latitude": -31.75,
+    "grid_longitude": -53.75,
+    "days": 5114,
+    "first_date": "2012-01-01",
+    "last_date": "2025-12-31",
+    "rain_missing": 0,
+    "et0_missing": 0,
+    "timezone": "America/Sao_Paulo",
+    "units": {
+      "time": "iso8601",
+      "precipitation_sum": "mm",
+      "et0_fao_evapotranspiration": "mm",
+      "wind_speed_10m_max": "m/s",
+      "wind_direction_10m_dominant": "°"
+    }
+  },
+  {
+    "municipality_id": 4314209,
+    "query_latitude": -31.95914,
+    "query_longitude": -52.87498,
+    "grid_latitude": -32.0,
+    "grid_longitude": -52.75,
+    "days": 5114,
+    "first_date": "2012-01-01",
+    "last_date": "2025-12-31",
+    "rain_missing": 0,
+    "et0_missing": 0,
+    "timezone": "America/Sao_Paulo",
+    "units": {
+      "time": "iso8601",
+      "precipitation_sum": "mm",
+      "et0_fao_evapotranspiration": "mm",
+      "wind_speed_10m_max": "m/s",
+      "wind_direction_10m_dominant": "°"
+    }
+  },
+  {
+    "municipality_id": 4314407,
+    "query_latitude": -31.77,
+    "query_longitude": -52.34,
+    "grid_latitude": -31.75,
+    "grid_longitude": -52.25,
+    "days": 13149,
+    "first_date": "1990-01-01",
+    "last_date": "2025-12-31",
+    "rain_missing": 0,
+    "et0_missing": 0,
+    "timezone": "America/Sao_Paulo",
+    "units": {
+      "time": "iso8601",
+      "precipitation_sum": "mm",
+      "et0_fao_evapotranspiration": "mm",
+      "wind_speed_10m_max": "m/s",
+      "wind_direction_10m_dominant": "°"
+    }
+  },
+  {
+    "municipality_id": 4314506,
+    "query_latitude": -31.40081,
+    "query_longitude": -53.41361,
+    "grid_latitude": -31.5,
+    "grid_longitude": -53.5,
+    "days": 5114,
+    "first_date": "2012-01-01",
+    "last_date": "2025-12-31",
+    "rain_missing": 0,
+    "et0_missing": 0,
+    "timezone": "America/Sao_Paulo",
+    "units": {
+      "time": "iso8601",
+      "precipitation_sum": "mm",
+      "et0_fao_evapotranspiration": "mm",
+      "wind_speed_10m_max": "m/s",
+      "wind_direction_10m_dominant": "°"
+    }
+  },
+  {
+    "municipality_id": 4314605,
+    "query_latitude": -31.44023,
+    "query_longitude": -53.10265,
+    "grid_latitude": -31.5,
+    "grid_longitude": -53.0,
+    "days": 5114,
+    "first_date": "2012-01-01",
+    "last_date": "2025-12-31",
+    "rain_missing": 0,
+    "et0_missing": 0,
+    "timezone": "America/Sao_Paulo",
+    "units": {
+      "time": "iso8601",
+      "precipitation_sum": "mm",
+      "et0_fao_evapotranspiration": "mm",
+      "wind_speed_10m_max": "m/s",
+      "wind_direction_10m_dominant": "°"
+    }
+  },
+  {
+    "municipality_id": 4315602,
+    "query_latitude": -32.21697,
+    "query_longitude": -52.40279,
+    "grid_latitude": -32.25,
+    "grid_longitude": -52.5,
+    "days": 5114,
+    "first_date": "2012-01-01",
+    "last_date": "2025-12-31",
+    "rain_missing": 0,
+    "et0_missing": 0,
+    "timezone": "America/Sao_Paulo",
+    "units": {
+      "time": "iso8601",
+      "precipitation_sum": "mm",
+      "et0_fao_evapotranspiration": "mm",
+      "wind_speed_10m_max": "m/s",
+      "wind_direction_10m_dominant": "°"
+    }
+  },
+  {
+    "municipality_id": 4317301,
+    "query_latitude": -33.16321,
+    "query_longitude": -53.0057,
+    "grid_latitude": -33.25,
+    "grid_longitude": -53.0,
+    "days": 5114,
+    "first_date": "2012-01-01",
+    "last_date": "2025-12-31",
+    "rain_missing": 0,
+    "et0_missing": 0,
+    "timezone": "America/Sao_Paulo",
+    "units": {
+      "time": "iso8601",
+      "precipitation_sum": "mm",
+      "et0_fao_evapotranspiration": "mm",
+      "wind_speed_10m_max": "m/s",
+      "wind_direction_10m_dominant": "°"
+    }
+  },
+  {
+    "municipality_id": 4318507,
+    "query_latitude": -31.76395,
+    "query_longitude": -51.66465,
+    "grid_latitude": -31.75,
+    "grid_longitude": -51.75,
+    "days": 5114,
+    "first_date": "2012-01-01",
+    "last_date": "2025-12-31",
+    "rain_missing": 0,
+    "et0_missing": 0,
+    "timezone": "America/Sao_Paulo",
+    "units": {
+      "time": "iso8601",
+      "precipitation_sum": "mm",
+      "et0_fao_evapotranspiration": "mm",
+      "wind_speed_10m_max": "m/s",
+      "wind_direction_10m_dominant": "°"
+    }
+  },
+  {
+    "municipality_id": 4318804,
+    "query_latitude": -31.23345,
+    "query_longitude": -52.12163,
+    "grid_latitude": -31.25,
+    "grid_longitude": -52.0,
+    "days": 5114,
+    "first_date": "2012-01-01",
+    "last_date": "2025-12-31",
+    "rain_missing": 0,
+    "et0_missing": 0,
+    "timezone": "America/Sao_Paulo",
+    "units": {
+      "time": "iso8601",
+      "precipitation_sum": "mm",
+      "et0_fao_evapotranspiration": "mm",
+      "wind_speed_10m_max": "m/s",
+      "wind_direction_10m_dominant": "°"
+    }
+  },
+  {
+    "municipality_id": 4322327,
+    "query_latitude": -31.4728,
+    "query_longitude": -52.15904,
+    "grid_latitude": -31.5,
+    "grid_longitude": -52.25,
+    "days": 5114,
+    "first_date": "2012-01-01",
+    "last_date": "2025-12-31",
+    "rain_missing": 0,
+    "et0_missing": 0,
+    "timezone": "America/Sao_Paulo",
+    "units": {
+      "time": "iso8601",
+      "precipitation_sum": "mm",
+      "et0_fao_evapotranspiration": "mm",
+      "wind_speed_10m_max": "m/s",
+      "wind_direction_10m_dominant": "°"
+    }
+  }
+]

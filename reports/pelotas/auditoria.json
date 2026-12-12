@@ -1,0 +1,78 @@
+{
+  "atlas_rows_brazil": 76190,
+  "atlas_rows_rs": 10091,
+  "atlas_columns_original": 70,
+  "national_event_min": "1991-01-07",
+  "national_event_max": "2025-12-31",
+  "pelotas_rows": 18,
+  "pelotas_all_human_fields_zero": 6,
+  "pelotas_duplicate_protocols": 0,
+  "pelotas_invalid_dates": 0,
+  "pelotas_report_before_event": 0,
+  "pelotas_census_sector_field_nonempty": 7,
+  "pelotas_declared_sector_counts": [
+    {
+      "protocol": "RS-F-4314407-14110-20200304",
+      "event_date": "2020-03-20",
+      "declared_sector_count": 43,
+      "unique_sector_count": 43
+    },
+    {
+      "protocol": "RS-F-4314407-14110-20220207",
+      "event_date": "2022-02-07",
+      "declared_sector_count": 45,
+      "unique_sector_count": 45
+    },
+    {
+      "protocol": "RS-F-4314407-14110-20230118",
+      "event_date": "2023-01-18",
+      "declared_sector_count": 139,
+      "unique_sector_count": 139
+    },
+    {
+      "protocol": "RS-F-4314407-13215-20230713",
+      "event_date": "2023-07-13",
+      "declared_sector_count": 23,
+      "unique_sector_count": 23
+    },
+    {
+      "protocol": "RS-F-4314407-13214-20230923",
+      "event_date": "2023-09-23",
+      "declared_sector_count": 91,
+      "unique_sector_count": 91
+    },
+    {
+      "protocol": "RS-F-4314407-13214-20240514",
+      "event_date": "2024-05-14",
+      "declared_sector_count": 65,
+      "unique_sector_count": 65
+    },
+    {
+      "protocol": "RS-F-4314407-13214-20251209",
+      "event_date": "2025-12-09",
+      "declared_sector_count": 83,
+      "unique_sector_count": 83
+    }
+  ],
+  "pelotas_human_missing": {
+    "DH_MORTOS": 0,
+    "DH_FERIDOS": 0,
+    "DH_ENFERMOS": 0,
+    "DH_DESABRIGADOS": 0,
+    "DH_DESALOJADOS": 0,
+    "DH_DESAPARECIDOS": 0,
+    "DH_AFETADOS_SECA_ESTIAGEM": 0,
+    "DH_total_danos_humanos_diretos": 0,
+    "DH_OUTROS AFETADOS": 0
+  },
+  "pelotas_types": {
+    "Estiagem e Seca": 6,
+    "Chuvas Intensas": 6,
+    "Enxurradas": 3,
+    "Vendavais e Ciclones": 2,
+    "Inundações": 1
+  },
+  "rs_missing_region_join": 0,
+  "pelotas_water_records": 10,
+  "caveat": "Registros e campos zerados não foram confirmados com FIDE original. Protocolos distintos podem pertencer ao mesmo episódio climático."
+}

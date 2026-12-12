@@ -1,0 +1,7 @@
+{
+  "url": "https://apisidra.ibge.gov.br/values/t/202/n6/in%20n3%2043/v/93/p/2010/c2/0/c1/0?formato=json",
+  "file": "data/raw/pelotas/censo2010_pop_rs.json",
+  "retrieved_at": "2026-12-12T14:13:03.270915+00:00",
+  "bytes": 110864,
+  "sha256": "a3baa04db14401d9751a7b8b7d2603064381550d0997bf8ce3f52ea808572477"
+}

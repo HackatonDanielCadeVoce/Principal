@@ -1,0 +1,46 @@
+[
+  {
+    "channel": 2541390,
+    "name": "Monitoramento São Gonçalo (Lab HidroSens Eng Hídrica / Agência Lagoa Mirim)",
+    "description": "Estação Anglo/UFPel -->\r\nMonitoramento realizado pelo HidroSens da UFPEL e a Agência Lagoa Mirim, com base na régua local(IBGE).",
+    "field1": "distancia",
+    "field2": "nivel",
+    "raw_rows": 116967,
+    "first_utc": "2024-05-08 23:17:38+00:00",
+    "last_utc": "2024-05-31 23:59:58+00:00",
+    "hours": 553,
+    "hours_with_field2": 537,
+    "largest_gap_hours": 13.449722222222222,
+    "field1_range_raw": [
+      -3.0,
+      680.49298
+    ],
+    "field2_range_raw": [
+      -480.0,
+      356.0
+    ],
+    "quantitative_flood_model_status": "bloqueado_sem_unidade_datum_e_controle_de_qualidade"
+  },
+  {
+    "channel": 2544062,
+    "name": "Nível Lagoa dos Patos - Régua Trapiche Laranjal",
+    "description": "Estação Trapiche Laranjal --> (Confira status de funcionamento pelo Instagram @hidrosens!) --> Monitoramento realizado pelo Laboratorio HidroSens/UFPel e a Agência Lagoa Mirim (ALM), com base na régua local.",
+    "field1": "Field Label 1",
+    "field2": "Field Label 2",
+    "raw_rows": 25974,
+    "first_utc": "2024-05-12 06:42:43+00:00",
+    "last_utc": "2024-05-31 23:59:39+00:00",
+    "hours": 474,
+    "hours_with_field2": 367,
+    "largest_gap_hours": 10.653333333333334,
+    "field1_range_raw": [
+      158.0,
+      394.0
+    ],
+    "field2_range_raw": [
+      9.3547,
+      244.0
+    ],
+    "quantitative_flood_model_status": "bloqueado_sem_unidade_datum_e_controle_de_qualidade"
+  }
+]

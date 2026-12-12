@@ -1,0 +1,79 @@
+group,zero_policy,target,model,protocol,date,declared,estimated
+chuva_inundacao,zeros_declarados,DH_DESABRIGADOS,taxa_media_por_tipo,RS-F-4314407-13214-20230923,2023-09-23,155,34.537338648702026
+chuva_inundacao,zeros_declarados,DH_DESABRIGADOS,taxa_media_por_tipo,RS-F-4314407-13214-20240514,2024-05-14,740,34.537338648702026
+chuva_inundacao,zeros_declarados,DH_DESABRIGADOS,taxa_media_por_tipo,RS-F-4314407-13214-20240923,2024-09-23,44,34.537338648702026
+chuva_inundacao,zeros_declarados,DH_DESABRIGADOS,taxa_media_por_tipo,RS-F-4314407-13214-20251209,2025-12-09,0,34.537338648702026
+chuva_inundacao,zeros_declarados,DH_DESABRIGADOS,rf_contexto,RS-F-4314407-13214-20230923,2023-09-23,155,20.995598471926748
+chuva_inundacao,zeros_declarados,DH_DESABRIGADOS,rf_contexto,RS-F-4314407-13214-20240514,2024-05-14,740,23.58827657721755
+chuva_inundacao,zeros_declarados,DH_DESABRIGADOS,rf_contexto,RS-F-4314407-13214-20240923,2024-09-23,44,20.995598471926748
+chuva_inundacao,zeros_declarados,DH_DESABRIGADOS,rf_contexto,RS-F-4314407-13214-20251209,2025-12-09,0,20.97248812379243
+chuva_inundacao,zeros_declarados,DH_DESABRIGADOS,rf_contexto_ambiente,RS-F-4314407-13214-20230923,2023-09-23,155,56.03846582320394
+chuva_inundacao,zeros_declarados,DH_DESABRIGADOS,rf_contexto_ambiente,RS-F-4314407-13214-20240514,2024-05-14,740,135.58548210353237
+chuva_inundacao,zeros_declarados,DH_DESABRIGADOS,rf_contexto_ambiente,RS-F-4314407-13214-20240923,2024-09-23,44,1.8521452154172977
+chuva_inundacao,zeros_declarados,DH_DESABRIGADOS,rf_contexto_ambiente,RS-F-4314407-13214-20251209,2025-12-09,0,3.054957541232393
+chuva_inundacao,zeros_declarados,DH_DESALOJADOS,taxa_media_por_tipo,RS-F-4314407-13214-20230923,2023-09-23,0,473.46532457962195
+chuva_inundacao,zeros_declarados,DH_DESALOJADOS,taxa_media_por_tipo,RS-F-4314407-13214-20240514,2024-05-14,720,473.46532457962195
+chuva_inundacao,zeros_declarados,DH_DESALOJADOS,taxa_media_por_tipo,RS-F-4314407-13214-20240923,2024-09-23,0,473.46532457962195
+chuva_inundacao,zeros_declarados,DH_DESALOJADOS,taxa_media_por_tipo,RS-F-4314407-13214-20251209,2025-12-09,6,473.46532457962195
+chuva_inundacao,zeros_declarados,DH_DESALOJADOS,rf_contexto,RS-F-4314407-13214-20230923,2023-09-23,0,95.82898862992924
+chuva_inundacao,zeros_declarados,DH_DESALOJADOS,rf_contexto,RS-F-4314407-13214-20240514,2024-05-14,720,106.80427783322024
+chuva_inundacao,zeros_declarados,DH_DESALOJADOS,rf_contexto,RS-F-4314407-13214-20240923,2024-09-23,0,95.82898862992924
+chuva_inundacao,zeros_declarados,DH_DESALOJADOS,rf_contexto,RS-F-4314407-13214-20251209,2025-12-09,6,99.82945425213734
+chuva_inundacao,zeros_declarados,DH_DESALOJADOS,rf_contexto_ambiente,RS-F-4314407-13214-20230923,2023-09-23,0,1318.6184286896355
+chuva_inundacao,zeros_declarados,DH_DESALOJADOS,rf_contexto_ambiente,RS-F-4314407-13214-20240514,2024-05-14,720,1642.7022423452338
+chuva_inundacao,zeros_declarados,DH_DESALOJADOS,rf_contexto_ambiente,RS-F-4314407-13214-20240923,2024-09-23,0,92.79372707555694
+chuva_inundacao,zeros_declarados,DH_DESALOJADOS,rf_contexto_ambiente,RS-F-4314407-13214-20251209,2025-12-09,6,86.38768627746408
+chuva_inundacao,zeros_declarados,DH_OUTROS AFETADOS,taxa_media_por_tipo,RS-F-4314407-13214-20230923,2023-09-23,327623,55059.03963735621
+chuva_inundacao,zeros_declarados,DH_OUTROS AFETADOS,taxa_media_por_tipo,RS-F-4314407-13214-20240514,2024-05-14,104000,55059.03963735621
+chuva_inundacao,zeros_declarados,DH_OUTROS AFETADOS,taxa_media_por_tipo,RS-F-4314407-13214-20240923,2024-09-23,0,55059.03963735621
+chuva_inundacao,zeros_declarados,DH_OUTROS AFETADOS,taxa_media_por_tipo,RS-F-4314407-13214-20251209,2025-12-09,327772,55059.03963735621
+chuva_inundacao,zeros_declarados,DH_OUTROS AFETADOS,rf_contexto,RS-F-4314407-13214-20230923,2023-09-23,327623,34672.33614748261
+chuva_inundacao,zeros_declarados,DH_OUTROS AFETADOS,rf_contexto,RS-F-4314407-13214-20240514,2024-05-14,104000,35776.93806614024
+chuva_inundacao,zeros_declarados,DH_OUTROS AFETADOS,rf_contexto,RS-F-4314407-13214-20240923,2024-09-23,0,34672.33614748261
+chuva_inundacao,zeros_declarados,DH_OUTROS AFETADOS,rf_contexto,RS-F-4314407-13214-20251209,2025-12-09,327772,35776.93806614024
+chuva_inundacao,zeros_declarados,DH_OUTROS AFETADOS,rf_contexto_ambiente,RS-F-4314407-13214-20230923,2023-09-23,327623,44540.48465654771
+chuva_inundacao,zeros_declarados,DH_OUTROS AFETADOS,rf_contexto_ambiente,RS-F-4314407-13214-20240514,2024-05-14,104000,45023.64263511867
+chuva_inundacao,zeros_declarados,DH_OUTROS AFETADOS,rf_contexto_ambiente,RS-F-4314407-13214-20240923,2024-09-23,0,31470.636617666387
+chuva_inundacao,zeros_declarados,DH_OUTROS AFETADOS,rf_contexto_ambiente,RS-F-4314407-13214-20251209,2025-12-09,327772,36102.698661797076
+chuva_inundacao,excluir_todos_humanos_zero,DH_DESABRIGADOS,taxa_media_por_tipo,RS-F-4314407-13214-20230923,2023-09-23,155,42.29061875351268
+chuva_inundacao,excluir_todos_humanos_zero,DH_DESABRIGADOS,taxa_media_por_tipo,RS-F-4314407-13214-20240514,2024-05-14,740,42.29061875351268
+chuva_inundacao,excluir_todos_humanos_zero,DH_DESABRIGADOS,taxa_media_por_tipo,RS-F-4314407-13214-20240923,2024-09-23,44,42.29061875351268
+chuva_inundacao,excluir_todos_humanos_zero,DH_DESABRIGADOS,taxa_media_por_tipo,RS-F-4314407-13214-20251209,2025-12-09,0,42.29061875351268
+chuva_inundacao,excluir_todos_humanos_zero,DH_DESABRIGADOS,rf_contexto,RS-F-4314407-13214-20230923,2023-09-23,155,23.077438268466352
+chuva_inundacao,excluir_todos_humanos_zero,DH_DESABRIGADOS,rf_contexto,RS-F-4314407-13214-20240514,2024-05-14,740,23.0680692084119
+chuva_inundacao,excluir_todos_humanos_zero,DH_DESABRIGADOS,rf_contexto,RS-F-4314407-13214-20240923,2024-09-23,44,23.077438268466352
+chuva_inundacao,excluir_todos_humanos_zero,DH_DESABRIGADOS,rf_contexto,RS-F-4314407-13214-20251209,2025-12-09,0,23.0680692084119
+chuva_inundacao,excluir_todos_humanos_zero,DH_DESABRIGADOS,rf_contexto_ambiente,RS-F-4314407-13214-20230923,2023-09-23,155,79.97503649808588
+chuva_inundacao,excluir_todos_humanos_zero,DH_DESABRIGADOS,rf_contexto_ambiente,RS-F-4314407-13214-20240514,2024-05-14,740,135.13987496213397
+chuva_inundacao,excluir_todos_humanos_zero,DH_DESABRIGADOS,rf_contexto_ambiente,RS-F-4314407-13214-20240923,2024-09-23,44,7.9059493064413315
+chuva_inundacao,excluir_todos_humanos_zero,DH_DESABRIGADOS,rf_contexto_ambiente,RS-F-4314407-13214-20251209,2025-12-09,0,8.050511659711082
+chuva_inundacao,excluir_todos_humanos_zero,DH_DESALOJADOS,taxa_media_por_tipo,RS-F-4314407-13214-20230923,2023-09-23,0,579.7534586689248
+chuva_inundacao,excluir_todos_humanos_zero,DH_DESALOJADOS,taxa_media_por_tipo,RS-F-4314407-13214-20240514,2024-05-14,720,579.7534586689248
+chuva_inundacao,excluir_todos_humanos_zero,DH_DESALOJADOS,taxa_media_por_tipo,RS-F-4314407-13214-20240923,2024-09-23,0,579.7534586689248
+chuva_inundacao,excluir_todos_humanos_zero,DH_DESALOJADOS,taxa_media_por_tipo,RS-F-4314407-13214-20251209,2025-12-09,6,579.7534586689248
+chuva_inundacao,excluir_todos_humanos_zero,DH_DESALOJADOS,rf_contexto,RS-F-4314407-13214-20230923,2023-09-23,0,162.2957991420442
+chuva_inundacao,excluir_todos_humanos_zero,DH_DESALOJADOS,rf_contexto,RS-F-4314407-13214-20240514,2024-05-14,720,168.10797847755748
+chuva_inundacao,excluir_todos_humanos_zero,DH_DESALOJADOS,rf_contexto,RS-F-4314407-13214-20240923,2024-09-23,0,162.2957991420442
+chuva_inundacao,excluir_todos_humanos_zero,DH_DESALOJADOS,rf_contexto,RS-F-4314407-13214-20251209,2025-12-09,6,168.10797847755748
+chuva_inundacao,excluir_todos_humanos_zero,DH_DESALOJADOS,rf_contexto_ambiente,RS-F-4314407-13214-20230923,2023-09-23,0,1693.2778446549564
+chuva_inundacao,excluir_todos_humanos_zero,DH_DESALOJADOS,rf_contexto_ambiente,RS-F-4314407-13214-20240514,2024-05-14,720,1996.8461863936277
+chuva_inundacao,excluir_todos_humanos_zero,DH_DESALOJADOS,rf_contexto_ambiente,RS-F-4314407-13214-20240923,2024-09-23,0,139.90371822079936
+chuva_inundacao,excluir_todos_humanos_zero,DH_DESALOJADOS,rf_contexto_ambiente,RS-F-4314407-13214-20251209,2025-12-09,6,98.79692290989422
+chuva_inundacao,excluir_todos_humanos_zero,DH_OUTROS AFETADOS,taxa_media_por_tipo,RS-F-4314407-13214-20230923,2023-09-23,327623,67419.2322090076
+chuva_inundacao,excluir_todos_humanos_zero,DH_OUTROS AFETADOS,taxa_media_por_tipo,RS-F-4314407-13214-20240514,2024-05-14,104000,67419.2322090076
+chuva_inundacao,excluir_todos_humanos_zero,DH_OUTROS AFETADOS,taxa_media_por_tipo,RS-F-4314407-13214-20240923,2024-09-23,0,67419.2322090076
+chuva_inundacao,excluir_todos_humanos_zero,DH_OUTROS AFETADOS,taxa_media_por_tipo,RS-F-4314407-13214-20251209,2025-12-09,327772,67419.2322090076
+chuva_inundacao,excluir_todos_humanos_zero,DH_OUTROS AFETADOS,rf_contexto,RS-F-4314407-13214-20230923,2023-09-23,327623,55026.81681946528
+chuva_inundacao,excluir_todos_humanos_zero,DH_OUTROS AFETADOS,rf_contexto,RS-F-4314407-13214-20240514,2024-05-14,104000,55026.81681946528
+chuva_inundacao,excluir_todos_humanos_zero,DH_OUTROS AFETADOS,rf_contexto,RS-F-4314407-13214-20240923,2024-09-23,0,55026.81681946528
+chuva_inundacao,excluir_todos_humanos_zero,DH_OUTROS AFETADOS,rf_contexto,RS-F-4314407-13214-20251209,2025-12-09,327772,55026.81681946528
+chuva_inundacao,excluir_todos_humanos_zero,DH_OUTROS AFETADOS,rf_contexto_ambiente,RS-F-4314407-13214-20230923,2023-09-23,327623,76397.4381060785
+chuva_inundacao,excluir_todos_humanos_zero,DH_OUTROS AFETADOS,rf_contexto_ambiente,RS-F-4314407-13214-20240514,2024-05-14,104000,83610.4956425091
+chuva_inundacao,excluir_todos_humanos_zero,DH_OUTROS AFETADOS,rf_contexto_ambiente,RS-F-4314407-13214-20240923,2024-09-23,0,55112.74426553284
+chuva_inundacao,excluir_todos_humanos_zero,DH_OUTROS AFETADOS,rf_contexto_ambiente,RS-F-4314407-13214-20251209,2025-12-09,327772,50439.823743136105
+seca,zeros_declarados,DH_AFETADOS_SECA_ESTIAGEM,taxa_media_por_tipo,RS-F-4314407-14110-20230118,2023-01-18,327778,64580.000600713596
+seca,zeros_declarados,DH_AFETADOS_SECA_ESTIAGEM,rf_contexto,RS-F-4314407-14110-20230118,2023-01-18,327778,90722.77049386714
+seca,zeros_declarados,DH_AFETADOS_SECA_ESTIAGEM,rf_contexto_ambiente,RS-F-4314407-14110-20230118,2023-01-18,327778,60415.93454429943
+seca,excluir_todos_humanos_zero,DH_AFETADOS_SECA_ESTIAGEM,taxa_media_por_tipo,RS-F-4314407-14110-20230118,2023-01-18,327778,65558.48545830016
+seca,excluir_todos_humanos_zero,DH_AFETADOS_SECA_ESTIAGEM,rf_contexto,RS-F-4314407-14110-20230118,2023-01-18,327778,89616.68633664041
+seca,excluir_todos_humanos_zero,DH_AFETADOS_SECA_ESTIAGEM,rf_contexto_ambiente,RS-F-4314407-14110-20230118,2023-01-18,327778,62514.373889348935

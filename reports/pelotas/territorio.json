@@ -1,0 +1,22 @@
+{
+  "sectors": 11,
+  "risk_counts": {
+    "Alto": 6,
+    "Muito alto": 5
+  },
+  "reported_person_estimates_sum": 46748,
+  "reported_dwellings_sum": 11687,
+  "every_person_estimate_is_four_times_dwellings": true,
+  "risk_union_area_km2": 9.592061652512703,
+  "risk_area_inside_municipality_km2": 9.582077772674857,
+  "overlap_area_km2": 0,
+  "invalid_geometries": 0,
+  "sector_dates": [
+    "2025-03-17",
+    "2025-03-18",
+    "2025-03-19",
+    "2025-03-20",
+    "2025-04-26"
+  ],
+  "caveat": "População estimada em setores de risco, sem deduplicação de moradores. Não é população observada afetada em 2024. Não entra no treinamento histórico."
+}

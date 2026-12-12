@@ -1,0 +1,20 @@
+{
+  "file": "data/raw/pelotas/ambiental/era5_pelotas_daily.json",
+  "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-31.77&longitude=-52.34&start_date=1990-01-01&end_date=2025-12-31&daily=precipitation_sum%2Cet0_fao_evapotranspiration%2Cwind_speed_10m_max%2Cwind_direction_10m_dominant&models=era5&timezone=America%2FSao_Paulo&wind_speed_unit=ms",
+  "retrieved_at": "2026-12-12T14:26:21.279112+00:00",
+  "sha256": "dbf83b1d129279dbbf06850cfbd0d4165c6a1ce6cff1467e9c6effa19c0b391d",
+  "bytes": 417167,
+  "grid": {
+    "latitude": -31.75,
+    "longitude": -52.25,
+    "elevation": 14.0,
+    "timezone": "America/Sao_Paulo",
+    "daily_units": {
+      "time": "iso8601",
+      "precipitation_sum": "mm",
+      "et0_fao_evapotranspiration": "mm",
+      "wind_speed_10m_max": "m/s",
+      "wind_direction_10m_dominant": "°"
+    }
+  }
+}

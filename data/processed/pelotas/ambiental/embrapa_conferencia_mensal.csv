@@ -1,0 +1,5 @@
+month,source_pdf,source_page,indicator,value_mm,normal_mm,extraction_method,limitations
+2024-05,embrapa_maio2024.pdf,4,PR,317.1,100.7,transcricao_visual_conferida,horarios_de_observacao_diferem_do_dia_civil_ERA5
+2024-05,embrapa_maio2024.pdf,4,PrAc,327.2,101.7,transcricao_visual_conferida,acumulado_atribuido_ao_dia_da_ultima_leitura_9h
+2023-01,embrapa_janeiro2023.pdf,4,PR,84.8,119.1,texto_pdf_conferido,quadro_resumo_difere_do_total_diario_PR_84.4
+2023-01,embrapa_janeiro2023.pdf,4,PrAc,71.0,115.9,texto_pdf_conferido,acumulado_atribuido_ao_dia_da_ultima_leitura_9h

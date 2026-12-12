@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.part
+data/nexo_municipal.db
+*.db-wal
+*.db-shm
+data/raw/pelotas/atlas.csv
+data/raw/pelotas/atlas_manual.pdf
+data/raw/pelotas/ambiental/*.pdf
+data/raw/pelotas/ambiental/hidrosens_diario/*.json
+!data/raw/pelotas/ambiental/hidrosens_diario/*.manifest.json

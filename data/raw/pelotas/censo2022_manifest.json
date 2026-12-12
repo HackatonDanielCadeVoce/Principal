@@ -1,0 +1,7 @@
+{
+  "url": "https://apisidra.ibge.gov.br/values/t/4714/n6/in%20n3%2043/v/all/p/2022?formato=json",
+  "file": "data/raw/pelotas/censo2022_rs.json",
+  "bytes": 288763,
+  "sha256": "c41054bb20b1f6d8f49a84a59cd2b01dee79883375b76a057affd6e4efdd36ed",
+  "retrieved_at": "2026-12-12T14:11:24.552899+00:00"
+}

@@ -1,0 +1,85 @@
+{
+  "task": "Estimativa condicional de impactos declarados por município/evento; retrospectiva e experimental",
+  "targets": [
+    "DH_DESABRIGADOS",
+    "DH_OUTROS AFETADOS"
+  ],
+  "excluded": {
+    "missing_features_or_targets": 1,
+    "protocols": [
+      "RS-F-4314548-13214-20240501"
+    ]
+  },
+  "splits": [
+    {
+      "sensitivity": "zeros_declarados",
+      "train": 246,
+      "test": 1412,
+      "train_municipalities": 156,
+      "test_pelotas": 4,
+      "train_immediate_pelotas": 18,
+      "train_intermediate_pelotas": 31,
+      "train_first": "2018-01-01",
+      "train_last": "2022-08-05",
+      "test_first": "2023-01-13",
+      "test_last": "2025-12-31"
+    },
+    {
+      "sensitivity": "excluir_todos_humanos_zero",
+      "train": 179,
+      "test": 1297,
+      "train_municipalities": 127,
+      "test_pelotas": 4,
+      "train_immediate_pelotas": 14,
+      "train_intermediate_pelotas": 26,
+      "train_first": "2018-01-21",
+      "train_last": "2022-07-16",
+      "test_first": "2023-03-05",
+      "test_last": "2025-12-31"
+    }
+  ],
+  "features": {
+    "rf_tipo_mes": [
+      "cobrade",
+      "month"
+    ],
+    "rf_regiao": [
+      "cobrade",
+      "month",
+      "intermediate_region"
+    ],
+    "rf_regiao_territorio": [
+      "cobrade",
+      "month",
+      "intermediate_region",
+      "population_2010",
+      "area_km2_2010",
+      "density_2010"
+    ],
+    "rf_taxa_regiao_territorio": [
+      "cobrade",
+      "month",
+      "intermediate_region",
+      "population_2010",
+      "area_km2_2010",
+      "density_2010"
+    ]
+  },
+  "seed": 42,
+  "model": {
+    "n_estimators": 200,
+    "max_depth": 8,
+    "min_samples_leaf": 10
+  },
+  "training": "2018-01-01 a 2022-11-30, registro anterior a 2022-12-01, sem Pelotas",
+  "test": "2023-2025; episódios desses anos não entram no treino",
+  "zero_policy": "Zero declarado preservado; sensibilidade exclui linhas com todos os danos humanos zerados. Nenhuma ausência imputada como zero.",
+  "caveats": [
+    "COBRADE e mês são condições informadas; não há previsão de ocorrência nem antecedência medida.",
+    "Censo 2010 é fixo e anterior ao treino; Censo 2022 e SGB 2025 ficam fora das features.",
+    "Snapshot do Atlas de 2026 pode conter revisões posteriores; Data_Registro não prova disponibilidade histórica do valor final.",
+    "Municípios do teste regional podem aparecer em eventos anteriores no treino; somente Pelotas tem exclusão espacial total.",
+    "Protocolos são unidades de registro, não episódios meteorológicos independentes; n não mede tamanho amostral efetivo.",
+    "Sem ajuste de hiperparâmetros no teste, sem probabilidades calibradas ou aprovação operacional."
+  ]
+}

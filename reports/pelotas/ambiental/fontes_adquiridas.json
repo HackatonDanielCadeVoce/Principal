@@ -1,0 +1,743 @@
+[
+  {
+    "file": "data/raw/pelotas/ambiental/cemaden_manual_tecnico.pdf",
+    "url": "https://alertasecas.cemaden.gov.br/api/manualTecnico",
+    "retrieved_at": "2026-12-12T14:31:30.959680+00:00",
+    "sha256": "9ad5fc769c01df7b93564918d7a482028e4a3d571e3d859bdda5cb4f2f07f78e",
+    "bytes": 12452545
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/embrapa_janeiro2023.pdf",
+    "url": "https://agromet.cpact.embrapa.br/estacao/boletins/Janeiro2023.pdf",
+    "retrieved_at": "2026-12-12T14:26:17.005078+00:00",
+    "sha256": "956f3f1d6cb6380c037d702e8568d8a20dc6deb64e4364e6a7c20168997c7f8e",
+    "bytes": 442624
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/embrapa_maio2024.pdf",
+    "url": "https://agromet.cpact.embrapa.br/estacao/boletins/Maio2024.pdf",
+    "retrieved_at": "2026-12-12T14:26:16.765174+00:00",
+    "sha256": "8d5653536086a453a031a441979f768977e0791efcd5fcce09b68d2d82fce994",
+    "bytes": 1320335
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/era5_pelotas_daily.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-31.77&longitude=-52.34&start_date=1990-01-01&end_date=2025-12-31&daily=precipitation_sum%2Cet0_fao_evapotranspiration%2Cwind_speed_10m_max%2Cwind_direction_10m_dominant&models=era5&timezone=America%2FSao_Paulo&wind_speed_unit=ms",
+    "retrieved_at": "2026-12-12T14:26:21.279112+00:00",
+    "sha256": "dbf83b1d129279dbbf06850cfbd0d4165c6a1ce6cff1467e9c6effa19c0b391d",
+    "bytes": 417167,
+    "grid": {
+      "latitude": -31.75,
+      "longitude": -52.25,
+      "elevation": 14.0,
+      "timezone": "America/Sao_Paulo",
+      "daily_units": {
+        "time": "iso8601",
+        "precipitation_sum": "mm",
+        "et0_fao_evapotranspiration": "mm",
+        "wind_speed_10m_max": "m/s",
+        "wind_direction_10m_dominant": "°"
+      }
+    }
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/era5_porto_alegre_daily.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-30.03&longitude=-51.23&start_date=1990-01-01&end_date=2025-12-31&daily=precipitation_sum&models=era5&timezone=America%2FSao_Paulo",
+    "retrieved_at": "2026-12-12T14:26:17.947902+00:00",
+    "sha256": "3a30cf9d1727e661ba5cc0186813517f89263ac73ae1b8c721f17e8f2dd4a055",
+    "bytes": 238855,
+    "grid": {
+      "latitude": -30.0,
+      "longitude": -51.25,
+      "elevation": 30.0,
+      "timezone": "America/Sao_Paulo",
+      "daily_units": {
+        "time": "iso8601",
+        "precipitation_sum": "mm"
+      }
+    }
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/era5_regiao/4300034.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-31.68907&longitude=-54.13862&start_date=2012-01-01&end_date=2025-12-31&daily=precipitation_sum%2Cet0_fao_evapotranspiration%2Cwind_speed_10m_max%2Cwind_direction_10m_dominant&models=era5&timezone=America%2FSao_Paulo&wind_speed_unit=ms",
+    "retrieved_at": "2026-12-12T14:30:38.358470+00:00",
+    "sha256": "fe33af6ffd1140b875f0491ddf51158ab85c601d03de0f3fae668a2b2e819f11",
+    "bytes": 162735
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/era5_regiao/4301073.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-31.44382&longitude=-52.38842&start_date=2012-01-01&end_date=2025-12-31&daily=precipitation_sum%2Cet0_fao_evapotranspiration%2Cwind_speed_10m_max%2Cwind_direction_10m_dominant&models=era5&timezone=America%2FSao_Paulo&wind_speed_unit=ms",
+    "retrieved_at": "2026-12-12T14:30:38.197794+00:00",
+    "sha256": "530044e150ec0c3f5c4d709f1947df188b7c50adfcc7663d3191859e320a432c",
+    "bytes": 162742
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/era5_regiao/4301305.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-32.18828&longitude=-52.91889&start_date=2012-01-01&end_date=2025-12-31&daily=precipitation_sum%2Cet0_fao_evapotranspiration%2Cwind_speed_10m_max%2Cwind_direction_10m_dominant&models=era5&timezone=America%2FSao_Paulo&wind_speed_unit=ms",
+    "retrieved_at": "2026-12-12T14:30:39.802363+00:00",
+    "sha256": "16dfe2e78a2472424c224f523a716049bbd212e679965883f35a61ad22b3b995",
+    "bytes": 162556
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/era5_regiao/4301602.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-31.23468&longitude=-54.01493&start_date=2012-01-01&end_date=2025-12-31&daily=precipitation_sum%2Cet0_fao_evapotranspiration%2Cwind_speed_10m_max%2Cwind_direction_10m_dominant&models=era5&timezone=America%2FSao_Paulo&wind_speed_unit=ms",
+    "retrieved_at": "2026-12-12T14:30:40.784488+00:00",
+    "sha256": "b853d3a30290e7598014951b7e377ac1f15bfeb62084c8c566d325fb0a47d39b",
+    "bytes": 162330
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/era5_regiao/4304358.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-31.55183&longitude=-53.74578&start_date=2012-01-01&end_date=2025-12-31&daily=precipitation_sum%2Cet0_fao_evapotranspiration%2Cwind_speed_10m_max%2Cwind_direction_10m_dominant&models=era5&timezone=America%2FSao_Paulo&wind_speed_unit=ms",
+    "retrieved_at": "2026-12-12T14:30:41.667094+00:00",
+    "sha256": "a1aecf986e136871357f6f09acf0396ba4e59395a438e4f04d03c3c9d08bb6e4",
+    "bytes": 162250
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/era5_regiao/4304507.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-31.21672&longitude=-52.66875&start_date=2012-01-01&end_date=2025-12-31&daily=precipitation_sum%2Cet0_fao_evapotranspiration%2Cwind_speed_10m_max%2Cwind_direction_10m_dominant&models=era5&timezone=America%2FSao_Paulo&wind_speed_unit=ms",
+    "retrieved_at": "2026-12-12T14:31:27.682015+00:00",
+    "sha256": "ea14dae26a09a385d18030ea53b37db662ea3e07d88daf967cf14cf27dd99947",
+    "bytes": 162764
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/era5_regiao/4304663.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-31.83339&longitude=-52.53909&start_date=2012-01-01&end_date=2025-12-31&daily=precipitation_sum%2Cet0_fao_evapotranspiration%2Cwind_speed_10m_max%2Cwind_direction_10m_dominant&models=era5&timezone=America%2FSao_Paulo&wind_speed_unit=ms",
+    "retrieved_at": "2026-12-12T14:31:41.638935+00:00",
+    "sha256": "c7b73379b50acfbb3da20b05265d0aee95e36e19419c9e487479c2d3c212e2d0",
+    "bytes": 162486
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/era5_regiao/4305124.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-31.72991&longitude=-52.79457&start_date=2012-01-01&end_date=2025-12-31&daily=precipitation_sum%2Cet0_fao_evapotranspiration%2Cwind_speed_10m_max%2Cwind_direction_10m_dominant&models=era5&timezone=America%2FSao_Paulo&wind_speed_unit=ms",
+    "retrieved_at": "2026-12-12T14:31:55.395923+00:00",
+    "sha256": "7ecd72bca76fd9cbd1538a611c0337a0a15d39acf3b669dd2a5cb87c6d64f72d",
+    "bytes": 162574
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/era5_regiao/4305439.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-33.65302&longitude=-53.41249&start_date=2012-01-01&end_date=2025-12-31&daily=precipitation_sum%2Cet0_fao_evapotranspiration%2Cwind_speed_10m_max%2Cwind_direction_10m_dominant&models=era5&timezone=America%2FSao_Paulo&wind_speed_unit=ms",
+    "retrieved_at": "2026-12-12T14:32:09.499488+00:00",
+    "sha256": "ca1f76fe4626b3da858ceefbfbf2104f2d67c2fd11c5a9e0a41728104a4b3da4",
+    "bytes": 162782
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/era5_regiao/4306601.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-31.05736&longitude=-54.66715&start_date=2012-01-01&end_date=2025-12-31&daily=precipitation_sum%2Cet0_fao_evapotranspiration%2Cwind_speed_10m_max%2Cwind_direction_10m_dominant&models=era5&timezone=America%2FSao_Paulo&wind_speed_unit=ms",
+    "retrieved_at": "2026-12-12T14:32:23.115486+00:00",
+    "sha256": "ccc8152e46c39822722d950ffc402e212c5fdb71fbdc3a4879afc55b7e5f539e",
+    "bytes": 162488
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/era5_regiao/4307104.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-32.02085&longitude=-53.40061&start_date=2012-01-01&end_date=2025-12-31&daily=precipitation_sum%2Cet0_fao_evapotranspiration%2Cwind_speed_10m_max%2Cwind_direction_10m_dominant&models=era5&timezone=America%2FSao_Paulo&wind_speed_unit=ms",
+    "retrieved_at": "2026-12-12T14:32:37.124066+00:00",
+    "sha256": "2969a67077205792471660a33a9d00aeaf56b6528c3739880ca15a58dc779726",
+    "bytes": 162626
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/era5_regiao/4309654.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-31.44806&longitude=-53.88936&start_date=2012-01-01&end_date=2025-12-31&daily=precipitation_sum%2Cet0_fao_evapotranspiration%2Cwind_speed_10m_max%2Cwind_direction_10m_dominant&models=era5&timezone=America%2FSao_Paulo&wind_speed_unit=ms",
+    "retrieved_at": "2026-12-12T14:32:51.092480+00:00",
+    "sha256": "99aaaae539df101e978e28d1210e78893588bd44762fd817266e75174d5b5fcf",
+    "bytes": 162349
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/era5_regiao/4311007.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-32.40987&longitude=-53.3367&start_date=2012-01-01&end_date=2025-12-31&daily=precipitation_sum%2Cet0_fao_evapotranspiration%2Cwind_speed_10m_max%2Cwind_direction_10m_dominant&models=era5&timezone=America%2FSao_Paulo&wind_speed_unit=ms",
+    "retrieved_at": "2026-12-12T14:33:04.618633+00:00",
+    "sha256": "95ab20ab79f23970db58cf56c045e3e5bce7da9168d04991028096e629bcb5ab",
+    "bytes": 162539
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/era5_regiao/4312450.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-31.63692&longitude=-52.63725&start_date=2012-01-01&end_date=2025-12-31&daily=precipitation_sum%2Cet0_fao_evapotranspiration%2Cwind_speed_10m_max%2Cwind_direction_10m_dominant&models=era5&timezone=America%2FSao_Paulo&wind_speed_unit=ms",
+    "retrieved_at": "2026-12-12T14:33:18.559279+00:00",
+    "sha256": "8c803027fd0bbcf4eede70ae604940929a2bbc6674537cf8c79cc77b84fe5321",
+    "bytes": 162575
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/era5_regiao/4314175.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-31.8379&longitude=-53.69015&start_date=2012-01-01&end_date=2025-12-31&daily=precipitation_sum%2Cet0_fao_evapotranspiration%2Cwind_speed_10m_max%2Cwind_direction_10m_dominant&models=era5&timezone=America%2FSao_Paulo&wind_speed_unit=ms",
+    "retrieved_at": "2026-12-12T14:33:34.537524+00:00",
+    "sha256": "6d26dfff6ffc27bcf3cf4c141033e9d2ee777b2c0c99f754d30ad2515e10539a",
+    "bytes": 162340
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/era5_regiao/4314209.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-31.95914&longitude=-52.87498&start_date=2012-01-01&end_date=2025-12-31&daily=precipitation_sum%2Cet0_fao_evapotranspiration%2Cwind_speed_10m_max%2Cwind_direction_10m_dominant&models=era5&timezone=America%2FSao_Paulo&wind_speed_unit=ms",
+    "retrieved_at": "2026-12-12T14:33:48.459785+00:00",
+    "sha256": "d36cf635362834d98d7218c84a47286ec4a79fa5f3b3b12fe42370e33a7cc6d5",
+    "bytes": 162498
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/era5_regiao/4314506.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-31.40081&longitude=-53.41361&start_date=2012-01-01&end_date=2025-12-31&daily=precipitation_sum%2Cet0_fao_evapotranspiration%2Cwind_speed_10m_max%2Cwind_direction_10m_dominant&models=era5&timezone=America%2FSao_Paulo&wind_speed_unit=ms",
+    "retrieved_at": "2026-12-12T14:34:02.186671+00:00",
+    "sha256": "731fcfc2753ef4f8b96197512a1c03b049d8e413e4e856f7af65181c0529a3be",
+    "bytes": 162405
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/era5_regiao/4314605.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-31.44023&longitude=-53.10265&start_date=2012-01-01&end_date=2025-12-31&daily=precipitation_sum%2Cet0_fao_evapotranspiration%2Cwind_speed_10m_max%2Cwind_direction_10m_dominant&models=era5&timezone=America%2FSao_Paulo&wind_speed_unit=ms",
+    "retrieved_at": "2026-12-12T14:34:15.708576+00:00",
+    "sha256": "f13710989bcbf81732baf5eee21ae2cd69c971e3658f11428f56fc0f3d145d5c",
+    "bytes": 162747
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/era5_regiao/4315602.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-32.21697&longitude=-52.40279&start_date=2012-01-01&end_date=2025-12-31&daily=precipitation_sum%2Cet0_fao_evapotranspiration%2Cwind_speed_10m_max%2Cwind_direction_10m_dominant&models=era5&timezone=America%2FSao_Paulo&wind_speed_unit=ms",
+    "retrieved_at": "2026-12-12T14:34:29.199735+00:00",
+    "sha256": "1117d2a3ab15dea4896a26b2bdfc08b22fc86a9beb7838214cf2f7904ef2f29b",
+    "bytes": 162369
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/era5_regiao/4317301.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-33.16321&longitude=-53.0057&start_date=2012-01-01&end_date=2025-12-31&daily=precipitation_sum%2Cet0_fao_evapotranspiration%2Cwind_speed_10m_max%2Cwind_direction_10m_dominant&models=era5&timezone=America%2FSao_Paulo&wind_speed_unit=ms",
+    "retrieved_at": "2026-12-12T14:34:46.490600+00:00",
+    "sha256": "f6ed8f6cb94a1e67c736597e76e8b97d36e1baad6a0bf015b3b87cfd65704b76",
+    "bytes": 162625
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/era5_regiao/4318507.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-31.76395&longitude=-51.66465&start_date=2012-01-01&end_date=2025-12-31&daily=precipitation_sum%2Cet0_fao_evapotranspiration%2Cwind_speed_10m_max%2Cwind_direction_10m_dominant&models=era5&timezone=America%2FSao_Paulo&wind_speed_unit=ms",
+    "retrieved_at": "2026-12-12T14:35:00.301382+00:00",
+    "sha256": "ef85fe8eebd8c25322180cb2f15f3ae9fa84c1f7031f814d0c75708bb72115ab",
+    "bytes": 163796
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/era5_regiao/4318804.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-31.23345&longitude=-52.12163&start_date=2012-01-01&end_date=2025-12-31&daily=precipitation_sum%2Cet0_fao_evapotranspiration%2Cwind_speed_10m_max%2Cwind_direction_10m_dominant&models=era5&timezone=America%2FSao_Paulo&wind_speed_unit=ms",
+    "retrieved_at": "2026-12-12T14:35:14.364612+00:00",
+    "sha256": "688f95791877e87ee71bb67931452fdab09e23035a4dd82f35e6cb47c1bdcbdf",
+    "bytes": 162612
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/era5_regiao/4322327.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-31.4728&longitude=-52.15904&start_date=2012-01-01&end_date=2025-12-31&daily=precipitation_sum%2Cet0_fao_evapotranspiration%2Cwind_speed_10m_max%2Cwind_direction_10m_dominant&models=era5&timezone=America%2FSao_Paulo&wind_speed_unit=ms",
+    "retrieved_at": "2026-12-12T14:35:28.267599+00:00",
+    "sha256": "86bc44c62a538a9c7df0238dc3ccbcc1644bc9a3bd5a4fb8075416f095999abb",
+    "bytes": 162585
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_2541390_202405.json",
+    "url": "https://api.thingspeak.com/channels/2541390/feeds.json?start=2024-05-01+00%3A00%3A00&end=2024-06-01+00%3A00%3A00&average=60&results=8000&timezone=UTC",
+    "retrieved_at": "2026-12-12T14:26:42.842388+00:00",
+    "sha256": "f164da33300be71eba298dddea65a530b4e9496f7cc540809ddbf24a80a21482",
+    "bytes": 3906,
+    "used_in_analysis": false,
+    "exclusion_reason": "Consulta mensal agregada truncada pelo limite de 8000 leituras; substituída por snapshots diários brutos."
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_2544062_202405.json",
+    "url": "https://api.thingspeak.com/channels/2544062/feeds.json?start=2024-05-01+00%3A00%3A00&end=2024-06-01+00%3A00%3A00&average=60&results=8000&timezone=UTC",
+    "retrieved_at": "2026-12-12T14:26:42.889166+00:00",
+    "sha256": "88edb620beb1a4e752c94b221084e33c117f802eb68f60c2c752fda916f01091",
+    "bytes": 14441,
+    "used_in_analysis": false,
+    "exclusion_reason": "Consulta mensal agregada truncada pelo limite de 8000 leituras; substituída por snapshots diários brutos."
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2541390_20240508.json",
+    "url": "https://api.thingspeak.com/channels/2541390/feeds.json?start=2024-05-08+00%3A00%3A00&end=2024-05-09+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:35:41.304958+00:00",
+    "sha256": "80fb9c69175a59e7419c6a6a3a86834ba0ed3b0546cc7a0b5a368f66ec6f96e8",
+    "bytes": 5251
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2541390_20240509.json",
+    "url": "https://api.thingspeak.com/channels/2541390/feeds.json?start=2024-05-09+00%3A00%3A00&end=2024-05-10+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:35:46.266202+00:00",
+    "sha256": "83c5397095ebb947cd67653fbcd8482ae7a1661b12aefdd3f61c632b25532eed",
+    "bytes": 455426
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2541390_20240510.json",
+    "url": "https://api.thingspeak.com/channels/2541390/feeds.json?start=2024-05-10+00%3A00%3A00&end=2024-05-11+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:35:47.525033+00:00",
+    "sha256": "9609a99e405fe78744874f1ac3bea27939b7e47dc53b76dd8d1c65c3d74764ed",
+    "bytes": 476125
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2541390_20240511.json",
+    "url": "https://api.thingspeak.com/channels/2541390/feeds.json?start=2024-05-11+00%3A00%3A00&end=2024-05-12+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:35:47.253358+00:00",
+    "sha256": "ed277f6902a30e164b5be5bae38dc4316b24131f734a5d731923a20449e69d9d",
+    "bytes": 129917
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2541390_20240512.json",
+    "url": "https://api.thingspeak.com/channels/2541390/feeds.json?start=2024-05-12+00%3A00%3A00&end=2024-05-13+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:35:48.620741+00:00",
+    "sha256": "d14c50a375376aa28288218f80561541e9acc075eee26698d5544050d382ba23",
+    "bytes": 386396
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2541390_20240513.json",
+    "url": "https://api.thingspeak.com/channels/2541390/feeds.json?start=2024-05-13+00%3A00%3A00&end=2024-05-14+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:35:48.983934+00:00",
+    "sha256": "53bb76e59db09ddd058e2d3a0ed727eab938712391350ece64f806e9204d759d",
+    "bytes": 484445
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2541390_20240514.json",
+    "url": "https://api.thingspeak.com/channels/2541390/feeds.json?start=2024-05-14+00%3A00%3A00&end=2024-05-15+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:35:50.107733+00:00",
+    "sha256": "4c5e1e75ad2e363ec00e289d6d31d174b350cac14e835b74c7bb9fc8b4aeb2b0",
+    "bytes": 485626
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2541390_20240515.json",
+    "url": "https://api.thingspeak.com/channels/2541390/feeds.json?start=2024-05-15+00%3A00%3A00&end=2024-05-16+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:35:50.475004+00:00",
+    "sha256": "df57fc85450ab9879400f49ecbd581ea3f69ea8e73bc7f7848f8b24ebeb0d148",
+    "bytes": 479089
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2541390_20240516.json",
+    "url": "https://api.thingspeak.com/channels/2541390/feeds.json?start=2024-05-16+00%3A00%3A00&end=2024-05-17+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:35:51.597612+00:00",
+    "sha256": "246cb6ceb40ec41faef5e700fff1fa6902539a660739a9e9501bb8813f89738a",
+    "bytes": 481139
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2541390_20240517.json",
+    "url": "https://api.thingspeak.com/channels/2541390/feeds.json?start=2024-05-17+00%3A00%3A00&end=2024-05-18+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:35:51.925005+00:00",
+    "sha256": "041888351e10e5b9a15d5c7ab2853c11cbae27608de05c57f353b28d5e611f32",
+    "bytes": 480869
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2541390_20240518.json",
+    "url": "https://api.thingspeak.com/channels/2541390/feeds.json?start=2024-05-18+00%3A00%3A00&end=2024-05-19+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:35:53.060088+00:00",
+    "sha256": "bb33fbf45d10b5899efa5a9adb24d862ba9d10ebfe97c2f8cefeaf05e7ea6c99",
+    "bytes": 482139
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2541390_20240519.json",
+    "url": "https://api.thingspeak.com/channels/2541390/feeds.json?start=2024-05-19+00%3A00%3A00&end=2024-05-20+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:35:53.332811+00:00",
+    "sha256": "007a565cf31c3fc52ace4cb7da3e28c0873b97e7c1658faeb91e43694a27c28a",
+    "bytes": 480695
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2541390_20240520.json",
+    "url": "https://api.thingspeak.com/channels/2541390/feeds.json?start=2024-05-20+00%3A00%3A00&end=2024-05-21+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:35:54.504612+00:00",
+    "sha256": "dd1f0421bcdb4a9bab1f251165934054ea411e0ed24208d84ae4f56da2a9693b",
+    "bytes": 479557
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2541390_20240521.json",
+    "url": "https://api.thingspeak.com/channels/2541390/feeds.json?start=2024-05-21+00%3A00%3A00&end=2024-05-22+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:35:54.746370+00:00",
+    "sha256": "cdb04e9867f6d711f6255895aa7b2a874c73cb65e37a00dd935acea5c8734573",
+    "bytes": 474749
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2541390_20240522.json",
+    "url": "https://api.thingspeak.com/channels/2541390/feeds.json?start=2024-05-22+00%3A00%3A00&end=2024-05-23+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:35:55.985424+00:00",
+    "sha256": "e021d1051ed97501ecef855b4f26447cfbd11c48945aa8167ab288d330020de8",
+    "bytes": 479619
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2541390_20240523.json",
+    "url": "https://api.thingspeak.com/channels/2541390/feeds.json?start=2024-05-23+00%3A00%3A00&end=2024-05-24+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:35:56.174954+00:00",
+    "sha256": "673762078e7b449d5cf0290dff65d87beae117a4588233049506b5752c505cb2",
+    "bytes": 453748
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2541390_20240524.json",
+    "url": "https://api.thingspeak.com/channels/2541390/feeds.json?start=2024-05-24+00%3A00%3A00&end=2024-05-25+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:35:57.408497+00:00",
+    "sha256": "4bd59021ddcbec7e8fc88a1ef7494b2056876bd1dbeaa8c6e85bc1b45218e161",
+    "bytes": 476163
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2541390_20240525.json",
+    "url": "https://api.thingspeak.com/channels/2541390/feeds.json?start=2024-05-25+00%3A00%3A00&end=2024-05-26+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:35:57.612624+00:00",
+    "sha256": "d0a5ae15ab6669dab696f8dd942a2fae0538590a0af766a127f5623d3f7ef225",
+    "bytes": 484569
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2541390_20240526.json",
+    "url": "https://api.thingspeak.com/channels/2541390/feeds.json?start=2024-05-26+00%3A00%3A00&end=2024-05-27+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:35:58.831035+00:00",
+    "sha256": "0fe65280879265540fece7754ec9165ba0942e672c4ca9ee9c8e40a75928c007",
+    "bytes": 482761
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2541390_20240527.json",
+    "url": "https://api.thingspeak.com/channels/2541390/feeds.json?start=2024-05-27+00%3A00%3A00&end=2024-05-28+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:35:59.021668+00:00",
+    "sha256": "b11ef5236ccab5660fd0036a64b1e7a9c96dda20d8c3f189b7cff7a48c7e9ffc",
+    "bytes": 477449
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2541390_20240528.json",
+    "url": "https://api.thingspeak.com/channels/2541390/feeds.json?start=2024-05-28+00%3A00%3A00&end=2024-05-29+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:36:00.272916+00:00",
+    "sha256": "ed019864067db13113e9c36c9ce231455a544d4ca9585773e5aac55a49f6c4f7",
+    "bytes": 478627
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2541390_20240529.json",
+    "url": "https://api.thingspeak.com/channels/2541390/feeds.json?start=2024-05-29+00%3A00%3A00&end=2024-05-30+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:36:00.497047+00:00",
+    "sha256": "0bb0b55affb2b536cd5d2944aa22fac02e7d30027f534fa58d7d9a8da80e7cf1",
+    "bytes": 484208
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2541390_20240530.json",
+    "url": "https://api.thingspeak.com/channels/2541390/feeds.json?start=2024-05-30+00%3A00%3A00&end=2024-05-31+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:36:01.685510+00:00",
+    "sha256": "d07ab42a483e29eb75d0a91c2b374c3ec2d071a83ef66ee8b5a8643be08ea42e",
+    "bytes": 483022
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2541390_20240531.json",
+    "url": "https://api.thingspeak.com/channels/2541390/feeds.json?start=2024-05-31+00%3A00%3A00&end=2024-06-01+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:36:01.925407+00:00",
+    "sha256": "87d123d8d31f36850fc2bde7d5736c0e1a5f0be30316a0ac6fd70a4fcd8ac85f",
+    "bytes": 487936
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2544062_20240508.json",
+    "url": "https://api.thingspeak.com/channels/2544062/feeds.json?start=2024-05-08+00%3A00%3A00&end=2024-05-09+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:36:02.667910+00:00",
+    "sha256": "a9af701d117e4d00449e7f19ea82740b8bba6b8876b1e52c7ef31d3ac492d11d",
+    "bytes": 546
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2544062_20240509.json",
+    "url": "https://api.thingspeak.com/channels/2544062/feeds.json?start=2024-05-09+00%3A00%3A00&end=2024-05-10+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:36:02.664636+00:00",
+    "sha256": "a9af701d117e4d00449e7f19ea82740b8bba6b8876b1e52c7ef31d3ac492d11d",
+    "bytes": 546
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2544062_20240510.json",
+    "url": "https://api.thingspeak.com/channels/2544062/feeds.json?start=2024-05-10+00%3A00%3A00&end=2024-05-11+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:36:03.125362+00:00",
+    "sha256": "a9af701d117e4d00449e7f19ea82740b8bba6b8876b1e52c7ef31d3ac492d11d",
+    "bytes": 546
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2544062_20240511.json",
+    "url": "https://api.thingspeak.com/channels/2544062/feeds.json?start=2024-05-11+00%3A00%3A00&end=2024-05-12+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:36:03.133931+00:00",
+    "sha256": "a9af701d117e4d00449e7f19ea82740b8bba6b8876b1e52c7ef31d3ac492d11d",
+    "bytes": 546
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2544062_20240512.json",
+    "url": "https://api.thingspeak.com/channels/2544062/feeds.json?start=2024-05-12+00%3A00%3A00&end=2024-05-13+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:36:04.000457+00:00",
+    "sha256": "6083ce6a1b612a01a4ac65a914a2aa834ca92daa51eae2ae0aace0be3eb51ecb",
+    "bytes": 83440
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2544062_20240513.json",
+    "url": "https://api.thingspeak.com/channels/2544062/feeds.json?start=2024-05-13+00%3A00%3A00&end=2024-05-14+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:36:04.137787+00:00",
+    "sha256": "f29e5f39680dcfa2c6557203bf3761c636eb97b0e7145286ca6760d7f85616ab",
+    "bytes": 115832
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2544062_20240514.json",
+    "url": "https://api.thingspeak.com/channels/2544062/feeds.json?start=2024-05-14+00%3A00%3A00&end=2024-05-15+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:36:04.963836+00:00",
+    "sha256": "ca0c784242d8e7ea01670a89337f20c5ad32ead76c850a972a307a6b48e03077",
+    "bytes": 117658
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2544062_20240515.json",
+    "url": "https://api.thingspeak.com/channels/2544062/feeds.json?start=2024-05-15+00%3A00%3A00&end=2024-05-16+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:36:05.111089+00:00",
+    "sha256": "80f07b1f45fea3848e66730cc9238e91386d1bcd146c7e8e10fb42ba8baaa94f",
+    "bytes": 121770
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2544062_20240516.json",
+    "url": "https://api.thingspeak.com/channels/2544062/feeds.json?start=2024-05-16+00%3A00%3A00&end=2024-05-17+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:36:05.927012+00:00",
+    "sha256": "c7d503887f03975acfc69a390afb0ab9a2f3200141b826f1b3e65c41c841812c",
+    "bytes": 131780
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2544062_20240517.json",
+    "url": "https://api.thingspeak.com/channels/2544062/feeds.json?start=2024-05-17+00%3A00%3A00&end=2024-05-18+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:36:06.079689+00:00",
+    "sha256": "593691ea2f5f1d57f5c8e5dc1259bb7f61c2667534e39fca635d60fdc081be65",
+    "bytes": 129737
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2544062_20240518.json",
+    "url": "https://api.thingspeak.com/channels/2544062/feeds.json?start=2024-05-18+00%3A00%3A00&end=2024-05-19+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:36:06.967283+00:00",
+    "sha256": "6cb6763a5a80e42e159ab9b0de81c0a77be05b63d347066719146fc279c61a85",
+    "bytes": 119402
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2544062_20240519.json",
+    "url": "https://api.thingspeak.com/channels/2544062/feeds.json?start=2024-05-19+00%3A00%3A00&end=2024-05-20+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:36:06.967551+00:00",
+    "sha256": "10533fabe086f0c6514ca27cea7ff9aa9ec46a4d4547d8e8834fb82d53496d93",
+    "bytes": 89773
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2544062_20240520.json",
+    "url": "https://api.thingspeak.com/channels/2544062/feeds.json?start=2024-05-20+00%3A00%3A00&end=2024-05-21+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:36:07.989051+00:00",
+    "sha256": "d978411681a0517fed3a85a32c10c8ee7bf05c2d8dc2efe4f9e6b517c7655e89",
+    "bytes": 132478
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2544062_20240521.json",
+    "url": "https://api.thingspeak.com/channels/2544062/feeds.json?start=2024-05-21+00%3A00%3A00&end=2024-05-22+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:36:07.994088+00:00",
+    "sha256": "2eff83245df67e36bfb56e66ee183ef4de7d8097654c64725c4bda3dad50f39d",
+    "bytes": 133158
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2544062_20240522.json",
+    "url": "https://api.thingspeak.com/channels/2544062/feeds.json?start=2024-05-22+00%3A00%3A00&end=2024-05-23+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:36:08.996572+00:00",
+    "sha256": "38cfa190a4b322b68cf66a8ee49e8a722e75c3ec1744675a52c4641b7478730c",
+    "bytes": 131602
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2544062_20240523.json",
+    "url": "https://api.thingspeak.com/channels/2544062/feeds.json?start=2024-05-23+00%3A00%3A00&end=2024-05-24+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:36:08.769707+00:00",
+    "sha256": "c41438a86faf398747c8cd9ce77cc3b0e7d543464a1a6715ef3a60c6d15edf14",
+    "bytes": 67569
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2544062_20240524.json",
+    "url": "https://api.thingspeak.com/channels/2544062/feeds.json?start=2024-05-24+00%3A00%3A00&end=2024-05-25+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:36:09.812969+00:00",
+    "sha256": "196d8cc0de2911d6c6fb843a879d3f0af715991b0498265edda9237eb928a03b",
+    "bytes": 132020
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2544062_20240525.json",
+    "url": "https://api.thingspeak.com/channels/2544062/feeds.json?start=2024-05-25+00%3A00%3A00&end=2024-05-26+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:36:10.041041+00:00",
+    "sha256": "c639ecb9cd76bef242d67a1311d956c18ffa97a50f56fea579296dc71453ddc9",
+    "bytes": 131780
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2544062_20240526.json",
+    "url": "https://api.thingspeak.com/channels/2544062/feeds.json?start=2024-05-26+00%3A00%3A00&end=2024-05-27+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:36:10.966005+00:00",
+    "sha256": "c5bcf5990d6d802771f0ca1f8d52af346adf2de73d9630b5bae9c618548e595d",
+    "bytes": 133205
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2544062_20240527.json",
+    "url": "https://api.thingspeak.com/channels/2544062/feeds.json?start=2024-05-27+00%3A00%3A00&end=2024-05-28+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:36:11.125942+00:00",
+    "sha256": "d10d7a329609832c1c5100c3b8afaadeb62c711b335fe7e28669ca4636e71417",
+    "bytes": 100957
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2544062_20240528.json",
+    "url": "https://api.thingspeak.com/channels/2544062/feeds.json?start=2024-05-28+00%3A00%3A00&end=2024-05-29+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:36:11.912869+00:00",
+    "sha256": "90924d96498d79648ea8686fa6ec07c12e3a87626a4edc761b4dd049ccaeb08d",
+    "bytes": 131139
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2544062_20240529.json",
+    "url": "https://api.thingspeak.com/channels/2544062/feeds.json?start=2024-05-29+00%3A00%3A00&end=2024-05-30+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:36:12.107471+00:00",
+    "sha256": "6c8daa4ad563f76e642b2beebd7ab0ce25cae68ee527d3729397bf1a8547ef97",
+    "bytes": 132704
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2544062_20240530.json",
+    "url": "https://api.thingspeak.com/channels/2544062/feeds.json?start=2024-05-30+00%3A00%3A00&end=2024-05-31+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:36:12.833986+00:00",
+    "sha256": "7461740d0207bf71201f50ddffc5b4939556200f8dc823d5292badcab67a2514",
+    "bytes": 127729
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/hidrosens_diario/2544062_20240531.json",
+    "url": "https://api.thingspeak.com/channels/2544062/feeds.json?start=2024-05-31+00%3A00%3A00&end=2024-06-01+00%3A00%3A00&results=8000",
+    "retrieved_at": "2026-12-12T14:36:13.071395+00:00",
+    "sha256": "3cfaf094ed11d04891c3cf9c41c4692bd24db36a00b67779bc4449e77d55f34a",
+    "bytes": 115721
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/limites/4300034.json",
+    "url": "https://servicodados.ibge.gov.br/api/v3/malhas/municipios/4300034?formato=application%2Fvnd.geo%2Bjson&qualidade=minima",
+    "retrieved_at": "2026-12-12T14:30:34.337948+00:00",
+    "sha256": "c7bdbb2fc120cd6a853a1af78c17a8dbcf6a50cca6aaff5009eb11fb402cfd0a",
+    "bytes": 672
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/limites/4301073.json",
+    "url": "https://servicodados.ibge.gov.br/api/v3/malhas/municipios/4301073?formato=application%2Fvnd.geo%2Bjson&qualidade=minima",
+    "retrieved_at": "2026-12-12T14:30:34.350611+00:00",
+    "sha256": "1a6edfbbddd344666a1600f2ebff85bb4a6cde56515a00609e6576f144e1832a",
+    "bytes": 306
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/limites/4301305.json",
+    "url": "https://servicodados.ibge.gov.br/api/v3/malhas/municipios/4301305?formato=application%2Fvnd.geo%2Bjson&qualidade=minima",
+    "retrieved_at": "2026-12-12T14:30:34.380373+00:00",
+    "sha256": "d3a2a79f00129c58121c2b093865d1d398a2288b18a84300f544cb62c613cb04",
+    "bytes": 1198
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/limites/4301602.json",
+    "url": "https://servicodados.ibge.gov.br/api/v3/malhas/municipios/4301602?formato=application%2Fvnd.geo%2Bjson&qualidade=minima",
+    "retrieved_at": "2026-12-12T14:30:34.472451+00:00",
+    "sha256": "ea2cda2a371e10c93525dd392c49c65c95da80fb5ec454cf6350c7dda9a8eb7b",
+    "bytes": 1567
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/limites/4304358.json",
+    "url": "https://servicodados.ibge.gov.br/api/v3/malhas/municipios/4304358?formato=application%2Fvnd.geo%2Bjson&qualidade=minima",
+    "retrieved_at": "2026-12-12T14:30:34.622248+00:00",
+    "sha256": "2191843243155999f5ddc78b85605d0bce924154b0f9a5c14aab4868728a0aca",
+    "bytes": 744
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/limites/4304507.json",
+    "url": "https://servicodados.ibge.gov.br/api/v3/malhas/municipios/4304507?formato=application%2Fvnd.geo%2Bjson&qualidade=minima",
+    "retrieved_at": "2026-12-12T14:30:34.558847+00:00",
+    "sha256": "b78c4e07ca43a32d760a02515338a6e54c4ef24242becd741b477106fa5d7d1b",
+    "bytes": 1088
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/limites/4304663.json",
+    "url": "https://servicodados.ibge.gov.br/api/v3/malhas/municipios/4304663?formato=application%2Fvnd.geo%2Bjson&qualidade=minima",
+    "retrieved_at": "2026-12-12T14:30:34.667976+00:00",
+    "sha256": "f218d9255bea9b6f5d90838a0d7245d769c70f619c17d454ba05cb0a3348b720",
+    "bytes": 627
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/limites/4305124.json",
+    "url": "https://servicodados.ibge.gov.br/api/v3/malhas/municipios/4305124?formato=application%2Fvnd.geo%2Bjson&qualidade=minima",
+    "retrieved_at": "2026-12-12T14:30:34.723059+00:00",
+    "sha256": "fda87f4859347a8c7f09c4edc409c9cc80635b2430be46ded6e2d1b0451cf9ea",
+    "bytes": 565
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/limites/4305439.json",
+    "url": "https://servicodados.ibge.gov.br/api/v3/malhas/municipios/4305439?formato=application%2Fvnd.geo%2Bjson&qualidade=minima",
+    "retrieved_at": "2026-12-12T14:30:34.778791+00:00",
+    "sha256": "9a95d078e2dcf5ca81396edeed1d5549181f0c44cf49eb89d2d3dc2ecba63590",
+    "bytes": 327
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/limites/4306601.json",
+    "url": "https://servicodados.ibge.gov.br/api/v3/malhas/municipios/4306601?formato=application%2Fvnd.geo%2Bjson&qualidade=minima",
+    "retrieved_at": "2026-12-12T14:30:34.876801+00:00",
+    "sha256": "d363590b48f6bedbf0ddb7cbc317285e43b1821d7b357ce571737c73d3816790",
+    "bytes": 1531
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/limites/4307104.json",
+    "url": "https://servicodados.ibge.gov.br/api/v3/malhas/municipios/4307104?formato=application%2Fvnd.geo%2Bjson&qualidade=minima",
+    "retrieved_at": "2026-12-12T14:30:34.900611+00:00",
+    "sha256": "76ff7c329b2056f42c7cf5b550f3aae1eeb173da5f30a3e7fd10d901db4facbf",
+    "bytes": 920
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/limites/4309654.json",
+    "url": "https://servicodados.ibge.gov.br/api/v3/malhas/municipios/4309654?formato=application%2Fvnd.geo%2Bjson&qualidade=minima",
+    "retrieved_at": "2026-12-12T14:30:34.914084+00:00",
+    "sha256": "447ef621399bce364306928e13ba1b096da242974012615184f542bc9cfd2dc6",
+    "bytes": 721
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/limites/4311007.json",
+    "url": "https://servicodados.ibge.gov.br/api/v3/malhas/municipios/4311007?formato=application%2Fvnd.geo%2Bjson&qualidade=minima",
+    "retrieved_at": "2026-12-12T14:30:35.013451+00:00",
+    "sha256": "0e9588de9348a81330724d7760ecbff55d53fb61041d295690d0c2dd04e4824b",
+    "bytes": 962
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/limites/4312450.json",
+    "url": "https://servicodados.ibge.gov.br/api/v3/malhas/municipios/4312450?formato=application%2Fvnd.geo%2Bjson&qualidade=minima",
+    "retrieved_at": "2026-12-12T14:30:35.099858+00:00",
+    "sha256": "5c9878d551e4c0c515a7f5051d57c53ff672c390d7fed3b62f7062cfd56dbe32",
+    "bytes": 438
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/limites/4314175.json",
+    "url": "https://servicodados.ibge.gov.br/api/v3/malhas/municipios/4314175?formato=application%2Fvnd.geo%2Bjson&qualidade=minima",
+    "retrieved_at": "2026-12-12T14:30:35.071863+00:00",
+    "sha256": "ca3fb671b20d6a409bfb9596d65caa2b96737b960354eb056a2ad3281ffdb9cf",
+    "bytes": 850
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/limites/4314209.json",
+    "url": "https://servicodados.ibge.gov.br/api/v3/malhas/municipios/4314209?formato=application%2Fvnd.geo%2Bjson&qualidade=minima",
+    "retrieved_at": "2026-12-12T14:30:35.174922+00:00",
+    "sha256": "b92a435787751a43d38191111d8375fde7019d9f74ec237f51401c3937fd0c2a",
+    "bytes": 544
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/limites/4314407.json",
+    "url": "https://servicodados.ibge.gov.br/api/v3/malhas/municipios/4314407?formato=application%2Fvnd.geo%2Bjson&qualidade=minima",
+    "retrieved_at": "2026-12-12T14:30:35.288493+00:00",
+    "sha256": "2a23caa0a9f2cb8fce986fead270bcd07d61c094cee96bd383bd6f1a44309fb8",
+    "bytes": 958
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/limites/4314506.json",
+    "url": "https://servicodados.ibge.gov.br/api/v3/malhas/municipios/4314506?formato=application%2Fvnd.geo%2Bjson&qualidade=minima",
+    "retrieved_at": "2026-12-12T14:30:35.323499+00:00",
+    "sha256": "d64f3673478f913b9ed43450f9379bfba79ac82e2ca846a382043b211705b2ad",
+    "bytes": 1243
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/limites/4314605.json",
+    "url": "https://servicodados.ibge.gov.br/api/v3/malhas/municipios/4314605?formato=application%2Fvnd.geo%2Bjson&qualidade=minima",
+    "retrieved_at": "2026-12-12T14:30:35.346384+00:00",
+    "sha256": "fa595153063b2b8426a66d9479e95869acff056445f15061b2c1ced36720cd0a",
+    "bytes": 1397
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/limites/4315602.json",
+    "url": "https://servicodados.ibge.gov.br/api/v3/malhas/municipios/4315602?formato=application%2Fvnd.geo%2Bjson&qualidade=minima",
+    "retrieved_at": "2026-12-12T14:30:35.397060+00:00",
+    "sha256": "628011bf54a21a1e32d0b89c99a501b10aeb0bedc89af0932ce881a900a4b856",
+    "bytes": 1129
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/limites/4317301.json",
+    "url": "https://servicodados.ibge.gov.br/api/v3/malhas/municipios/4317301?formato=application%2Fvnd.geo%2Bjson&qualidade=minima",
+    "retrieved_at": "2026-12-12T14:30:35.488890+00:00",
+    "sha256": "92f6b701efaaf7a178ec94c369e792de72ecae3f4145682b56c3f8c897739bbe",
+    "bytes": 1109
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/limites/4318507.json",
+    "url": "https://servicodados.ibge.gov.br/api/v3/malhas/municipios/4318507?formato=application%2Fvnd.geo%2Bjson&qualidade=minima",
+    "retrieved_at": "2026-12-12T14:30:35.489904+00:00",
+    "sha256": "dc71dfc618c8881c98e40cc40c552b069582c5cab00d9d81be31adc70fd53a55",
+    "bytes": 937
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/limites/4318804.json",
+    "url": "https://servicodados.ibge.gov.br/api/v3/malhas/municipios/4318804?formato=application%2Fvnd.geo%2Bjson&qualidade=minima",
+    "retrieved_at": "2026-12-12T14:30:35.536335+00:00",
+    "sha256": "baff62bf63b4d6efa8df5bcf2ac4eae283305f1a53a2e8711b11cac4d61a9147",
+    "bytes": 1043
+  },
+  {
+    "file": "data/raw/pelotas/ambiental/limites/4322327.json",
+    "url": "https://servicodados.ibge.gov.br/api/v3/malhas/municipios/4322327?formato=application%2Fvnd.geo%2Bjson&qualidade=minima",
+    "retrieved_at": "2026-12-12T14:30:35.648160+00:00",
+    "sha256": "b3233abdf7999f0fc4a2c9ff17105e4d197f01c43f6575f1f6114530c035d1ac",
+    "bytes": 566
+  }
+]
