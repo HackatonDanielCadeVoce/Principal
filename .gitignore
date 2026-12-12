@@ -1,6 +1,0 @@
-# Configuração local e credenciais
-.env
-.env.*
-!.env.example
-__pycache__/
-*.pyc
